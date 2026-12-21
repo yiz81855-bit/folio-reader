@@ -4,8 +4,22 @@ for(const a of feed.articles){
  if(!/^https:\/\/globalvoices\.org\//.test(a.url)||!a.by||!a.p.length||!a.p.every(([en,zh])=>en&&zh))throw Error('Invalid article')
 }
 if(new Set(feed.articles.map(x=>x.url)).size!==feed.articles.length)throw Error('Duplicate')
-const s=r('index.html').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>r('app.js'))
+const dict=require('zlib').gunzipSync(fs.readFileSync('lex.json.gz')).toString()
+const syntax=JSON.parse(r('syntax.json'))
+if(Object.keys(syntax).length!==feed.articles.length+3)throw Error('Run python syntax.py first')
+const s=r('index.html').replace('</style>',r('reading.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js')+"\n"+r('reading.js'))
 new Function(s.split('<script>')[1].split('</script>')[0])
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',s)
 
+
+const words=JSON.parse(dict)
+const shards=Object.create(null)
+for(const [k,v] of Object.entries(words)){
+ const shard=shards[k[0]]??=Object.create(null)
+ shard[k]=v
+ if(typeof v==='string'&&Object.hasOwn(words,v))shard[v]=words[v]
+}
+for(const k in shards)fs.writeFileSync('dist/words-'+k+'.json',JSON.stringify(shards[k]))
+fs.copyFileSync('ECDICT-LICENSE.txt','dist/ECDICT-LICENSE.txt')
+if(process.argv.includes('--local'))fs.writeFileSync('../../outputs/Folio.html',s.replace('</head>', '</head>').replace('<main>', '<center style="padding:8px;background:#e8ede8"><a href="https://yiz81855-bit.github.io/folio-reader/" target=_blank rel=noopener>本机快照 · 打开每日更新版 ↗</a></center><main>').replace('</script></html>',()=>'</script><script type="application/json" id="localDict">'+dict.replaceAll('<','\\u003c')+'</script><!-- '+r('ECDICT-LICENSE.txt')+' --></html>'))

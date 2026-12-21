@@ -7,3 +7,9 @@ GitHub Pages 使用 GitHub Actions 发布。每天 UTC 22:17 抓取三份 RSS，
 [Global Voices](https://globalvoices.org/about/global-voices-attribution-policy/) 原创稿按 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 署名，来源和作者见文章顶部。排除识别出的合作转载、图片、独立引用等，自动规则不能代替人工审核。英译中采用 Argos en-zh 1.9 模型和 CTranslate2，依据词表标注。机译可能有误。ScienceDaily 和 NASA 只链接原站。其余期刊为静态选编。
 
 本机手动更新需 Python 3.12、curl 和 Node 22 以上。执行 pip install beautifulsoup4 ctranslate2 sentencepiece，再执行 python daily.py 和 node build.cjs。daily.json 中的文章按新增顺序保留，请勿重新排序，以免影响进度对应。
+
+## 划词与 AI 拆句
+
+在英文段落里轻点或选词，支持读音、收藏、词形回查与附加笔记。词典使用 [ECDICT](https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a) 的精简字段和派生词形，见 ECDICT-LICENSE.txt。网页版按需加载首字母分片。未收录的短语只列出逐词参考。
+
+构建前还需按 .github/workflows/daily.yml 安装 spaCy 与 en_core_web_sm 3.8.0。在 python daily.py 之后执行 python syntax.py，再 node build.cjs。dist 请通过静态服务器访问。网站内置和每天新增的英文文章均用依存模型处理，中文说明采用规则映射。个人导入不上传，只有词典和手工标注。自动解析仅供学习参考。

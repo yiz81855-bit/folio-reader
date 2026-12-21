@@ -1,0 +1,124 @@
+const tip=document.createElement('aside')
+tip.className='lookup';tip.hidden=true;tip.setAttribute('aria-label','划词即译')
+document.body.append(tip)
+let ticket=0; const dictionaries=new Map()
+function hideTip(){ticket++;tip.hidden=true}
+function loadDict(letter){
+ if(location.protocol==='file:')letter='local'
+ if(!dictionaries.has(letter))dictionaries.set(letter,(async()=>{
+  if(location.protocol!='file:'){
+    const r=await fetch('./words-'+letter+'.json',{cache:'force-cache'})
+    if(!r.ok)throw Error()
+    return r.json()
+  }
+  return JSON.parse(document.getElementById('localDict').textContent)
+ })().catch(e=>{dictionaries.delete(letter);throw e}))
+ return dictionaries.get(letter)
+}
+function lookupWord(dict,k){
+ let v=Object.hasOwn(dict,k)?dict[k]:null,base=k
+ if(typeof v==='string'){base=v;v=dict[v]}
+ if(!Array.isArray(v))return
+ return {base,ipa:v[0],zh:v[1]}
+}
+function putTip(rect,body){
+ tip.innerHTML=`<button aria-label="关闭查词" class=tipclose onclick="hideTip()">✕</button>${body}`
+ tip.hidden=false
+ tip.style.left=Math.max(10,Math.min(innerWidth-tip.offsetWidth-10,rect.left))+'px'
+ const y=rect.bottom+10
+ tip.style.top=Math.max(8,Math.min(innerHeight-tip.offsetHeight-8,y+tip.offsetHeight<innerHeight?y:rect.top-tip.offsetHeight-10))+'px'
+}
+function whichSentence(i,off){
+ let start=0,txt=a.p[i][0],arr=syntax[id]?.[i]||[]
+ for(let j=0;j<arr.length;j++){
+  const k=txt.indexOf(arr[j][0],start)
+  if(k<0)continue
+  start=k+arr[j][0].length
+  if(off<start)return j
+ }
+ return 0
+}
+async function lookup(range,para){
+ let raw=range.toString().trim().replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g,'')
+ if(!raw||raw.length>650)return hideTip()
+ let k=raw.toLowerCase().replaceAll('’',"'").replace(/'s$/,'')
+ let i=Number(para.closest('.block').id.slice(1))
+ let before=range.cloneRange();before.selectNodeContents(para);before.setEnd(range.startContainer,range.startOffset)
+ let j=whichSentence(i,before.toString().length)
+ selected=raw
+ let rect=range.getClientRects()[0]||range.getBoundingClientRect(),seq=++ticket
+ let found=notes().find(x=>x[0].toLowerCase()===k)?.[1]||lex[k]
+ if(typeof found!='string')found=''
+ let result,msg=''
+ putTip(rect,`<b>正在查词…</b>`)
+ try{
+ const dict=await loadDict(k[0])
+ result=lookupWord(dict,k)
+ if(!result&&!found&&k.includes(' ')){
+ let terms=[...new Set(k.match(/[a-z]+(?:[-'][a-z]+)*/g)||[])].filter(w=>w.length>2).slice(0,6)
+ let words=(await Promise.all(terms.map(async w=>[w,lookupWord(await loadDict(w[0]),w)]))).filter(x=>x[1])
+ if(words.length)msg=words.map(([w,v])=>w+'　'+v.zh.split('\n')[0]).join('\n')
+ }
+ }catch{msg='词典未加载，请检查网络后重试。'}
+ if(seq!==ticket)return
+ let meaning=found||result?.zh||msg||''
+ let idx=db.words.findIndex(x=>x.w.toLowerCase()===raw.toLowerCase()&&x.id===id)
+ putTip(rect,`<div class="termline">${E(raw)}</div><small>${result?.base&&result.base!==k?'原形 '+E(result.base)+'　':''}${result?.ipa?'/'+E(result.ipa)+'/':''}</small>
+ ${!result&&!found&&msg&&k.includes(' ')?'<small>逐词释义</small>':''}<div class="def">${E(meaning||'暂未收录，点「标注」补充释义。')}</div>
+ <div class="flex"><button class=soft id=hear>朗读</button><button id=annotate>标注</button>${syntax[id]?.[i]?'<button id=structure>句法</button>':''}${meaning&&!meaning.startsWith('词典未加载')?`<button class="primary right" id=keep>${idx<0?'＋ 收藏':'取消收藏'}</button>`:''}</div>`)
+ $('#hear').onclick=()=>speak(raw)
+ $('#annotate').onclick=()=>{hideTip();selected=raw;addNote()}
+ if($('#structure'))$('#structure').onclick=()=>{hideTip();analyzeBlock(i,j)}
+ if($('#keep'))$('#keep').onclick=()=>{
+  if(idx<0)db.words.unshift({w:raw,z:meaning,id,due:0,level:0})
+  else db.words.splice(idx,1)
+  save();hideTip();notify(idx<0?'已加入生词本':'已移除')
+ }
+}
+let selectionTimer
+function checkSelection(){
+ clearTimeout(selectionTimer)
+ selectionTimer=setTimeout(()=>{
+ const sel=getSelection()
+ if(!sel.rangeCount||sel.isCollapsed||dlg.open||tip.contains(sel.anchorNode))return
+ const r=sel.getRangeAt(0),para=r.startContainer.parentElement?.closest('.en')
+ if(para&&para.contains(r.endContainer))lookup(r.cloneRange(),para)
+ },220)
+}
+document.addEventListener('selectionchange',checkSelection)
+document.addEventListener('pointerdown',e=>{if(!tip.contains(e.target))hideTip()})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hideTip()})
+window.addEventListener('scroll',hideTip,{passive:true})
+window.addEventListener('resize',hideTip)
+main.addEventListener('click',e=>{
+ let para=e.target.closest('.en')
+ if(!para||!getSelection().isCollapsed||dlg.open)return
+ let pt=document.caretPositionFromPoint?.(e.clientX,e.clientY),r=document.caretRangeFromPoint?.(e.clientX,e.clientY)
+ let node=pt?.offsetNode||r?.startContainer,n=pt?.offset??r?.startOffset
+ if(!node||node.nodeType!==3||!para.contains(node))return
+ for(const m of node.data.matchAll(/[A-Za-z]+(?:[-’'][A-Za-z]+)*/g)){
+ if(n<m.index||n>m.index+m[0].length)continue
+ const range=document.createRange();range.setStart(node,m.index);range.setEnd(node,m.index+m[0].length)
+ if([...range.getClientRects()].some(b=>e.clientX>=b.left&&e.clientX<=b.right&&e.clientY>=b.top&&e.clientY<=b.bottom))lookup(range,para)
+ break
+ }
+})
+function analyzeBlock(i,j){
+ const sentences=syntax[id]?.[i];if(!sentences)return
+ if(j==null)j=sentences.reduce((best,s,n)=>s[0].length>sentences[best][0].length?n:best,0)
+ const [line,parts,mods]=sentences[j]
+ const roles={'主语':'动作或状态的主体','谓语':'主句的核心动作或状态','宾语':'动作涉及的对象','表语':'说明主语的状态或身份','宾补':'补充说明宾语','间接宾语':'动作的接受者','引导词':'引出主句'}
+ const core=parts.some(x=>x[0]==='谓语')&&parts.some(x=>x[0]==='主语')
+ const explanation={'定语从句':'回看它修饰的先行词。','状语从句':'留意连接词表达的时间、条件或因果关系。','非限定补语':'观察不定式或分词如何补全前面的动词。','内容从句':'把整个从句当作一个信息单元来读。','后置修饰':'把这部分放回被修饰的名词前理解。','介词短语':'先跳过这一短语读主干，再补上具体信息。','并列谓语':'检查两个动作是否共用一个主语。'}
+ let nav=`<div class="flex spread sentence-nav"><button ${!j?'disabled':''} onclick="analyzeBlock(${i},${j-1})">← 上一句</button><small>第 ${i+1} 段　${j+1} / ${sentences.length}</small><button ${j+1>=sentences.length?'disabled':''} onclick="analyzeBlock(${i},${j+1})">下一句 →</button></div>`
+ modal('AI 句法精读',`${nav}<div class=sample>${E(line)}</div>
+ <button class=soft onclick="speak(syntax[id][${i}][${j}][0])">▷ 朗读本句</button>
+ <h4>句子主干</h4>${core?'':'<small>可能是标题、片段或省略句，未识别出完整主谓，请对照原文。</small>'}
+ <div class=parts>${parts.map(([k,v])=>`<div><b>${k}</b><strong>${E(v)}</strong><small>${roles[k]||''}</small></div>`).join('')}</div>
+ ${mods.length?'<h4>分句与修饰</h4>':''}${mods.map(([k,v,h])=>`<section class=mod><b>${k}</b>　${E(h)}<strong>${E(v)}</strong><small>${explanation[k]||''}</small></section>`).join('')}
+ ${a.p[i][1]?`<details><summary>查看整段译文</summary><p>${E(a.p[i][1])}</p></details>`:''}
+ <small class=model>spaCy 英语依存句法模型 · 自动分析可能有误</small>`)
+ dlg.classList.add('analysis');dlg.scrollTop=0
+}
+dlg.addEventListener('close',()=>{dlg.classList.remove('analysis');stopAudio()})
+
