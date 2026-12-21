@@ -1,0 +1,50 @@
+name: Folio Daily
+on:
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['daily.json']
+concurrency:
+  group: folio
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: en-zh.zip
+          key: folio-argos-en-zh-19
+      - run: pip install beautifulsoup4 ctranslate2 sentencepiece
+      - run: python -u daily.py
+      - run: node build.cjs
+      - name: Save daily archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add daily.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public reading archive'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: publish
+        uses: actions/deploy-pages@v4

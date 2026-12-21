@@ -1,0 +1,12 @@
+*
+!.gitignore
+!.github/
+!.github/workflows/
+!.github/workflows/daily.yml
+!app.js
+!build.cjs
+!daily.json
+!daily.py
+!data.js
+!index.html
+!README.md
