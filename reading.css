@@ -19,3 +19,39 @@
 .block .parseBtn{background:#e4efea;padding:4px 10px}
 .en{cursor:text}
 @media(max-width:560px){.analysis{padding:16px}.analysis .sample{font-size:19px}.analysis .sentence-nav,.block>.flex{gap:5px}.block>.flex{font-size:12px}.block .parseBtn{padding:4px 6px}}
+header>div{gap:clamp(12px,3vw,44px)}
+.theme,.ratingInfo{color:var(--ink);font-size:14px;white-space:nowrap}
+.filters{gap:8px}.filters select{font-size:14px}
+.rank{display:inline-block;font-size:12px;font-weight:600;border-radius:5px;padding:2px 7px;color:#306755;background:#e5f0e9}
+.rank.r3{color:#335b84;background:#e4edf5}
+.rank.r4,.rank.r5{background:#f8e8d9;color:#94492f}
+.ratingInfo{margin-right:auto}
+.focus header,.focus .reader>.flex:first-child,.focus .hint,.focus .tools>:not(.focusBtn,.theme,.readmeter,.seg),.focus .block>.flex{display:none}
+.focus .tools{padding:8px 0;margin-top:16px}
+.focusBtn{margin-left:auto}
+.focus .block{border:0;padding-block:16px}
+.focus .hit{background:none}
+.focus .hit:hover{background:#e4ede8}
+.focus .reader .source{font-size:12px}
+.night{color-scheme:dark;background:#161c20}
+.night body{--ink:#97d7bf;--line:#354045;background:#161c20;color:#e5e7e1}
+.night :is(header,.card,.review,.lookup,dialog){background:#20292c;color:#eceee9}
+.night .tools{background:#161c20;border-color:var(--line)}
+.night :is(.soft,.tools button,.tools select,input,textarea,select,.parseBtn,.analysis .sentence-nav,.parts>div,.rank,.hit:hover){background:#2a383b;color:#c7e6dc;border-color:#415052}
+.night :is(.primary,.tools button.on,.tabs button.on){background:#9ad6bd;color:#112b23}
+.night :is(.subtitle,.zh,.byline,small,footer,.muted,nav button,.tabs button,.block>.flex,.analysis .mod){color:#b8c5c7}
+.night :is(nav .on,.analysis b,.analysis h4,.done,.source a,.tag){color:var(--ink)}
+.night .analysis strong{color:#e5e7e1}
+.night :is(.rank.r4,.rank.r5){background:#49352c;color:#ffc9a6}
+.night .rank.r3{background:#293952;color:#c1daff}
+.night :is(em,button:hover,a:hover){color:#f4ab85}
+.night :is(.primary:hover,.tools button:hover,.row:hover){color:#fff;background:#36544b}
+.night .hit{background:linear-gradient(transparent 62%,#725232 62%)}
+.night .sent{background:linear-gradient(transparent 62%,#315a50 62%)}
+.night .en+.zh,.night .list{border-color:var(--line)}
+.night .focus .hit{background:none}
+.night #note{background:#b5e0d0;color:#142627}
+.night #warn{color:#592c1b}
+@media(max-width:960px){nav{gap:12px}header>div{gap:12px}header .primary{padding:8px 11px}.filters{max-width:100%}}
+@media(max-width:700px){.filters{width:100%}.filters input{min-width:0}.filters select{max-width:42%}header>div{gap:7px}header .theme{font-size:13px}header .primary{padding:7px;font-size:13px}.brand{font-size:29px;gap:5px}.brand svg{width:26px}.focusBtn{margin-left:0}.focus .focusBtn{margin-left:auto}.tools{gap:4px}.tools button,.tools select{padding-inline:6px}.tag{gap:5px}}
+

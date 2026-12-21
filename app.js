@@ -22,10 +22,10 @@ return `<svg preserveAspectRatio="xMidYMid slice" class="art" viewBox="0 0 400 2
 `<rect width="400" height="205" fill="#a9cbce"/><circle cx="114" cy="62" r="38" fill="#ffefc6"/><path fill="#f3edd8" d="M0 106L83 96 160 106 240 91 400 109V205H0"/><path fill="#458895" d="M0 114H400V205H0z"/>${rep(22,j=>`<path stroke="#bce1d7" d="M${(j*89)%380} ${118+j*4}h${10+j*3}"/>`)}<path fill="#24555b" d="M400 54L344 81 301 82 235 124 283 133 254 146 197 161 220 186 139 205H400"/><path fill="#89a176" d="M400 43L289 79 231 123 305 100 400 88z"/><g stroke="#173c4b" fill="none" stroke-width="3">${rep(5,j=>`<path transform="translate(${142+j*23} ${39+j*j*3}) scale(${1-j*.12})" d="M-13 -3Q-6-5 0 2Q4-6 12-7"/>`)}</g><path fill="#143e44" d="M0 146L123 205H0Z"/>`
 ][i%3]}<rect width="100%" height="100%" filter="url(#n${i})" opacity=".19"/></svg>`
 }
-function go(n){stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
-function draw(){
+function go(n){level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
+function draw(){if(focusMode)setFocus(false);
 $('nav').innerHTML=['精读书架','外刊目录','生词本','阅读记录'].map((s,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})">${s}</button>`).join('')
-main.innerHTML=`<div class="flex spread"><div><em>${['READING ROOM','PUBLICATIONS','VOCABULARY','HISTORY'][page]}</em><h1>${['精读书架','外刊目录','生词本','阅读记录'][page]}</h1></div>${page<2?`<input type=search placeholder="搜索文章、刊物或栏目" oninput="query=this.value.toLowerCase().trim();list()">`:''}</div>${page<2&&updates.length?`<small style="margin-top:12px">最近同步　${stamp(updates.at(-1))} 北京时间　·　${daily.articles.length} 篇双语外刊　·　<button onclick="location.reload()">刷新</button></small>`:""}<div id="list"></div>`
+main.innerHTML=`<div class="flex spread"><div><em>${['READING ROOM','PUBLICATIONS','VOCABULARY','HISTORY'][page]}</em><h1>${['精读书架','外刊目录','生词本','阅读记录'][page]}</h1></div>${page<2?`<div class="flex filters">${page===0?`<select aria-label="按难度筛选" onchange="level=this.value;list()"><option value="">全部难度</option>${ranks.map((t,i)=>`<option value="${i}" ${level===String(i)?"selected":""}>${t}</option>`).join("")}</select>`:""}<input type=search placeholder="搜索文章、刊物或栏目" oninput="query=this.value.toLowerCase().trim();list()"></div>`:''}</div>${page<2&&updates.length?`<small style="margin-top:12px">最近同步　${stamp(updates.at(-1))} 北京时间　·　${daily.articles.length} 篇双语外刊　·　<button onclick="location.reload()">刷新</button></small>`:""}<div id="list"></div>`
 list()
 }
 function link(url,label){return `<a target="_blank" rel="noopener noreferrer" href="${E(url)}">${E(label)} ↗</a>`}
@@ -36,10 +36,10 @@ out.innerHTML=`<div class=grid>${pubs.map(([m,z,u],i)=>`<button class=card oncli
 if(page===2){
 let due=db.words.filter(x=>x.due<=Date.now())
 out.innerHTML=`<div class="flex spread" style="margin-top:24px"><span>已收藏 ${db.words.length} 项　·　待复习 ${due.length}</span><button class=primary onclick="begin()" ${db.words.length?'':'disabled'}>${due.length?'开始复习':'自由复习'}</button></div><div class=list>${db.words.map((x,i)=>`<div class=row><div><h3>${E(x.w)}</h3>${E(x.z)}<small>${E(get(x.id).t)} · ${x.due>Date.now()?new Date(x.due).toLocaleDateString():'待复习'}</small></div><span><button onclick="speak(db.words[${i}].w)">朗读</button>　<button onclick="read(${x.id})">原文</button>　<button onclick="db.words.splice(${i},1);save();list()">移除</button></span></div>`).join('')||'<footer>在精读文章中点击标注，或选中词句添加到生词本。</footer>'}</div>`;return}
-let rows=items.filter(x=>match(x.m+x.t+x.z+x.c+x.date)&&(!filter||x.c===filter))
+let rows=items.filter(x=>(page!==0||!level||difficulty(x).rank===Number(level))&&match(x.m+x.t+x.z+x.c+x.date)&&(!filter||x.c===filter))
 if(page===3)rows=rows.filter(x=>db.read[x.i]).sort((x,y)=>db.read[y.i].time-db.read[x.i].time)
 let prog=x=>Math.round((db.read[x.i]?.done.length||0)*100/x.p.length)
-out.innerHTML=(page===0?`<div class=grid>${rows.slice(0,3).map((x,ii)=>`<button class=card onclick="read(${x.i})">${art(ii)}<div class=pad><div class=tag>${E(x.c)}　 /　${E(x.date)}</div><h3>${E(x.t)}</h3><small>${E(x.z)} · ${E(x.daily?x.m:x.by)}</small><div class="flex spread"><b>${db.read[x.i]?'继续阅读':'开始精读'}　→</b><span>${x.daily?x.p.length+" 段 · 机译":x.w.length+" 处标注"}</span></div></div></button>`).join('')}</div><div class="flex spread"><h2>文章列表</h2>${tabs(items.map(x=>x.c))}</div>`:'')+`<div class=list>${rows.sort((x,y)=>page===0?Number(y.i>=3)-Number(x.i>=3):0).map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.c)}</span><div><h3>${E(x.t)}</h3><small>${E(x.m)}　${E(x.date)} · ${x.p.length} 段</small></div><span>${prog(x)?prog(x)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||none}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
+out.innerHTML=(page===0?`<div class=grid>${rows.slice(0,3).map((x,ii)=>`<button class=card onclick="read(${x.i})">${art(ii)}<div class=pad><div class="flex spread tag"><span>${E(x.c)} · ${E(x.date)}</span><span>${badge(x)}</span></div><h3>${E(x.t)}</h3><small>${E(x.z)} · ${E(x.daily?x.m:x.by)}</small><div class="flex spread"><b>${db.read[x.i]?'继续阅读':'开始精读'}　→</b><span>${x.daily?x.p.length+" 段 · 机译":x.w.length+" 处标注"}</span></div></div></button>`).join('')}</div><div class="flex spread"><h2>文章列表</h2>${tabs(items.map(x=>x.c))}</div>`:'')+`<div class=list>${rows.sort((x,y)=>page===0?Number(y.i>=3)-Number(x.i>=3):0).map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.c)}</span><div><h3>${E(x.t)}</h3><small>${E(x.m)}　${E(x.date)} · ${badge(x)}</small></div><span>${prog(x)?prog(x)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||none}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
 }
 
 let audio,record,selected=''
@@ -73,10 +73,11 @@ return html+E(s.slice(prev))
 }
 function reader(){selected="";
 let bilingual=a.p.every(p=>p[1]),mode=bilingual?db.mode:0
-main.innerHTML=`<div class="reader ${db.width||'wide'} ${db.parallel&&mode===1?'parallel':''}" style="--size:${db.size||23}px;--leading:${db.leading||1.78}"><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回列表</button><small>${E(a.m)}　${E(a.date)}</small></div><h1>${E(a.t)}</h1><div class=subtitle>${E(a.z)}</div><div class=byline>${E(a.by)}</div>${a.daily?`<small class=source style="margin-top:8px">${link(a.url,"Global Voices 原文")}　·　${link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}　·　中文机器翻译，仅供精读，未收录图片及独立引文</small>`:""}
-<small style="margin-top:8px">轻点单词或划选查词${syntax[id]?" · 点 AI 拆句查看主干和从句":" · 私人导入仅本地查词"}</small><div class=tools><div class=seg>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="formatChange('mode',${i})">${x}</button>`).join(''):''}</div>${mode===1?`<button class="desktop ${db.parallel?'on':''}" onclick="formatChange('parallel',!db.parallel)">左右对照</button>`:''}<button onclick="typography()">Aa 排版</button><button id=play onclick="audio?stopAudio():play()">朗读全文</button><select aria-label=语速 onchange="rate=+this.value;db.speed=rate;save()">${[.75,1,1.25].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">划词标注</button><small class=right>已读 ${record.done.length}/${a.p.length}</small><i class=readmeter style="width:${100*record.done.length/a.p.length}%"></i></div>
+main.innerHTML=`<div class="reader ${db.width||'wide'} ${db.parallel&&mode===1?'parallel':''}" style="--size:${db.size||23}px;--leading:${db.leading||1.78}"><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回列表</button><button onclick="showRating()" class=ratingInfo>${badge(a)}　ⓘ</button><small>${E(a.m)}　${E(a.date)}</small></div><h1>${E(a.t)}</h1><div class=subtitle>${E(a.z)}</div><div class=byline>${E(a.by)}</div>${a.daily?`<small class=source style="margin-top:8px">${link(a.url,"Global Voices 原文")}　·　${link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}　·　中文机器翻译，仅供精读，未收录图片及独立引文</small>`:""}
+<small class=hint style="margin-top:8px">轻点单词或划选查词${syntax[id]?" · 点 AI 拆句查看主干和从句":" · 私人导入仅本地查词"}</small><div class=tools><div class=seg>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="formatChange('mode',${i})">${x}</button>`).join(''):''}</div>${mode===1?`<button class="desktop ${db.parallel?'on':''}" onclick="formatChange('parallel',!db.parallel)">左右对照</button>`:''}<button onclick="typography()">Aa 排版</button><button id=play onclick="audio?stopAudio():play()">朗读全文</button><select aria-label=语速 onchange="rate=+this.value;db.speed=rate;save()">${[.75,1,1.25].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">划词标注</button><button class=focusBtn onclick="setFocus(!focusMode)">沉浸阅读</button><button class=theme onclick="swapTheme()"></button><small class=right>已读 ${record.done.length}/${a.p.length}</small><i class=readmeter style="width:${100*record.done.length/a.p.length}%"></i></div>
 ${a.p.map(([en,zh],i)=>`<section id=p${i} class=block><div class=flex>§ ${String(i+1).padStart(2,'0')}<button onclick="speak(a.p[${i}][0])">▷ 朗读</button>${syntax[id]?.[i]?`<button class=parseBtn onclick="analyzeBlock(${i})">AI 拆句</button>`:""}<button class="right ${record.done.includes(i)?'done':''}" onclick="done(${i})">${record.done.includes(i)?'✓ 已读':'标为已读'}</button></div>${mode!==2?`<p class=en lang=en>${marked(en)}</p>`:''}${mode!==0?`<p class=zh>${E(zh)}</p>`:''}</section>`).join('')}
 <footer>${location.protocol==="file:"?"本地词典 ECDICT":link("./ECDICT-LICENSE.txt","ECDICT 词典许可")}　·　${a.daily?link(a.url,'查看原文及图文资料'):a.url?link(a.url,'公版原文 · 选段分段及中文译注由本站整理'):'个人导入'} </footer><button class=primary onclick="record.done=a.p.map((_,i)=>i);record.pos=0;save();go(3)">完成阅读 ✓</button></div>`
+applyTheme();if(focusMode)setFocus(true)
 }
 document.addEventListener('selectionchange',()=>{let s=getSelection();if(s.rangeCount&&s.anchorNode?.parentElement?.closest('.en'))selected=s.toString().trim()})
 addEventListener('scroll',()=>{if(!$('.reader'))return;let pos=0;for(let el of document.querySelectorAll('.block'))if(el.getBoundingClientRect().top<innerHeight*.48)pos=+el.id.slice(1);if(record.pos!==pos){record.pos=pos;save()}})
@@ -114,6 +115,60 @@ db.imports.push({t,c:val('#cat')||'导入',m:val('#pub')||'个人导入',date:''
 if(!save()){db.imports.pop();return err('存储空间不足')}
 dlg.close();go(0);read(all().length-1)
 }}
+
+const ranks=['短文待评','轻松','适中','进阶','较难','挑战']
+const ratings=new WeakMap()
+let level='',focusMode=false
+const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('en',{granularity:'sentence'}):null
+function difficulty(x){
+ if(ratings.has(x.p))return ratings.get(x.p)
+ let total=0,long=0,n=0,complex=0
+ for(let [en] of x.p){
+  const lines=segmenter?Array.from(segmenter.segment(en),s=>s.segment):en.split(/[.!?]+\s+/)
+  for(let line of lines){
+   const words=line.match(/[a-z]+(?:['’-][a-z]+)*/gi)||[]
+   if(!words.length)continue
+   total+=words.length;long+=words.filter(w=>w.replace(/['’-]/g,'').length>=7).length
+   n++;if(words.length>=30)complex++
+  }
+ }
+ const mean=total/(n||1),share=100*long/(total||1),score=Math.round(mean+share)
+ const rank=total<50?0:1+[35,45,53,60].filter(k=>score>=k).length
+ const result={total,n,mean:mean.toFixed(1),share:share.toFixed(1),complex,score,rank}
+ ratings.set(x.p,result);return result
+}
+function badge(x){
+ const d=difficulty(x)
+ return `<span class="rank r${d.rank}">${ranks[d.rank]}</span>　${d.total} 词`
+}
+function showRating(){
+ let d=difficulty(a)
+ modal('阅读难度 · '+ranks[d.rank],`<p>${d.total} 词，约 ${d.n} 句，其中 ${d.complex} 句至少 30 词。</p><p>平均每句 ${d.mean} 词，长词占比 ${d.share}%（至少 7 个字母）。</p>
+ <p>${d.rank?`两项数值相加取整，本文得分 ${d.score}。`:'少于 50 词，仅显示统计。'}短篇、专名和缩写可能影响估算。</p>
+ <small>轻松 &lt;35 · 适中 35–44 · 进阶 45–52 · 较难 53–59 · 挑战 ≥60。仅估计文本复杂度，与考试分数及大纲等级无对应关系。</small>`)
+}
+function applyTheme(){
+ document.documentElement.classList.toggle('night',!!db.night)
+ for(let b of document.querySelectorAll('.theme')){
+  b.innerHTML=db.night?'☀ 日间':'☾ 夜间'
+  b.setAttribute('aria-pressed',String(!!db.night))
+ }
+}
+function swapTheme(){db.night=!db.night;applyTheme();save()}
+function setFocus(on){
+ let anchor=[...document.querySelectorAll('.block')].find(e=>e.getBoundingClientRect().bottom>120)
+ let top=anchor?.getBoundingClientRect().top
+ focusMode=on
+ document.body.classList.toggle('focus',on)
+ document.querySelectorAll('.focusBtn').forEach(b=>{b.textContent=on?'退出沉浸':'沉浸阅读';b.setAttribute('aria-pressed',String(on))})
+ if(anchor&&top<150)scrollBy(0,anchor.getBoundingClientRect().top-Math.max(top,110-anchor.offsetHeight))
+}
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&focusMode&&!dlg.open&&tip.hidden)setFocus(false)
+},true)
+applyTheme()
+
+
 go(0)
 
 
