@@ -13,3 +13,7 @@ GitHub Pages 使用 GitHub Actions 发布。每天 UTC 22:17 抓取三份 RSS，
 在英文段落里轻点或选词，支持读音、收藏、词形回查与附加笔记。词典使用 [ECDICT](https://github.com/skywind3000/ECDICT/tree/39cfb9672c0906b63569e0453c2e6abfb9ab182a) 的精简字段和派生词形，见 ECDICT-LICENSE.txt。网页版按需加载首字母分片。未收录的短语只列出逐词参考。
 
 构建前还需按 .github/workflows/daily.yml 安装 spaCy 与 en_core_web_sm 3.8.0。在 python daily.py 之后执行 python syntax.py，再 node build.cjs。dist 请通过静态服务器访问。网站内置和每天新增的英文文章均用依存模型处理，中文说明采用规则映射。个人导入不上传，只有词典和手工标注。自动解析仅供学习参考。
+
+## 备考阅读
+
+exam.json 依据 ECDICT 的 cet6 和 ky 标签提取，保留部分无歧义的变形映射。该标签用于备考参考，非当年考试大纲的完整复刻。覆盖率按手工确认认识的英文词次除以总英文词次计算，未标记、明确不熟分开记录。词义与同义替换由 study.js 中的搭配规则匹配，不能替代逐句审校。个人掌握记录仍保存在当前浏览器。

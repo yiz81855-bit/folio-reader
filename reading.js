@@ -61,11 +61,15 @@ async function lookup(range,para){
  }
  }catch{msg='词典未加载，请检查网络后重试。'}
  if(seq!==ticket)return
+ let single=/^[a-z]+(?:'[a-z]+)*$/.test(k),base=lemma(k)
+ let match=matches(para.textContent).find(x=>x.start<=before.toString().length&&x.end>=before.toString().length+raw.length)
  let meaning=found||result?.zh||msg||''
+ if(match)meaning=[match.raw+' · '+match.meaning+' ≈ '+match.alt,meaning].filter(Boolean).join('\n')
  let idx=db.words.findIndex(x=>x.w.toLowerCase()===raw.toLowerCase()&&x.id===id)
- putTip(rect,`<div class="termline">${E(raw)}</div><small>${result?.base&&result.base!==k?'原形 '+E(result.base)+'　':''}${result?.ipa?'/'+E(result.ipa)+'/':''}</small>
- ${!result&&!found&&msg&&k.includes(' ')?'<small>逐词释义</small>':''}<div class="def">${E(meaning||'暂未收录，点「标注」补充释义。')}</div>
- <div class="flex"><button class=soft id=hear>朗读</button><button id=annotate>标注</button>${syntax[id]?.[i]?'<button id=structure>句法</button>':''}${meaning&&!meaning.startsWith('词典未加载')?`<button class="primary right" id=keep>${idx<0?'＋ 收藏':'取消收藏'}</button>`:''}</div>`)
+ putTip(rect,`<div class="termline">${E(raw)}</div>${labels(k)}<small>${result?.base&&result.base!==k?'原形 '+E(result.base)+'　':''}${result?.ipa?'/'+E(result.ipa)+'/':''}</small>
+ ${!result&&!found&&msg&&k.includes(' ')?'<small>逐词释义</small>':''}<div class="def">${E(result?.zh&&match?result.zh:meaning||'暂未收录，点「标注」补充释义。')}</div>
+ ${match?senseBox(match):''}${single?' <div class="choices" id="markKnown">'+choice(base)+'</div>':''}<div class="flex"><button class=soft id=hear>朗读</button><button id=annotate>标注</button>${syntax[id]?.[i]?'<button id=structure>句法</button>':''}${meaning&&!meaning.startsWith('词典未加载')?`<button class="primary right" id=keep>${idx<0?'＋ 收藏':'取消收藏'}</button>`:''}</div>`)
+ if(single)$('#markKnown').onclick=e=>{if(e.target.dataset.score){setWord(base,+e.target.dataset.score);$('#markKnown').innerHTML=choice(base)}}
  $('#hear').onclick=()=>speak(raw)
  $('#annotate').onclick=()=>{hideTip();selected=raw;addNote()}
  if($('#structure'))$('#structure').onclick=()=>{hideTip();analyzeBlock(i,j)}

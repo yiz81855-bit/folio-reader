@@ -7,7 +7,7 @@ if(new Set(feed.articles.map(x=>x.url)).size!==feed.articles.length)throw Error(
 const dict=require('zlib').gunzipSync(fs.readFileSync('lex.json.gz')).toString()
 const syntax=JSON.parse(r('syntax.json'))
 if(Object.keys(syntax).length!==feed.articles.length+3)throw Error('Run python syntax.py first')
-const s=r('index.html').replace('</style>',r('reading.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js')+"\n"+r('reading.js'))
+const s=r('index.html').replace('</style>',r('reading.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js'))+"\n"+r('reading.js'))
 new Function(s.split('<script>')[1].split('</script>')[0])
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',s)
