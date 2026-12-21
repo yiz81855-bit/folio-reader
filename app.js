@@ -16,7 +16,7 @@ const get=n=>n<0?daily.articles[-1-n]:all()[n]
 const all=()=>[...seed,...db.imports],notify=s=>{$('#note').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#note').textContent='',2800)}
 function art(i){
 let rep=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join('')
-return `<svg class="art" viewBox="0 0 400 205" aria-hidden="true"><defs><filter id="n${i}"><feTurbulence baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/></filter></defs>${[
+return `<svg preserveAspectRatio="xMidYMid slice" class="art" viewBox="0 0 400 205" aria-hidden="true"><defs><filter id="n${i}"><feTurbulence baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/></filter></defs>${[
 `<rect width="400" height="205" fill="#f6cfa5"/><circle cx="258" cy="78" r="47" fill="#e56339"/><path fill="#d6956c" d="M0 87L75 45 148 92 198 68 295 118 360 76 400 86V205H0"/><path fill="#769186" d="M0 66L128 124 175 103 229 136 400 92V205H0"/><path fill="#316462" d="M0 85Q105 160 242 157L400 110V205H0"/><path fill="#f7d4a4" d="M240 150Q290 154 212 163T294 205H169Q125 179 206 168T240 150"/><g fill="#143f3c">${rep(46,j=>`<path transform="translate(${j<23?j*7:400-(j-23)*5},211) scale(${(1-(j%23)/27)*(.7+.65*Math.sin(j*47)**2)})" d="M-21 0L-10-26H-18L-8-50H-14L-6-71H-10L0-110 10-71H6L14-50H8L18-26H10L21 0Z"/>`)}</g>`,
 `<rect width="400" height="205" fill="#e9ae78"/><circle cx="77" cy="84" r="56" fill="#ffdc9e"/><path d="M0 183V140h28v-23h35v37h31V91h55v114H0" fill="#c57248"/><g transform="translate(130 24) skewY(-8)"><path d="M-36 75L150 5 340 75Z" fill="#944433" stroke="#ffe2b6" stroke-width="8"/><path fill="#3c4141" d="M-22 85H330V240H-22z"/>${rep(6,j=>`<g transform="translate(${j*53-13} 96)"><path fill="#fbcc91" d="M0 0h39v9h-5v7h-3l3 166H5L8 16H5V9H0z"/><path fill="#ca7855" d="M21 16h10l3 166H21z"/><path stroke="#995443" d="M5 10h30M13 20v140m6-140v140m6-140v140"/></g>`)}<path fill="#f7c18c" d="M-31 78H330V95H-31z"/></g>`,
 `<rect width="400" height="205" fill="#a9cbce"/><circle cx="114" cy="62" r="38" fill="#ffefc6"/><path fill="#f3edd8" d="M0 106L83 96 160 106 240 91 400 109V205H0"/><path fill="#458895" d="M0 114H400V205H0z"/>${rep(22,j=>`<path stroke="#bce1d7" d="M${(j*89)%380} ${118+j*4}h${10+j*3}"/>`)}<path fill="#24555b" d="M400 54L344 81 301 82 235 124 283 133 254 146 197 161 220 186 139 205H400"/><path fill="#89a176" d="M400 43L289 79 231 123 305 100 400 88z"/><g stroke="#173c4b" fill="none" stroke-width="3">${rep(5,j=>`<path transform="translate(${142+j*23} ${39+j*j*3}) scale(${1-j*.12})" d="M-13 -3Q-6-5 0 2Q4-6 12-7"/>`)}</g><path fill="#143e44" d="M0 146L123 205H0Z"/>`
@@ -52,6 +52,7 @@ u.onend=()=>{if(audio===u){audio=null;if(next)next();else stopAudio()}}
 u.onerror=()=>{if(audio===u){stopAudio();alert('朗读不可用，请检查设备的英语语音包。')}}
 speechSynthesis.speak(u)
 }
+rate=db.speed||1
 function play(i=0){
 if(i>=a.p.length)return stopAudio()
 speak(a.p[i][0],()=>play(i+1))
@@ -72,8 +73,8 @@ return html+E(s.slice(prev))
 }
 function reader(){selected="";
 let bilingual=a.p.every(p=>p[1]),mode=bilingual?db.mode:0
-main.innerHTML=`<div class=reader><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回列表</button><small>${E(a.m)}　${E(a.date)}</small></div><h1>${E(a.t)}</h1>${E(a.z)}　${E(a.by)}${a.daily?`<small style="margin-top:12px">${link(a.url,"Global Voices 原文")}　·　${link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}　·　中文机器翻译，仅供精读，未收录图片及独立引文</small>`:""}
-<div class=tools>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="stopAudio();db.mode=${i};save();reader()">${x}</button>`).join(''):''}<button id=play onclick="audio?stopAudio():play()">朗读全文</button><select aria-label=语速 onchange="rate=+this.value">${[.75,1,1.25].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">划词标注</button><small class=right>已读 ${record.done.length}/${a.p.length}</small></div>
+main.innerHTML=`<div class="reader ${db.width||'wide'} ${db.parallel&&mode===1?'parallel':''}" style="--size:${db.size||23}px;--leading:${db.leading||1.78}"><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回列表</button><small>${E(a.m)}　${E(a.date)}</small></div><h1>${E(a.t)}</h1><div class=subtitle>${E(a.z)}</div><div class=byline>${E(a.by)}</div>${a.daily?`<small class=source style="margin-top:8px">${link(a.url,"Global Voices 原文")}　·　${link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}　·　中文机器翻译，仅供精读，未收录图片及独立引文</small>`:""}
+<div class=tools><div class=seg>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="formatChange('mode',${i})">${x}</button>`).join(''):''}</div>${mode===1?`<button class="desktop ${db.parallel?'on':''}" onclick="formatChange('parallel',!db.parallel)">左右对照</button>`:''}<button onclick="typography()">Aa 排版</button><button id=play onclick="audio?stopAudio():play()">朗读全文</button><select aria-label=语速 onchange="rate=+this.value;db.speed=rate;save()">${[.75,1,1.25].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">划词标注</button><small class=right>已读 ${record.done.length}/${a.p.length}</small><i class=readmeter style="width:${100*record.done.length/a.p.length}%"></i></div>
 ${a.p.map(([en,zh],i)=>`<section id=p${i} class=block><div class=flex>§ ${String(i+1).padStart(2,'0')}<button onclick="speak(a.p[${i}][0])">▷ 朗读</button><button class="right ${record.done.includes(i)?'done':''}" onclick="done(${i})">${record.done.includes(i)?'✓ 已读':'标为已读'}</button></div>${mode!==2?`<p class=en lang=en>${marked(en)}</p>`:''}${mode!==0?`<p class=zh>${E(zh)}</p>`:''}</section>`).join('')}
 <footer>${a.daily?link(a.url,'查看原文及图文资料'):a.url?link(a.url,'公版原文 · 选段分段及中文译注由本站整理'):'个人导入'} </footer><button class=primary onclick="record.done=a.p.map((_,i)=>i);record.pos=0;save();go(3)">完成阅读 ✓</button></div>`
 }
@@ -114,4 +115,20 @@ if(!save()){db.imports.pop();return err('存储空间不足')}
 dlg.close();go(0);read(all().length-1)
 }}
 go(0)
+
+
+
+function formatChange(key,val){
+ const anchor=Array.from(document.querySelectorAll('.block')).find(el=>el.getBoundingClientRect().bottom>$('.tools').offsetHeight+12)
+ const top=anchor?.getBoundingClientRect().top
+ db[key]=val;if(key==='width')db.parallel=false;save();stopAudio();reader()
+ if(top<100&&anchor){let current=$('#'+anchor.id);scrollBy(0,current.getBoundingClientRect().top-Math.max(top,100-current.offsetHeight))}
+}
+function typography(){
+ modal('阅读排版',`<label class=pref>正文宽度<select onchange="formatChange('width',this.value)">${[['compact','紧凑'],['wide','宽版'],['fluid','铺满']].map(([k,v])=>`<option value="${k}" ${(db.width||'wide')===k?'selected':''}>${v}</option>`).join('')}</select></label>
+ <label class=pref>文字大小<select onchange="formatChange('size',+this.value)">${[19,21,23,25,28,32].map(x=>`<option value="${x}" ${(db.size||23)===x?'selected':''}>${x} px</option>`).join('')}</select></label>
+ <label class=pref>段内行距<select onchange="formatChange('leading',+this.value)">${[1.55,1.78,2,2.2].map(x=>`<option value="${x}" ${(db.leading||1.78)===x?'selected':''}>${x} 倍</option>`).join('')}</select></label>
+ <div class="pref"><button onclick="db.size=23;db.leading=1.78;db.parallel=false;formatChange('width','wide');dlg.close()">恢复默认</button><button class=primary onclick="dlg.close()">完成</button></div>`)
+}
+
 
