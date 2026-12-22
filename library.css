@@ -1,0 +1,97 @@
+.issue.journal{position:static;clip-path:none;width:auto;height:auto;overflow:visible;font-size:17px}
+body:has(.issue) nav button{font-size:16px}
+body:has(.issue) header .primary,body:has(.issue) header .theme{font-size:15px}
+body:has(.issue) header .theme{margin-right:118px}
+.journalHead,.journalBar,.journalActions,.filterLine,.journalMeta,.journalSearch{display:flex;align-items:center;flex-wrap:wrap}
+.journalHead,.journalBar{justify-content:space-between;gap:16px}
+.journalHead{padding:36px 0 25px;border-bottom:1px solid var(--rule)}
+.journalHead h1{font:600 34px/1.23 "Songti SC",SimSun,serif;letter-spacing:.045em}
+.journalHead h1 i{display:inline-block;color:var(--accent);font:italic 24px/1.25 var(--display);margin-left:18px;letter-spacing:0}
+.journalSearch{gap:10px;flex-wrap:nowrap;width:min(330px,100%);border-bottom:1px solid var(--line);padding:6px 0}
+.journalSearch:focus-within{border-color:var(--ink)}
+.journal .journalSearch input{background:none;width:100%;min-width:0;color:inherit;border:none;outline:none;font-size:16px;padding:3px 0}
+.journalSearch svg{flex:none}
+.journalBar{padding:17px 0;border-bottom:1px solid var(--line)}
+.journalBar h2{font:500 21px/1.35 var(--sans)}
+.journalActions,.filterLine{gap:12px 24px;font-size:16px}
+.journalActions{color:var(--ink)}
+.journalActions button,.filterLine button,.journalActions a{padding:5px 0;white-space:nowrap;border-radius:0}
+.journalActions button:hover,.journalActions a:hover,.filterLine button:hover,.journal .wordSource:hover,.journal .reviewGo{color:var(--accent)}
+.journalActions button:hover,.journalActions a:hover{text-decoration:underline;text-underline-offset:5px}
+.journalActions span{font-size:14px;opacity:.85}
+.journal button[aria-pressed=true]{color:var(--accent);font-weight:600}
+.journalBar i{font:italic 17px var(--display);margin-left:8px;opacity:.75}
+.pubSpread{display:grid;grid-template-columns:minmax(235px,25%) minmax(0,1fr);gap:4%;padding-top:22px}
+.pubRail{border-right:1px solid var(--line);padding-right:11%}
+.pubChoices{position:sticky;top:14px;max-height:calc(100vh - 32px);overflow:auto;scrollbar-width:thin}
+.pubChoices button{display:block;text-align:left;width:100%;padding:12px 0;border-radius:0;border-bottom:1px solid var(--line);line-height:1.25}
+.pubChoices button:first-child{padding:0 0 17px}
+.pubChoices button:not(:first-child) span{font:22px/1.18 var(--display)}
+.pubChoices button small{font-size:14px;margin-top:4px}
+.pubChoices button[aria-pressed=true]{border-color:var(--accent)}
+.pubRail select{display:none}
+.pubResults .journalBar{padding-top:0}
+.pubEntry,.wordEntry,.historyEntry{display:grid;align-items:center;width:100%;text-align:left;gap:26px;min-width:0;padding:25px 0;border-bottom:1px solid var(--line);border-radius:0;overflow-wrap:anywhere}
+.pubEntry{grid-template-columns:minmax(0,1fr) auto}
+.journal h3{font:400 clamp(24px,2.05vw,31px)/1.21 var(--display);letter-spacing:-.015em;text-wrap:pretty}
+.journalMeta{gap:4px 16px;font-size:14px;color:var(--ink);margin-bottom:8px}
+.journalMeta cite{font:italic 17px var(--display);color:var(--accent)}
+.outArrow{font:22px var(--sans);color:var(--ink)}
+.journal .pubEntry:hover,.journal .historyEntry:hover{color:inherit}
+.journal .pubEntry:hover h3,.journal .historyEntry:hover h3{color:var(--accent)}
+.wordEntry{grid-template-columns:minmax(0,28%) minmax(0,1fr) auto}
+.wordEntry h3{font-size:clamp(26px,2.25vw,34px)}
+.wordEntry small{margin-top:6px;font-size:14px}
+.wordEntry p{white-space:pre-line;font-size:18px;line-height:1.75}
+.wordSource{font:italic 17px/1.35 var(--display);opacity:.8;margin-top:7px;text-align:left;overflow-wrap:anywhere}
+.wordEntry .journalActions{gap:18px}
+.wordEntry .removeWord{font-size:14px;opacity:.75}
+.dayHeading{font:500 16px/1.4 var(--sans);padding:27px 0 12px;border-bottom:1px solid var(--rule);letter-spacing:.06em}
+.historyEntry{grid-template-columns:17% minmax(0,1fr) auto}
+.journalArt{aspect-ratio:1.85;width:100%}
+.journal .featureZh{font-size:16px;margin-top:6px}
+.journalProgress{display:grid;gap:7px;font-size:15px;color:var(--ink)}
+.journalProgress progress{appearance:none;width:100%;min-width:0;height:3px;border:0;background:var(--line);accent-color:var(--ink)}
+.journalProgress progress::-webkit-progress-bar{background:var(--line)}
+.journalProgress progress::-webkit-progress-value{background:var(--ink)}
+.emptyLibrary{text-align:center;padding:68px 12px}
+.emptyLibrary button{color:var(--accent);margin-top:20px}
+@media(max-width:960px){
+.pubSpread{grid-template-columns:1fr;gap:12px}
+.pubRail{border:0;padding:0;min-width:0}
+.pubRail select{display:block;font-size:17px;width:100%;max-width:100%;padding:10px;color:inherit}
+.pubChoices{display:none}
+.historyEntry{gap:16px}
+.wordEntry{grid-template-columns:30% minmax(0,1fr);gap:10px 18px}
+.wordEntry .journalActions{grid-column:2}
+}
+@media(max-width:700px){
+body:has(.issue) nav button{font-size:15px}
+body:has(.issue) header .theme{margin-right:12px}
+body:has(.issue) header .theme,body:has(.issue) header .primary{font-size:14px}
+.journalHead{padding:12px 0 14px;gap:14px}
+.journalHead h1{font-size:28px}
+.journalHead h1 i{margin-left:12px;font-size:20px}
+.journalSearch{width:100%;border:0;padding:0}
+.journalSearch:focus-within{box-shadow:0 1px var(--accent)}
+.journalBar{gap:8px;padding:10px 0}
+.journalActions,.filterLine{gap:6px 18px;font-size:15px}
+.journalBar i{font-size:15px;margin-left:5px}
+.journalMeta{gap:4px 10px;font-size:13px}
+.journalMeta cite{font-size:16px}
+.journal h3{font-size:22px}
+.pubEntry{gap:8px;padding:20px 0}
+.pubSpread{padding-top:14px}
+.wordEntry{display:block;padding:19px 0}
+.wordEntry h3{font-size:27px}
+.wordEntry p{margin-top:8px;font-size:17px}
+.wordEntry .journalActions{margin-top:9px;gap:24px}
+.historyEntry{grid-template-columns:23% minmax(0,1fr);gap:13px;align-items:start;padding:18px 0}
+.journalArt{aspect-ratio:1.15;margin-top:4px}
+.journalProgress{grid-column:2;display:flex;align-items:center;font-size:14px;gap:14px}
+.journalProgress span{white-space:nowrap}
+.journalProgress progress{max-width:94px;flex:1}
+.journal .featureZh{font-size:15px}
+.dayHeading{padding-top:20px;font-size:15px}
+}
+.night .journal .journalSearch input{background:transparent;color:inherit}.night .journalSearch input::placeholder{color:#b4c3be}.journal .pubChoices button:focus-visible{outline-offset:-2px}

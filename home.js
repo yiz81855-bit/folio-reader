@@ -52,8 +52,6 @@ function home(){
  const latest=items.filter(x=>db.read[x.i]&&x.progress<1).sort((a,b)=>db.read[b.i].time-db.read[a.i].time)[0]
  const options=(arr,v)=>arr.map(([k,l])=>`<option value="${E(k)}" ${k===v?'selected':''}>${E(l)}</option>`).join('')
  const select=(label,key,arr,v)=>`<select aria-label="${label}" onchange="${key}=this.value;list()">${options(arr,v)}</select>`
- const today=new Date()
- $('header .dateline').innerHTML=`<time>${today.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</time><span>${today.toLocaleDateString('zh-CN',{weekday:'long'})}　/　外刊精读</span>`
  const stories=[1,0,2].filter(i=>picks[i]).map((i,j)=>{
   const x=picks[i]
   const label=['泛读','今日精读','拓展'][i]

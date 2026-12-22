@@ -15,25 +15,15 @@ for(let x of daily.articles){
 const get=n=>n<0?daily.articles[-1-n]:all()[n]
 const all=()=>[...seed,...db.imports],notify=s=>{$('#note').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#note').textContent='',2800)}
 function go(n){sectionKey="reading";pauseClock();fresh=false;topic="";spanKey="";order="fit";level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
-function draw(){if(focusMode)setFocus(false);
+function draw(){masthead();if(focusMode)setFocus(false);
 $('nav').innerHTML=['精读书架','外刊目录','生词本','阅读记录'].map((s,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})">${s}</button>`).join('')
-if(page===0){home();return}
-main.innerHTML=`<div class="flex spread"><h1>${['书架','外刊目录','生词本','阅读记录'][page]}</h1>${page<2?`<div class="flex filters">${page===0?`<select aria-label="按难度筛选" onchange="level=this.value;list()"><option value="">全部难度</option>${ranks.map((t,i)=>`<option value="${i}" ${level===String(i)?"selected":""}>${t}</option>`).join("")}</select>`:""}<input type=search placeholder="搜索标题或刊物" oninput="query=this.value.toLowerCase().trim();window.list()"></div>`:''}${page===3?`<div class=flex><button class=soft onclick="reflectionList()">阅读笔记</button><button class=soft onclick="reviewShelf()">练习记录</button><button class=soft onclick="progressReport()">统计</button></div>`:""}</div><div id="list"></div>`
-list()
+if(page===0)home();else libraryPage()
 }
 function link(url,label){return `<a target="_blank" rel="noopener noreferrer" href="${E(url)}">${E(label)} ↗</a>`}
 function list(){
-let archives=['https://www.theatlantic.com/magazine/backissues/','https://archive.nationalgeographic.com/','https://www.economist.com/weeklyedition/archive'];let out=$('#list'),items=[...daily.articles.map((x,i)=>({...x,i:-1-i})).sort((a,b)=>b.date.localeCompare(a.date)),...all().map((x,i)=>({...x,i}))],match=x=>x.toLowerCase().includes(query),tabs=arr=>`<div class=tabs>${['',...new Set(arr)].map((s,i)=>`<button class="${filter===s?'on':''}" onclick="filter=this.dataset.f;list()" data-f="${E(s)}">${E(s||'全部')}</button>`).join('')}</div>`,none='<footer>暂无内容</footer>'
+const items=[...daily.articles.map((x,i)=>({...x,i:-1-i})).sort((a,b)=>b.date.localeCompare(a.date)),...all().map((x,i)=>({...x,i}))],match=x=>x.toLowerCase().includes(query)
 if(page===0){shelf(items);return}
-if(page===1){
-out.innerHTML=`<div class=grid>${pubs.map(([m,z,u],i)=>`<button class=card onclick="filter=filter===pubs[${i}][0]?'':pubs[${i}][0];list()" style="${filter===m?'border-color:#174f47':''}"><div class="flex pad"><div class="badge b${i}">${m[0]}</div><div><h3>${m}</h3>${z}</div></div></button>`).join('')}</div><div class="flex spread"><h2>${filter||'近期目录'}</h2>${filter?link(pubs.find(x=>x[0]===filter)[2],'刊物主页')+'　'+(daily.feeds[filter]?'更新于 '+stamp(daily.feeds[filter].date):link(archives[pubs.findIndex(x=>x[0]===filter)],'往期归档')):''}</div>${filter==='The Atlantic'?'<p>'+link('https://www.theatlantic.com/magazine/toc/2025/02/','2025 年 2 月刊')+'　'+link('https://www.theatlantic.com/magazine/toc/2025/01/','2025 年 1 月刊')+'</p>':''}<div class=list>${pubs.slice().sort((a,b)=>Number(!!daily.feeds[b[0]])-Number(!!daily.feeds[a[0]])).flatMap(([m,z,u,rows])=>rows.filter(r=>(!filter||filter===m)&&match(m+z+r.join(' '))).map(([c,t,url,d])=>`<a class=row href="${E(url)}" target=_blank rel=noreferrer><div><h3>${E(t)}</h3><small>${m}　·　${E(c)}　${E(d)}</small></div><span>原文 ↗</span></a>`)).join('')||none}</div>`;return}
-if(page===2){
-let due=db.words.filter(x=>x.due<=Date.now())
-out.innerHTML=`<div class="flex spread" style="margin-top:20px"><span><button class=soft onclick="notebook()">摘录句库</button>　共 ${db.words.length} 词${due.length?' · 待复习 '+due.length:''}</span><button class=primary onclick="begin()" ${db.words.length?'':'disabled'}>${due.length?'开始复习':'自由复习'}</button></div><div class=list>${db.words.map((x,i)=>`<div class=row><div><h3>${E(x.w)}</h3>${E(x.z)}<small>${E(get(x.id).t)} · ${x.due>Date.now()?new Date(x.due).toLocaleDateString():'待复习'}</small></div><span><button onclick="speak(db.words[${i}].w)">朗读</button>　<button onclick="read(${x.id})">原文</button>　<button onclick="db.words.splice(${i},1);save();list()">移除</button></span></div>`).join('')||'<footer>暂无收藏词句</footer>'}</div>`;return}
-let rows=items.filter(x=>(page!==0||!level||difficulty(x).rank===Number(level))&&match(x.m+x.t+x.z+x.c+x.date)&&(!filter||x.c===filter))
-if(page===3)rows=rows.filter(x=>db.read[x.i]).sort((x,y)=>db.read[y.i].time-db.read[x.i].time)
-let prog=x=>Math.round((db.read[x.i]?.done.length||0)*100/x.p.length)
-out.innerHTML=`<div class=list>${rows.map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.c)}</span><div><h3>${E(x.t)}</h3><small>${E(x.m)}　${E(x.date)} · ${badge(x)}</small></div><span>${prog(x)?prog(x)+'%':'继续'}</span></button>`).join('')||none}</div>`
+$("#list").innerHTML=page===1?pubIndex(match):page===2?wordLedger(match):readingJournal(items,match)
 }
 
 let audio,record,selected='',audioIdx=-1,audioMode='',audioPaused=false
