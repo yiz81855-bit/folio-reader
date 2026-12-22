@@ -54,7 +54,7 @@ function home(){
  const select=(label,key,arr,v)=>`<select aria-label="${label}" onchange="${key}=this.value;list()">${options(arr,v)}</select>`
  main.innerHTML=`${readingDesk(items,latest,picks)}<div class="flex spread issue"><h1>今日三篇</h1><small>${new Date().toLocaleDateString('zh-CN',{month:'long',day:'numeric',weekday:'long'})}</small></div>
  <div class="edition">${picks.map((x,j)=>`<button class="pick" onclick="read(${x.i})">${cover(x,j===0?"lead":"side")}<div class="story">
- <div class="kicker">0${j+1}　${['泛读','精读','拓展'][j]}　·　${E(x.subject)} · ${E(x.m)}</div>
+ <div class="kicker">${['泛读','精读','拓展'][j]}　/　${E(x.subject)}　·　${E(x.m)}</div>
  <h3 lang=en>${E(x.t)}</h3>${x.z?`<div class="sub">${E(x.z)}</div>`:''}
  <small>${badge(x)} · ${E(x.date.slice(0,4))}${x.s.yes+x.s.no?' · 已知 '+x.s.rate:' · 约 '+Math.ceil(x.d.total/120)+' 分钟'}</small></div></button>`).join('')}</div>
  <div class="flex spread shelfHead"><h2>书架</h2>${batch?`<button class="soft" id="fresh" onclick="fresh=!fresh;sectionKey='reading';topic=spanKey=level=query='';home()"></button>`:""}</div>
