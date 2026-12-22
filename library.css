@@ -95,3 +95,58 @@ body:has(.issue) header .theme,body:has(.issue) header .primary{font-size:14px}
 .dayHeading{padding-top:20px;font-size:15px}
 }
 .night .journal .journalSearch input{background:transparent;color:inherit}.night .journalSearch input::placeholder{color:#b4c3be}.journal .pubChoices button:focus-visible{outline-offset:-2px}
+
+/* Folio / feature pages */
+body:has(.reader) header>div{padding-top:10px}
+body:has(.reader) .brand{font-size:56px;padding-bottom:8px}
+body:has(.reader) .dateline{display:none}
+body:has(.reader) nav{height:41px}
+.reader>.flex:first-child{margin:21px 0 0;gap:8px}
+.reader>.flex:first-child small{margin:0 auto;font:italic 16px/1.4 Georgia,serif;color:var(--accent);text-align:center}
+.reader>.flex:first-child button{margin:0;padding:0;font-size:14px}
+.reader .ratingInfo .rank{background:none;color:inherit;border:none;padding:0;font-size:inherit}
+.reader .articleIntro{margin:27px 0 0;gap:5%}
+.reader .front{width:38%;border-radius:0;aspect-ratio:1.55}
+.reader .articleIntro h1{font:normal clamp(36px,3.65vw,56px)/1.1 Georgia,serif;letter-spacing:-.024em;text-wrap:balance;margin:0}
+.reader .subtitle{font:normal 20px/1.6 Georgia,"Songti SC",SimSun,serif;margin-top:17px;letter-spacing:.035em}
+.reader .byline{font:15px/1.6 Georgia,serif;margin:18px 0;overflow-wrap:anywhere}
+.reader .tools{border-top:1px solid var(--rule);margin-bottom:12px;font-size:15px}
+.reader .tools .seg,.reader .tools .seg .on{background:none;padding-inline:0}
+.reader .tools .seg button{min-width:34px;padding:5px}
+.reader .tools .seg .on{color:var(--accent);box-shadow:inset 0 -2px var(--accent);border-radius:0}
+.reader .tools .focusBtn{margin:0}
+.reader .tools .moreBtn{margin-left:auto;color:var(--accent);font-weight:600}
+.reader .tools .moreBtn:after{content:'⌄';margin-left:6px}
+.reader .tools .moreBtn[aria-expanded=true]:after{content:'⌃'}
+.reader .tools #readCount{margin-left:8px;font-variant-numeric:tabular-nums}
+body:not(.focus) .reader .tools>.theme{display:none}
+.reader .studyStrip{padding:15px 0 19px;gap:14px}
+.reader .studyStrip .worklinks{width:100%;font-size:16px;gap:8px 14px;color:inherit;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.reader .worklinks button:nth-child(-n+2){color:var(--accent)}
+.reader .extraPrefs{flex-wrap:wrap;gap:3px}
+.reader .block .en{font-family:Georgia,"Times New Roman",serif;text-wrap:pretty;overflow-wrap:anywhere}
+.reader[data-font=clean] .block .en{font-family:var(--sans)}
+.reader[data-font=classic] .block .en{font-family:"Times New Roman",serif}
+.reader .block .zh{overflow-wrap:anywhere;line-height:1.95}
+.reader:not(.parallel) .en+.zh{margin-top:12px;color:#595952;font-size:calc(var(--size)*.82)}
+.night .reader:not(.parallel) .en+.zh{color:#bdc5be}
+.reader:not(.parallel) #p0 .en:first-letter{font-size:1.65em;color:var(--accent);line-height:1}
+.seminar details{line-height:1.8;margin:8px 0}
+.seminar summary{cursor:pointer;font-size:14px;color:var(--accent)}
+@media(max-width:700px){
+body:has(.reader) .brand{font-size:44px}
+.reader>.flex:first-child{margin-top:15px}
+.reader>.flex:first-child small{font-size:14px;flex:1;min-width:70px}
+.reader>.flex:first-child button{font-size:13px}
+.reader .articleIntro{display:block;margin-top:17px}
+.reader .articleIntro h1{font-size:clamp(30px,7.8vw,39px);line-height:1.14;text-wrap:pretty}
+.reader .subtitle{font-size:17px;margin-top:10px}
+.reader .articleIntro .front{width:100%;aspect-ratio:2.25;margin-top:17px;max-height:225px}
+.reader .byline{font-size:14px;margin:12px 0}
+.reader .tools .seg button{min-width:25px}
+.reader .tools .moreBtn{margin-left:0}
+.reader .tools{margin-bottom:5px}
+.reader .studyStrip .worklinks{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:15px}
+.reader .worklinks button{text-align:left}
+.reader .block .en{font-size:calc(var(--size)*.93)}
+}

@@ -33,10 +33,10 @@ function outline(){
  const head=anchorAt(i),link=en.match(/\b(however|in contrast|although|nevertheless|yet|but|instead|for example|for instance|because|as a result|therefore|thus|overall|in conclusion)\b/i)?.[0]
  const role=link?frameFor(link)[0]?frameFor(link)[1]:'归纳':/\b(survey|methods|conducted|randomized|interviews)\b/i.test(en)?'研究方法':/\b(results|found|findings|showed)\b/i.test(en)?'研究发现':i===0?'引入':i===a.p.length-1?'收束':'展开'
  const stage=labels?.[i]||role;stages.push(stage)
- const result=`<article>${ref(i)} <b>${E(stage)}</b>${link?`<small>${E(link)} · ${role}</small>`:''}<p lang=en>${E(head)}</p><button onclick="sentences(${i})">选句仿写 →</button></article>`
+ const result=`<article>${ref(i)} <b>${E(stage)}</b>${link?`<small>${E(link)} · ${role}</small>`:''}<p lang=en>${E(head)}</p>${a.p[i][1]?`<details><summary>本段译文</summary>${E(a.p[i][1])}</details>`:''}<button onclick="sentences(${i})">选句仿写 →</button></article>`
  return result
  })
- workshop('篇章脉络',`<div class=route>${stages.filter((x,i,arr)=>x!==arr[i-1]).map(E).join(' → ')}</div>${rows.join('')}`)
+ workshop('段落大意与逻辑',`<small>${labels?'分段导读 · 英文关键句自动提取':'按原文自动提取关键句，段落作用供参考'}</small><div class=route>${stages.filter((x,i,arr)=>x!==arr[i-1]).map(E).join(' → ')}</div>${rows.join('')}`)
 }
 function stance(){
  const guide=guides[id]
