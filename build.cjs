@@ -15,7 +15,14 @@ const bank=JSON.parse(r('questions.json'))
 for(const [id,rows] of Object.entries(bank)){
  if(rows.length!==5||rows.some(q=>q.length!==8||!syntax[id]?.[+q[0]-1]||new Set(q.slice(3,7)).size!==4))throw Error('Invalid questions '+id)
 }
-const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'\n'+r('library.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('reflect.js')+'\n'+r('covers.js')+'\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+r('workshop.js')+'\n'+r('library.js')+'\n'+r('home.js'))+"\n"+r('reading.js'))
+const briefs=JSON.parse(r('briefs.json'))
+for(const x of [...feed.articles,...require('vm').runInNewContext(r('data.js')+';seed')]){
+ const b=briefs[x.url]
+ if(!b)continue
+ if(b.key!==require('crypto').createHash('sha256').update(JSON.stringify(x.p.map(p=>p[0]))).digest('hex')){delete briefs[x.url];continue}
+ if(b.rows.length!==x.p.length||b.rows.some(v=>!/[一-龥]/.test(v)))throw Error('Incomplete brief '+x.url)
+}
+const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'\n'+r('library.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('reflect.js')+'\n'+r('covers.js')+'\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+'const briefs='+JSON.stringify(briefs)+';'+r('workshop.js')+'\n'+r('library.js')+'\n'+r('home.js'))+"\n"+r('reading.js'))
 new Function(s.split('<script>')[1].split('</script>')[0])
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',s)

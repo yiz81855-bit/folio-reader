@@ -150,3 +150,13 @@ body:has(.reader) .brand{font-size:44px}
 .reader .worklinks button{text-align:left}
 .reader .block .en{font-size:calc(var(--size)*.93)}
 }
+
+.seminar .ideas h3{font:500 19px/1.65 var(--sans);margin:9px 0;color:inherit}
+.seminar .ideas>.route{display:flex;gap:6px;flex-wrap:wrap;align-items:center;line-height:1.7}
+.seminar .ideas .route button{font-size:15px;color:inherit;padding:3px}
+.seminar .ideas .route button:hover{text-decoration:underline}
+.seminar .ideas article{scroll-margin-top:64px}
+.seminar .exercise{border-left:2px solid var(--accent);padding:0 16px;line-height:1.8;margin:20px 0}
+.seminar .exercise div{font:18px/1.7 Georgia,serif;margin:4px 0}
+.seminar .exercise h4{margin:14px 0 2px}
+.seminar .exercise small{display:block;font-size:15px}
