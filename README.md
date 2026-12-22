@@ -23,3 +23,9 @@ exam.json 依据 ECDICT 的 cet6 和 ky 标签提取，保留部分无歧义的�
 journals.py 从 Crossref 获取出版方提交的摘要，只接受明确标为正式发表版（vor）、已生效的 CC BY 4.0 条目。保留作者、期刊、日期、DOI、许可，去除结构化小标题、重新分段并加中文机译。正文以原文为准。授权说明 https://creativecommons.org/licenses/by/4.0/ 。标题及部分术语可经人工调整。
 
 每日按北京时间去重，优先添加 Global Voices 和研究摘要，共至多两篇。无合格新稿时依次尝试 reserve.json 中尚未使用的预译条目和较早的期刊记录。备用稿由原始期刊条目按上述标准预筛，保留原发表日期。added 为站内入库日期。严禁重排或删除 daily.json 的 articles，旧记录依赖数组位置。新刊物须核实许可、加入 journals.py 的 ISSN 列表并核对 DOI 前缀白名单。
+
+### 外刊正文优先（取代上文的摘要补位策略）
+
+每日优先从 Global Voices 和 Our World in Data 各选一篇，通过许可、原文完整性及长度检查后翻译。没有新稿时尝试往期报道，不用论文摘要补足数量。周日有一篇全文时可另加一篇授权摘要。并非每天都有可用新稿。正文库仅收录 kind=feature 的文章，原有记录保持顺序和编号。全文指英文文字正文，不含原网页图表、媒体、文献注释和导航。中文翻译非官方，原发日期见阅读页。
+
+来源规则见 https://ourworldindata.org/faqs 和 https://globalvoices.org/about/global-voices-attribution-policy/ 。自动检查无法代替人工审核。新增来源要核对权利、署名、文章链接、许可链接和翻译声明。

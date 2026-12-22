@@ -876,6 +876,1549 @@
     ]
    ],
    "added": "2026-12-22"
+  },
+  {
+   "t": "How unequal were pre-industrial societies?",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/how-unequal-were-pre-industrial-societies",
+   "date": "2013-12-02",
+   "by": "Max Roser",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "经济商业",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "工业化以前的社会有多不平等？",
+   "p": [
+    [
+     "Research by Milanovic, Lindert, and Williamson gives us some insight into how incomes were distributed in the distant past.",
+     "米兰诺维奇，林德特和威廉森的研究让我们对收入在遥远的过去是如何分配的有了一些洞察力。"
+    ],
+    [
+     "Thanks to data from household surveys and income tax records, we have a good understanding of the extent of inequality in many countries today, and how this has changed over the past decades or even the past century. But how unequal were pre-industrial societies?",
+     "由于来自家庭调查和所得税记录的数据，我们清楚地了解了今天许多国家的不平等程度，以及过去几十年甚至上个世纪中这种情况是如何变化的。但工业化前社会有多不平等？"
+    ],
+    [
+     "To answer this question, Milanovic, Lindert, and Williamson investigated the estimates for levels of pre-industrial inequality in their paper “Ancient Inequality”. Most of their estimates (18 of the 28) of pre-industrial inequalities are based on so-called “social tables”. In these tables, social classes (or groups) “are ranked from the richest to the poorest with their estimated population shares and average incomes”.",
+     "为了回答这个问题，Milanovic、Lindert和Williamson在其论文“古老的不平等”中调查了对工业前不平等程度的估计。他们对工业化前不平等的估计大多(28人中的18人)以所谓的“社会表格”为依据。在这些表格中，社会阶层(或群体)“以其估计的人口份额和平均收入，从最富有者到最贫穷者”。"
+    ],
+    [
+     "The following chart shows the level of economic inequality in pre-industrial societies compared to the levels of prosperity in those same societies. Inequality is measured with the Gini coefficient, and prosperity is measured by the gross domestic income per capita, adjusted for price differences to make comparisons possible.",
+     "下图显示了工业化前社会的经济不平等程度与这些社会繁荣程度的对比。不平等用基尼系数衡量，繁荣用人均国内总收入衡量，并按价格差异进行调整，以便进行比较。"
+    ],
+    [
+     "The chart also shows a curve which the authors call the “Inequality Possibility Frontier” (IPF). The idea behind this curve is that in a very poor society, inequality cannot be very high. Imagine if the average income level were just the bare minimum to survive. In such an economy, there could not possibly be any inequality, as this would necessarily mean that some people have to be below the minimum income level on which they could survive.",
+     "该图还显示了一个曲线，作者称之为“不平等的可能边界”。这一曲线背后的想法是，在一个非常贫穷的社会里，不平等不可能非常高。想象一下，如果平均收入水平只是生存的最低限度。在这种经济中，不可能有任何不平等，因为这必然意味着有些人必须低于他们能够生存的最低收入水平。"
+    ],
+    [
+     "When the average income is a little higher, it is possible to have a small level of inequality. And at higher incomes the possible level of inequality can be higher still. The IPF shows how the maximum possible inequality increases with a higher average income.",
+     "当平均收入稍高时，就可能存在小程度的不平等。在收入较高的情况下，可能存在的不平等程度还会更高。森林小组表明，如果平均收入较高，最大的不平等将如何增加。"
+    ],
+    [
+     "The authors found that many pre-industrial societies are clustered along the IPF. This means that in these societies, inequality was as high as it possibly could have been.",
+     "作者们发现，许多工业化前社会都是沿着森林小组分组的。这意味着在这些社会中，不平等的程度尽可能高。"
+    ],
+    [
+     "In the cases of Holland and England, we see that during their early development, they moved away from the IPF, and the level of inequality was no longer at the maximum.",
+     "就荷兰和英格兰而言，我们看到，在它们早期发展的过程中，它们脱离了森林小组，不平等的程度不再达到最大程度。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "作者凭什么推测工业化以前的收入分配？找出估计过程中的假设。"
+  },
+  {
+   "t": "There is a 'happiness gap' between East and West Germany",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/there-is-a-happiness-gap-between-east-and-west-germany",
+   "date": "2017-06-17",
+   "by": "Esteban Ortiz-Ospina",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "心理行为",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "德国东西部之间的幸福感差距",
+   "p": [
+    [
+     "In global surveys of happiness and life satisfaction, Germany usually ranks high. However, these national averages mask large inequalities. In the map shown we focus on regional inequalities—specifically the gap in life satisfaction between West and East Germany.",
+     "在对幸福和生活满意度的全球调查中，德国通常名列前茅。然而，这些全国平均数掩盖了巨大的不平等。在地图中，我们注重区域不平等问题，特别是西德和东德在生活满意度方面的差距。"
+    ],
+    [
+     "This map plots self-reported life satisfaction in Germany (using the 0-10 Cantril Ladder question), aggregating averages scores at the level of Federal States. What stands out is a clear divide between the East and the West, along the political division that existed before the reunification of Germany in 1990.",
+     "这幅地图描绘了德国自报的生活满意度(使用0-10坎特里尔梯子问题),汇总了联邦州一级的平均分数。突出的是东西方之间的明显分歧，沿着1990年德国统一前存在的政治分裂。"
+    ],
+    [
+     "For example, the difference in levels between neighboring Schleswig-Holstein (in West Germany) and Mecklenburg-Vorpommern (in East Germany) are similar to the difference between Sweden and the US – a considerable contrast in self-reported life satisfaction.",
+     "例如，相邻的石勒苏益格-荷尔斯泰因(在西德)和梅克伦堡-沃波默恩(在东德)之间的水平差异与瑞典和美国的差别类似 — — 这在自报的生活满意度上是一个相当大的对比。"
+    ],
+    [
+     "Several academic studies have looked more closely at this 'happiness gap' in Germany using data from more detailed surveys, such as the German Socio-Economic Panel (e.g. Petrunyk and Pfeifer 2016). These studies provide two main insights:",
+     "一些学术研究更仔细地研究了德国的这种\"幸福差距\",利用了德国社会经济小组(例如。Petrunyk和Pfeifer 2016). (原始内容存档于2017-09-22).这些研究提供了两个主要的见解:"
+    ],
+    [
+     "First, the gap is partly driven by differences in household income and employment. But this is not the only aspect; even after controlling for socioeconomic and demographic differences, the East-West gap remains significant.",
+     "第一，这一差距部分是由家庭收入和就业差异造成的。但这并不是唯一的方面;即使在控制了社会经济和人口差异之后，东西方的差距仍然很大。"
+    ],
+    [
+     "And second, the gap has been narrowing in recent years, as the chart shows. In fact, the finding that the gap is narrowing is true both for the raw average differences, as well as for the 'conditional differences' (i.e. the differences that are estimated after controlling for socioeconomic and demographic characteristics).",
+     "其次，正如图表所示，近年来差距一直在缩小。事实上，关于差距正在缩小的结论既适用于原始平均差异，也适用于“有条件差异”(即控制社会经济和人口特征后估计的差异)。"
+    ],
+    [
+     "The observation that socioeconomic and demographic differences do not fully predict the observed East-West differences in self-reported happiness is related to a broader empirical phenomenon: Culture and history matter for self-reported life satisfaction—and in particular, ex-communist countries tend to have a lower subjective well-being than other countries with comparable levels of economic development.",
+     "认为社会经济和人口差异不能充分预测所观察到的自报幸福的东西方差异，这与更广泛的实证现象有关:文化和历史对于自报的生活满意度很重要——特别是前共产主义国家往往比经济发展水平相当的其他国家主观福祉较低。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "全国平均数掩盖了哪些地区差异？留意作者怎样解释差距的变化。"
+  },
+  {
+   "t": "The Internet's history has just begun",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/internet-history-just-begun",
+   "date": "2018-10-03",
+   "by": "Max Roser",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "科技创新",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "互联网的历史才刚刚开始",
+   "p": [
+    [
+     "The Internet's history goes back some decades by now – email has been around since the 1960s, file sharing since at least the 1970s, and TCP/IP was standardized in 1982.",
+     "互联网的历史可以追溯到几十年前 — — 自20世纪60年代起，电子邮件就一直存在，至少20世纪70年代开始文件共享，TCP/IP在1982年实现标准化。"
+    ],
+    [
+     "But it was the creation of the World Wide Web in 1989 that revolutionized our history of communication. The inventor of the World Wide Web was the British scientist Tim Berners-Lee, who created a system to share information through a network of computers. At the time he was working for the European physics laboratory CERN in the Swiss Alps.",
+     "但正是1989年创建了万维网，使我们的通信历史发生了革命性的变化。环球网的发明者是英国科学家蒂姆·伯纳斯-李(Tim Berners-Lee),他创建了一个通过计算机网络分享信息的系统。当时他在瑞士阿尔卑斯山的欧洲物理实验室CERN工作。"
+    ],
+    [
+     "Here, I want to look at the global expansion of the Internet since then.",
+     "在这里，我想看看自那时起全球互联网的扩张。"
+    ],
+    [
+     "This chart shows the share and number of people that are using the Internet, which in these statistics refers to all those who have used the Internet in the last 3 months.",
+     "这张图表显示了使用互联网的人数和比例，这些统计数字中指过去三个月使用互联网的所有人。"
+    ],
+    [
+     "You can also explore interactive versions of the chart with the most recent available global data.",
+     "您也可以与最新的可用全球数据探索该图表的交互式版本。"
+    ],
+    [
+     "The chart starts in 1990, still one year before Berners-Lee released the first web browser and before the very first website was online (the site of CERN, which is still online). At that time very few computers around the world were connected to a network; estimates for 1990 suggest that only half of a percent of the world population were online.",
+     "该图开始于1990年，距离伯内斯-李发布首个网页浏览器还有一年时间，而在第一个网站上线之前(CERN网站，至今仍在在线).当时，全世界很少有计算机连接到一个网络上;1990年的估计表明，世界人口只有一半是在线的。"
+    ],
+    [
+     "As the chart shows, this started to change in the 1990s, at least in some parts of the world: By the year 2000, almost half of the population in the US was accessing information through the Internet. But across most of the world, the Internet had not yet had much influence – 93% in the East Asia and Pacific region and 99% in South Asia and in Sub-Saharan Africa were still offline in 2000. At the time of the Dot-com-crash less than 7% of the world was online.",
+     "正如图表所示，这在20世纪90年代开始发生变化，至少在世界一些地区是如此:到2000年，美国几乎一半的人口正在通过互联网获取信息。但是，在世界大多数地区，互联网尚未产生多大影响——2000年，东亚和太平洋区域的93%,南亚和撒哈拉以南非洲的99%仍然处于下线状态。在\"Dot-com-crash\"发生时，世界不到7%的面积是在线的。"
+    ],
+    [
+     "Fifteen years later, in 2016, three-quarters (76%) of people in the US were online and during these years countries from many parts of the world caught up: in Malaysia 79% used the Internet; in Spain and Singapore 81%; in France 86%; in South Korea and Japan 93%; in Denmark and Norway 97%; and Iceland tops the ranking with 98% of the population online.",
+     "15年后的2016年，美国有四分之三(76%)的人上网，这些年来，来自世界许多地方的国家赶上了:马来西亚有79%的人上网;西班牙和新加坡有81%的人上网;法国有86%的人上网;韩国和日本有93%的人上网;丹麦和挪威有97%的人上网;冰岛有98%的人口上网。"
+    ],
+    [
+     "At the other end of the spectrum, there are still countries where almost nothing has changed since 1990. In the very poorest countries – including Eritrea, Somalia, Guinea-Bissau, the Central African Republic, Niger, and Madagascar – fewer than 5% are online. And at the very bottom is North Korea, where the country’s oppressive regime restricts the access to the walled-off North Korean intranet Kwangmyong and access to the global Internet is only granted to a very small elite.",
+     "在另一端，仍然有一些国家自1990年以来几乎没有任何变化。在最贫穷的国家 — — 包括厄立特里亚、索马里、几内亚比绍、中非共和国、尼日尔和马达加斯加 — — 上线率不到5%。朝鲜的压迫政权限制人们访问被封锁的朝鲜内联网Kwangmyong, 而进入全球互联网只能让极小的精英进入。"
+    ],
+    [
+     "But the overarching trend globally – and, as the chart shows, in all world regions – is clear: more and more people are online every year. The speed with which the world is changing is incredibly fast. On any day in the last 5 years there were on average 640,000 people online for the first time. This was 27,000 every hour.",
+     "但全球总体趋势 — — 如图表所示，世界所有地区都很明显:每年都有越来越多的人上网。世界变化的速度是惊人的快。在过去5年中的任何一天，平均有64万人首次上网。这是每小时27,000。"
+    ],
+    [
+     "For those who are online most days it is easy to forget how young the Internet still is. The timeline below the chart reminds you how recent websites and technologies became available that are integrated to the everyday lives of millions: In the 1990s there was no Wikipedia, Twitter launched in 2006, and Our World in Data is only 4 years old (and look how many people have joined since then).",
+     "网路上线的人很容易忘记网络还年轻。以下图表的时间线提醒各位， 近代网站与科技如何融合到数百万人的日常生活中: 20世纪90年代没有维基百科，"
+    ],
+    [
+     "And while many of us cannot imagine their lives without the services that the Internet provides, the key message for me from this overview of the global history of the Internet is that we are still in the very early stages of the Internet. It was only in 2017 that half of the world population was online; and in 2018 it is therefore still the case that close to half of the world population is not using the Internet.",
+     "虽然我们许多人无法想象他们的生活没有互联网所提供的服务，但从对互联网全球历史的概述中，我的主要信息是，我们仍处于互联网的早期阶段。直到2017年，世界人口的一半才上网;因此在2018年，近一半的世界人口仍然没有使用互联网。"
+    ],
+    [
+     "The Internet has already changed the world, but the big changes that the Internet will bring still lie ahead. Its history has just begun.",
+     "互联网已经改变了世界，但互联网带来的巨大变化仍然摆在前方。它的历史刚刚开始。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "区分互联网的发明和普及。作者为何说它的历史才刚开始？"
+  },
+  {
+   "t": "Access to basic education: almost 60 million children of primary school age are not in school",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/children-not-in-school",
+   "date": "2021-11-02",
+   "by": "Max Roser",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "教育成长",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "基础教育机会：近六千万小学适龄儿童失学",
+   "p": [
+    [
+     "The world has made a lot of progress in recent generations, but millions of children are still not in school.",
+     "近代以来，世界取得了很大进步，但仍有数百万儿童失学。"
+    ],
+    [
+     "How different would your life be if you never went to school and never learned how to read and write?",
+     "如果你从未上过学，也从未学会过读书写字，那么你的生活会有多不同？"
+    ],
+    [
+     "For millions of children, this is the case. Of the world’s 787 million children of primary school age, 8% do not go to school. That’s 58.4 million children.",
+     "对于数百万儿童来说，情况就是这样。在世界7.87亿小学学龄儿童中，8%没有上学。这是5,840万儿童。"
+    ],
+    [
+     "The chart shows where they live in the world.",
+     "图表显示他们生活在世界中的地方。"
+    ],
+    [
+     "This is UNESCO data for the year 2019. During the pandemic, this number increased temporarily, but even at pre-pandemic levels – to which the world will hopefully return soon – the number was much too high. 58 million children out of primary school means 58 million who don’t even have the chance to learn how to read and write.",
+     "这是联合国教科文组织2019年的数据。在这场大流行期间，这一数字暂时增加了，但即使到了世界有望很快恢复的扩大前水平，这个数字也太高了。 5,800万小学儿童意味着5,800万甚至没有机会学会读写。"
+    ],
+    [
+     "Why are children not in school?",
+     "孩子们为什么不上学？"
+    ],
+    [
+     "To make progress, we have to understand why children are not in school.",
+     "为了取得进展，我们必须理解为什么儿童不能上学。"
+    ],
+    [
+     "One major reason is violence in the world’s ongoing conflict areas, including Syria, Yemen, Sudan, and Nigeria. Half of all out-of-school children live in conflict-affected countries.",
+     "其中一个主要原因是包括叙利亚、也门、苏丹和尼日利亚在内的世界持续冲突地区的暴力。所有失学儿童中有一半生活在受冲突影响的国家。"
+    ],
+    [
+     "The other large barrier – often closely intertwined with conflict – is poverty.",
+     "另一个主要障碍是贫困，它往往与冲突密切相关。"
+    ],
+    [
+     "In low-income countries, public finances for education are very low: the annual spending in a high-income country like Austria is more than 200 times higher per student than in a low-income country like the Democratic Republic of Congo.",
+     "在低收入国家，用于教育的公共财政非常低:在像奥地利这样的高收入国家，每个学生的年支出比刚果民主共和国这样的低收入国家高出200多倍。"
+    ],
+    [
+     "In the worst cases, poverty requires children to work – most commonly on smallholder farms – and this means they leave school early or never enter school in the first place.",
+     "在最糟糕的情况下，贫困要求儿童工作，最常见的是在小农农场工作，这意味着他们早早离校或从不上学。"
+    ],
+    [
+     "If we want to make progress on education, then we will need to continue the developments that reduce conflict and poverty.",
+     "如果我们想在教育方面取得进展，那么我们就需要继续减少冲突和贫穷的发展。"
+    ],
+    [
+     "These macro changes are essential but can seem intangible in the short term. Targeted policies can make a difference in such situations. One policy with a long and well-established track record is to provide free meals in schools. School meals achieve two goals at the same time: They offer children a better diet, and they provide an incentive for parents to send their children to school. Research studies have shown that school meals increase school attendance and have a long-lasting impact over the child’s lifetime. A study in Sweden showed that pupils who received meals in school in the 1960s had 3% higher lifetime incomes. They have even been shown to have intergenerational benefits: the children of mothers who received school meals when they were children also benefit from school meal programs.",
+     "这些宏观变化是必要的，但在短期内似乎是无形的。有针对性的政策可以改变这种情况。一项有长期和良好记录的政策是在学校提供免费膳食。学校餐同时实现两个目标:为儿童提供更好的饮食，为家长送孩子上学提供了激励。研究显示，学校膳食增加了入学率，并对儿童一生产生了长期的影响。在瑞典进行的一项研究表明，1960年代在校接受膳食的学生终生收入增加3%。妇女甚至被证明具有代际利益:在子女时接受学校膳食的母亲的子女也受益于学校膳食方案。"
+    ],
+    [
+     "Widespread access to even the most basic education is a very recent achievement",
+     "普及最基本的教育是最近的一项成就。"
+    ],
+    [
+     "As is so often the case with large global problems, the state of the world today is at the same time terrible, yet also much better than it was in the past.",
+     "与全球大问题的情况一样，当今世界的状况同样可怕，但也比过去好得多。"
+    ],
+    [
+     "This chart shows the same data as the first one, but it now also shows how the world has changed since the previous generation, 20 years ago. The share of children who are out-of-school has declined in all world regions. Globally, this share has halved. Today, 8% of children are not in school; twenty years ago this was 16%.",
+     "此图显示的数据与第一张相同，但现在也显示自20年前的前一代以来，世界是如何变化的。世界各地区失学儿童的比例都有所下降。从全球来看，这一份额减少了一半。今天，8%的儿童没有上学;20年前，这一比例为16%。"
+    ],
+    [
+     "A generation ago, it was girls in particular who did not have access to schools. This inequality has declined, and today, the absolute number and the share of boys and girls who are out of primary school is similar.",
+     "一代人以前，尤其是女孩没有机会上学。这种不平等已经减少，今天，小学毕业的男孩和女孩的绝对人数和比例是类似的。"
+    ],
+    [
+     "Until recently, access to education was restricted to a very small elite everywhere",
+     "直到最近，各地只有极小的精英才能接受教育。"
+    ],
+    [
+     "This recent change is part of a much larger development that spans the last few generations.",
+     "最近的这一变化是跨越后几代的更大发展的一部分。"
+    ],
+    [
+     "Until then, no matter where a child was born, its chances of getting even the most basic education were very small. Everywhere in the world, education was restricted to a small elite population.",
+     "在此之前，无论孩子在哪里出生，即使获得最基本的教育的机会也很小。世界上任何地方的教育都仅限于少数精英人口。"
+    ],
+    [
+     "The chart shows this big global development. In all countries – including those where children today have the best education – widespread access to even basic education is a recent achievement.",
+     "图表显示了这一巨大的全球发展。在所有国家，包括那些儿童今天受教育程度最好的国家，普及甚至基础教育是最近的一项成就。"
+    ],
+    [
+     "The global revolution in literacy",
+     "全球扫盲革命"
+    ],
+    [
+     "Reading is the single most important educational skill a young child can learn. How did literacy change as more and more children gained access to a basic education?",
+     "阅读是幼儿能够学习的最重要的教育技能。随着越来越多的儿童获得基础教育，扫盲工作是如何改变的？"
+    ],
+    [
+     "The chart shows that two centuries ago, only 1 out of every 10 adults knew how to read and write. This ratio has flipped since then: today, about 9 in 10 adults do have this basic skill.",
+     "该图表显示，两个世纪前，每10个成年人中只有1个知道如何读写。从那时起，这一比率翻了一番:今天，大约十分之九的成年人拥有这种基本技能。"
+    ],
+    [
+     "To make progress against the world’s problems, we need a strong team of educated people. From this perspective, it makes sense to consider this global change in absolute numbers. Today, there are about 4.6 billion people who can read and write. In 1800, there were fewer than 100 million people with the same skill. We have a much stronger team than ever before.",
+     "为了解决世界问题，我们需要一支强大的受过教育的人队伍。从这个角度来看，考虑绝对数字的这一全球变化是有道理的。今天，有大约46亿人能够读写。1800年，拥有相同技能的人不到1亿。我们的团队比以往更强大。"
+    ],
+    [
+     "Talent is everywhere; opportunity is not",
+     "人才无处不在;机会无处不在"
+    ],
+    [
+     "The majority of children that have ever lived did not have the opportunity to fulfill their potential. In the extreme poverty of the pre-growth economies, children with great potential ended up living a life in poverty. Even very basic educational skills – like reading and writing – were a privilege of a small elite.",
+     "大多数曾经生活过的儿童没有机会发挥其潜力。在增长前经济体的极端贫困中，潜力巨大的儿童最终生活在贫困中。即使是最基本的教育技能，如阅读和写作，也是一小撮精英的特权。"
+    ],
+    [
+     "It is hard to imagine what all these girls and boys could have become. Perhaps it is easier to see the importance of at least basic education by looking at those around us today and asking what their chances would have been without it. What would have become of Marie Curie, Jane Austen, Steve Jobs, or Einstein if they were born into a society in which children didn’t have access to basic education?",
+     "很难想象这些女孩和男孩会变成什么样子。也许通过审视我们周围的人，并询问他们没有这种教育的机会会有多大，就更容易看到至少基础教育的重要性。如果Marie Curie、Jane Austen、Steve Jobs或Einstein出生于一个儿童没有机会接受基础教育的社会，"
+    ],
+    [
+     "The world has made a lot of progress in recent generations, but a lot of work is left for our generation today. Almost 60 million children are growing up without the opportunities that you and I had, thanks to the primary school that we were able to attend.",
+     "世界在近代取得了很大进步，但今天我们这一代人还有许多工作要做。将近6 000万儿童在成长过程中没有象你和我一样的机会，这要归功于我们得以上小学。"
+    ],
+    [
+     "In this text, I focused on access to primary education. In my follow-up article, I will focus on the quality of education. I will show how extremely large the differences in educational quality between countries are and which opportunities there are to improve education, especially for the very poorest children in the world.",
+     "在该案文中，我着重谈到获得初级教育的问题。在我的后续文章中，我将重点阐述教育质量。我将表明，各国之间在教育质量方面的差别有多大，还有哪些机会可以改善教育，特别是对于世界上最贫穷的儿童来说。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "失学人数和失学比例告诉我们的是同一件事吗？找出作者比较的对象。"
+  },
+  {
+   "t": "When the lights go out in Libya’s Cyrenaica",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/09/01/when-the-lights-go-out-in-libyas-cyrenaica/",
+   "date": "2026-09-01",
+   "by": "Written by Osama S. Qatrani",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "社会议题",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "Blackouts in Cyrenaica (Barqa) stop wells and pumps, turning an electricity breakdown into a water crisis",
+     "Cyrenaica(Barqa)的断电停止水井和水泵，使电力故障变成水危机"
+    ],
+    [
+     "For people in Cyrenaica (Barqa) in eastern Libya, recent power cuts have become inseparable from access to water. On July 18, a region-wide blackout cut power to the Sarir and Tazerbo wellfields and a pumping station in Benghazi. Power began returning gradually from around 8:00 a.m. local time, with electricity restored to Sarir first and to Tazerbo by midday. The Great Man-Made River Authority then began gradually restoring well operations and water flows as electricity returned.",
+     "对利比亚东部的Cyrenaica(Barqa)居民来说，最近的停电已经与供水密不可分。7月18日，全区停电，萨里尔和塔泽博井田停电，班加西有一个泵站。电力从当地时间上午8点左右开始逐渐恢复，电力首先恢复到萨里尔，中午恢复到塔泽尔博。大万马德河管理局随后随着电力的恢复，开始逐步恢复井井作业和水流。"
+    ],
+    [
+     "This was not an isolated breakdown. On May 30, another widespread outage stopped all operating wells in Sarir, Tazerbo and Hasawna before technicians began a gradual restart, according to a second Libyan News Agency report. The same incident affected Ajdabiya’s water reservoir and a pumping station in Suluq.",
+     "这不是孤立的崩溃。5月30日，根据利比亚通讯社的第二份报告，在技术人员开始逐步重新开始之前，又一次大面积停运，使萨里尔，塔泽博和哈苏纳的所有作业井都停止了。同一事件还影响到Ajdabiya的水库和Suluq的一个泵站。"
+    ],
+    [
+     "By July 3, the problem had become so repetitive that the Man-Made River Authority publicly blamed recurring power interruptions for disrupting water production. Alwasat reported that a single electrical disturbance had knocked 41 Sarir wells and 11 Tazerbo wells offline, while the authority said repeated outages were affecting daily urban and agricultural water needs.",
+     "到了7月3日，问题变得如此重复，以至于曼马德河管理局公开指责反复出现的断电干扰了水的生产。Alwasat报告说，一次电动扰动使41口Sarir水井和11口Tazerbo水井下线，而当局说，一再停电正在影响城市和农业用水的日常需求。"
+    ],
+    [
+     "Then, on July 23, another outage linked to the shutdown of a generating unit at the Sarir gas power station forced 143 wells out of service — 92 in Sarir and 51 in Tazerbo. Water supply to some cities and areas was reduced for 24 hours to protect the system and preserve levels in the Ajdabiya reservoir. The General Water and Sewerage Company subsequently offered water tankers for residents, hospitals and care facilities, as Libya Alahrar reported.",
+     "随后在7月23日，与萨里尔燃气电站一个发电装置停产相关的另一场停电迫使143口井停用——在萨里尔有92口，在塔泽尔博有51口。部分城市和地区的供水减少24小时，以保护阿日达比亚水库的系统并保持水位。正如利比亚阿拉哈拉尔报告的那样，水和污水处理总公司随后向居民、医院和护理设施提供了水罐。"
+    ],
+    [
+     "Why a service failure becomes a political question",
+     "为什么服务失败就成了政治问题"
+    ],
+    [
+     "Libya’s power crisis is national, but in Cyrenaica (Barqa) service failures carry added political meaning because of a longer history of centralisation and regional inequality.",
+     "利比亚的权力危机是全国性的，但是在Cyrenaica(Barqa),由于长期实行中央集权制和地区不平等，服务失败具有更大的政治意义。"
+    ],
+    [
+     "Modern Libya was formed in 1951 from Cyrenaica (Barqa), Tripolitania and Fezzan as a federal kingdom; federalism ended in 1963. Cyrenaica is the historic eastern region, centred on Benghazi; Tripolitania is the western region centred on Tripoli, and Fezzan is the historic southern region, centred on Sabha.",
+     "现代利比亚于1951年从Cyrenaica(Barqa),的黎波里塔尼亚和菲兹赞组成联邦王国;联邦制于1963年结束。锡雷纳卡是历史上的东部地区，以班加西为中心;的黎波里塔尼亚是西部地区，以的黎波里为中心，费兹赞是历史上的南部地区，以塞卜哈为中心。"
+    ],
+    [
+     "Benghazi, the principal city and historic political centre of Cyrenaica (Barqa), was central to the 2011 uprising against Muammar Gaddafi. Al Bayda and Tobruk have held important administrative roles; Al Marj and Ajdabiya are major eastern centres. Federalist and later separatist currents show how services, resources and regional identity became politically intertwined. This regional marginalisation has a documented political history. A 2012 Carnegie Endowment analysis recorded eastern complaints about parliamentary representation, overseas scholarships and diplomatic appointments after 2011.",
+     "班加西是Cyrenaica(Barqa)的主要城市和历史政治中心，是2011年针对穆阿迈尔·卡扎菲的起义的核心。Al Bayda和Tobruk发挥了重要的行政作用;Al Marj和Ajdabiya是东部的主要中心。联邦主义者和后来的分离主义潮流表明，服务、资源和区域特性是如何在政治上相互交织的。这种区域边缘化有记载的政治历史。2012年卡内基基金会的一项分析记录了2011年以后东部对议会代表、海外奖学金和外交任命的投诉。"
+    ],
+    [
+     "Oil-rich geography, fragile services",
+     "石油丰富的地理，脆弱的服务"
+    ],
+    [
+     "The contradiction becomes sharper when Libya’s resource map is considered. The U.S. Energy Information Administration says Libya holds Africa’s largest proven oil reserves and that about 95 percent of recoverable reserves are concentrated in the Sirte and Murzuq basins.",
+     "当利比亚的资源地图被考虑时，矛盾就变得更加尖锐。美国。能源信息管理局说，利比亚拥有非洲最大的石油储备，大约95%的可回收储量集中在苏尔特和穆尔祖克盆地。"
+    ],
+    [
+     "Much of Libya’s resource base lies in the east and south, while key financial and administrative institutions remain concentrated in the capital, Tripoli.",
+     "利比亚的大部分资源基础位于东部和南部，而主要的金融和行政机构仍然集中在首都的黎波里。"
+    ],
+    [
+     "This does not mean that oil or electricity produced in one region belongs only to that region, nor that western Libya is spared from infrastructure failure. Libya’s grid is nationally interconnected. In October 2021, the General Electricity Company announced the reconnection of the eastern and western wings specifically so the network could use generation from plants across the country.",
+     "这并不意味着一个区域生产的石油或电力只属于该区域，也不意味着利比亚西部免于基础设施故障。利比亚的电网是全国性的。2021年10月，电力总公司宣布将东部翼和西部翼具体重联，这样网络就可以使用全国各地的植物发电。"
+    ],
+    [
+     "Historical records also show cross-regional flows. In January 2016, the electricity company said severed lines between Ajdabiya, the Wahat area and the western network removed 350 MW from the Sarir West and Zueitina plants, increasing load-shedding in Greater Tripoli, central and southern Libya.",
+     "历史记录也显示跨区域的流量。2016年1月，电力公司称阿日达比亚，瓦哈特地区与西部网络之间的线路被切断，从萨里尔西厂和祖埃蒂纳厂取走350兆瓦，增加了大的黎波里，利比亚中部和南部的负荷搅拌。"
+    ],
+    [
+     "In May 2025, the flow worked the other way: western lines were energised to help restart eastern generation. The evidence supports a two-way national grid, not a proven policy of deliberately taking a fixed “Barqa share” for Tripoli.",
+     "2025年5月，该流量反向起作用:西线被激化，以帮助重启东部发电。证据支持双向国家电网，而不是证明为的黎波里蓄意取得固定的“Barqa股份”的政策。"
+    ],
+    [
+     "This raises a harder question: when blackouts persist near major energy and water infrastructure, how are electricity flows, investment and load-management decisions distributed between Libya’s regions?",
+     "这提出了一个更棘手的问题:当大面积能源和水基础设施持续停电时，利比亚各地区之间的电力流动、投资和负载管理决定如何分配？"
+    ],
+    [
+     "A crisis of planning, not a shortage of resources",
+     "A. 规划危机，而不是资源短缺"
+    ],
+    [
+     "Libya has alternatives: gas, a long Mediterranean coastline, vast desert areas and strong solar potential. Yet on July 10, the Sarir–Sirte and Tazerbo–Benghazi water system reached its highest daily production since 2011 while power cuts remained an operating challenge.",
+     "利比亚有替代品:天然气、漫长的地中海海岸线、广阔的沙漠地区和强大的太阳能潜力。然而，在7月10日，Sarir-Sirte和Tazerbo-Benghazi水系统达到了2011年以来的最高日产量，而停电仍然是一项操作挑战。"
+    ],
+    [
+     "World Bank data put Libya’s population at about 7.5 million across roughly 1.76 million square kilometres — approximately the combined area of France, Spain, Germany, Italy and Belgium. With abundant energy resources, persistent electricity and water failures point beyond scarcity to failures of planning, governance and accountability.",
+     "世界银行的数据显示，利比亚人口约为750万，面积约为176万平方公里，大约是法国、西班牙、德国、意大利和比利时的合并地区。由于能源资源充足，持续的水电故障不仅指缺乏规划、治理和问责制的失败。"
+    ],
+    [
+     "This helps explain uncomfortable nostalgia among some Libyans. People who regard Muammar Gaddafi’s 1969–2011 rule as authoritarian may still remember electricity and water as more predictable. That is not an endorsement of dictatorship; deteriorating services can make stability loom large in public memory.",
+     "这帮助解释一些利比亚人不愉快的怀旧。有些人认为穆阿迈尔·卡扎菲1969-2011年的统治是独裁统治，这不是对独裁的认可;日益恶化的服务能够使稳定在公众记忆中凝聚起来。"
+    ]
+   ],
+   "z": "停电如何改变利比亚东部的生活",
+   "added": "2026-12-22",
+   "prompt": "从停电这一日常经历出发，作者如何解释人们对过去的记忆？"
+  },
+  {
+   "t": "Food production is responsible for one-quarter of the world’s greenhouse gas emissions",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/food-ghg-emissions",
+   "date": "2019-11-06",
+   "by": "Hannah Ritchie",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "自然环境",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "One-quarter of the world's greenhouse gas emissions result from food and agriculture. What are the main contributors to food's emissions?",
+     "世界温室气体排放的四分之一来自粮食和农业。粮食排放的主要原因是什么？"
+    ],
+    [
+     "When it comes to tackling climate change, the focus tends to be on ‘clean energy’ solutions – the deployment of renewable or nuclear energy; improvements in energy efficiency; or transition to low-carbon transport. Indeed, energy, whether in the form of electricity, heat, transport or industrial processes, account for the majority – 76% – of greenhouse gas (GHG) emissions.",
+     "在应对气候变化方面，重点往往放在 \" 清洁能源 \" 解决方案上 -- -- 部署可再生能源或核能;提高能效;或过渡到低碳运输。事实上，能源，无论是电力、热能、交通还是工业加工，都占温室气体排放的大多数 — — 76%。"
+    ],
+    [
+     "But the global food system, which encompasses production, and post-farm process such as processing, and distribution is also a key contributor to emissions. And it’s a problem for which we don’t yet have viable technological solutions.",
+     "但是，包括生产在内的全球粮食系统以及加工和分配等农后进程也是排放的主要促成因素。这也是我们还没有可行的技术解决方案的问题。"
+    ],
+    [
+     "The visualization shown here – based on data from the meta-analysis by Joseph Poore and Thomas Nemecek (2018), published in Science – summarizes food’s share of total emissions and breaks it down by source.",
+     "这里显示的可视化 — — 根据Joseph Poole和Thomas Nemecek(2018年)在Science上发表的元分析数据 — — 总结了食物在总排放量中的份额，并按来源细分。"
+    ],
+    [
+     "Food is responsible for approximately 26% of global GHG emissions.",
+     "粮食约占全球温室气体排放的26%。"
+    ],
+    [
+     "There are four key elements to consider when trying to quantify food GHG emissions. These are shown by category in the visualization:",
+     "在试图量化粮食温室气体排放时，需要考虑四个关键因素。在可视化中按类别显示:"
+    ],
+    [
+     "Livestock – animals raised for meat, dairy, eggs and seafood production – contribute to emissions in several ways. Ruminant livestock – mainly cattle – for example, produce methane through their digestive processes (in a process known as ‘enteric fermentation’). Manure management, pasture management, and fuel consumption from fishing vessels also fall into this category. This 31% of emissions relates to on-farm ‘production’ emissions only: it does not include land use change or supply chain emissions from the production of crops for animal feed: these figures are included separately in the other categories.",
+     "牲畜——为生产肉类、奶制品、鸡蛋和海产食品而饲养的动物——以几种方式造成排放。例如，鲁米纳特牲畜(主要是牛)通过消化过程(在称为 \" 肠道发酵 \" 的进程中)产生甲烷。粪肥管理、牧场管理和渔船的燃料消耗也属于这一类别。这31%的排放量仅涉及农场的 \" 生产 \" 排放量:不包括土地使用变化或生产牲畜饲料作物产生的供应链排放量:这些数字单独列入其他类别。"
+    ],
+    [
+     "21% of food’s emissions comes from crop production for direct human consumption, and 6% comes from the production of animal feed. They are the direct emissions which result from agricultural production – this includes elements such as the release of nitrous oxide from the application of fertilizers and manure; methane emissions from rice production; and carbon dioxide from agricultural machinery.",
+     "21 % 的粮食排放来自直接用于人类消费的作物生产，6%来自动物饲料生产。它们是农业生产产生的直接排放，其中包括施用肥料和粪肥排放的一氧化二氮、水稻生产产生的甲烷排放以及农业机械产生的二氧化碳。"
+    ],
+    [
+     "Twice as many emissions result from land use for livestock (16%) as for crops for human consumption (8%).Agricultural expansion results in the conversion of forests, grasslands and other carbon ‘sinks’ into cropland or pasture resulting in carbon dioxide emissions. ‘Land use’ here is the sum of land use change, savannah burning and organic soil cultivation (plowing and overturning of soils).",
+     "农业扩张导致森林、草场和其他碳 \" 沉积 \" 转化为耕地或牧场，从而导致二氧化碳排放。 这里的 \" 土地使用 \" 是土地使用变化、草原燃烧和有机土壤种植的总和(土壤的犁地和翻土 ) 。"
+    ],
+    [
+     "Food processing (converting produce from the farm into final products), transport, packaging and retail all require energy and resource inputs. Many assume that eating local is key to a low-carbon diet, however, transport emissions are often a very small percentage of food’s total emissions – only 6% globally. Whilst supply chain emissions may seem high, at 18%, it’s essential for reducing emissions by preventing food waste. Food waste emissions are large: one-quarter of emissions (3.3 billion tonnes of CO2eq) from food production ends up as wastage either from supply chain losses or consumers. Durable packaging, refrigeration and food processing can all help to prevent food waste. For example, wastage of processed fruit and vegetables is ~14% lower than fresh, and 8% lower for seafood.",
+     "食品加工(将农产品从农场转化为最终产品)、运输、包装和零售均需要能源和资源投入。许多人认为，吃当地食物是低碳饮食的关键，然而，运输排放在粮食总排放量中往往只占很小的比例 — — 全球只有6%。尽管供应链排放量可能看起来很高，为18 % , 但通过防止食物浪费来减少排放至关重要。粮食废物排放量很大:粮食生产产生的排放量的四分之一(33亿吨二氧化碳当量)最终是供应链损失或消费者造成的浪费。持久的包装、制冷和食品加工都有助于防止食物浪费。例如，加工水果和蔬菜的浪费比新鲜少约14%,海产食品减少8%。"
+    ],
+    [
+     "Reducing emissions from food production will be one of our greatest challenges in the coming decades. Unlike many aspects of energy production where viable opportunities for upscaling low-carbon energy – renewable or nuclear energy – are available, the ways in which we can decarbonize agriculture are less clear. We need inputs such as fertilizers to meet growing food demands, and we can’t stop cattle from producing methane. We will need a menu of solutions: changes to diets; food waste reduction; improvements in agricultural efficiency; and technologies that make low-carbon food alternatives scalable and affordable.",
+     "减少粮食生产的排放将是我们今后几十年的最大挑战之一。与能源生产的许多方面不同的是，在能源生产中存在着提升低碳能源 — — 可再生能源或核能 — — 的可行机会，而我们实现农业脱碳的方法则不太明确。我们需要肥料等投入来满足不断增长的粮食需求，我们需要一系列解决办法:改变饮食;减少食物浪费;提高农业效率;以及使低碳食品替代品具有可扩展性和可负担得起的技术。"
+    ]
+   ],
+   "z": "食物生产为何占全球温室气体排放的四分之一？",
+   "added": "2026-12-22",
+   "prompt": "沿着食品供应链阅读，哪些环节产生排放？作者怎样由数据推出建议？"
+  },
+  {
+   "t": "Unmarried Chinese women are rewriting the marriage script",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/11/05/unmarried-chinese-women-are-rewriting-the-marriage-script/",
+   "date": "2026-11-05",
+   "by": "Written by Lina Ma",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "社会议题",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "中国未婚女性正在改写婚姻剧本",
+   "p": [
+    [
+     "Chinese women are challenging marriage pressures and redefining what it means to be single.",
+     "中国妇女正在挑战婚姻压力，重新界定单身意味着什么。"
+    ],
+    [
+     "On weekends at Shanghai’s People’s Park, umbrellas covered with handwritten sheets of paper line the paths. Parents stand beside them, exchanging information about their unmarried children: age, height, education, income, and whether they own an apartment. It is one of China’s most famous marriage markets — a place where private hopes and social expectations meet in public since 2005.",
+     "在上海人民公园的周末，父母站在他们旁边，交流有关其未婚子女的信息:年龄、身高、教育、收入以及是否拥有公寓。它是中国最著名的婚姻市场之一——自2005年以来私人希望和社会期望在公众场合得到满足的地方。"
+    ],
+    [
+     "For years, the word shengnü (剩女), literally translated as “leftover women,” hovered over many of the women whose profiles appeared there.",
+     "多年来，Shengnü(XQ)一词字面上被译为“左翼妇女”,在很多妇女身上徘徊，她们的特征在那里出现。"
+    ],
+    [
+     "The translation sounds strange in English because the original Chinese carries a sharper meaning. The character sheng (剩) does not simply mean “remaining.” It suggests something left behind, something unused. In everyday contexts, it can describe leftover food — something that has passed its ideal moment and may eventually be discarded.",
+     "译名在英语中听起来很奇怪，因为原来的汉语带有更尖锐的含义。人物盛( 17) 并不仅仅意味着“ 保留 ” 。 它暗示了留下的东西，一些没有使用的东西。在日常情况下，它可以描述剩下的食物——这些食物已经过了理想的时刻，最终可能会被抛弃。"
+    ],
+    [
+     "When the term became popular in China in the late 2000s, it was used to describe unmarried urban women, often highly educated professionals, who were considered “too old” for marriage after their late twenties. The label was not just a description of marital status. It turned a personal choice into a social judgment.",
+     "2000年代后期，这个术语在中国流行起来，用来形容未婚的城市妇女，她们常常是受过高等教育的专业人士，在20岁后被认为\"太老\"了，不适合结婚。标签不仅仅是对婚姻状况的描述。它把个人的选择变成了社会判断。"
+    ],
+    [
+     "But today, if you search Chinese media, the phrase shengnü appears far less frequently than it once did. Instead, a more neutral term, zhonggnü (中女), literally translated as “middle or in-and-between women,” is now more often used to describe unmarried women in their thirties in both mainstream media and social platforms.",
+     "但是今天，如果你搜索中国媒体， 这个词看起来比以前少得多。相反，一个更中性的术语zhonggnü(<unk>),字面上译为“中间或中间和中间的妇女”,现在更常用于描述30多岁的未婚妇女在主流媒体和社会平台上的表现。"
+    ],
+    [
+     "While the word has faded, many of the expectations behind it remain. The language around unmarried women has become more circumspect, though still pointed. Instead of openly calling women “leftover,” conversations often appear in softer forms: concerns about women being “too picky,” warnings about missing the “best age” for marriage and childbirth, or questions about why a successful woman still has not found a partner.",
+     "虽然这个词已经淡出，但背后的许多期望仍然存在。未婚女性周围的语言已经变得更加谨慎，尽管仍然尖锐。对话不是公开称妇女为“左派”,而是往往以较软的形式出现:对妇女“太挑剔”的担忧，对错过结婚和生育的“最佳年龄”的警告，或者对成功妇女为何仍然没有找到伴侣的问题。"
+    ],
+    [
+     "Instead of using the neutral term zhonggnü, which still highlights women’s age, some women have created new terms and spaces on social media platforms, such as Xiaohongshu and Douban, to discuss these pressures on their own terms. For example, they have reframed the marriage debate to cuīhūn (催婚) — the repeated pressure from family members to marry — and kǒnghūn (恐婚) — the fear or hesitation surrounding marriage itself.",
+     "一些女性并没有使用仍然突出女性年龄的中性术语zhonggnü,而是在社交媒体平台上创造了新的名词和空间，如小洪舒和杜班，以自己的条件来讨论这些压力。例如，他们将婚姻辩论重新定型为:cu<unk>h<unk>n(<unk>)——家庭成员一再施加压力要求结婚;k<unk>ngh<unk>n(<unk>)——围绕婚姻本身的恐惧或犹豫。"
+    ],
+    [
+     "These words reveal a shift. The conversation is no longer only about why women are failing to meet expectations. Increasingly, women are asking whether those expectations should be followed at all.",
+     "这些话揭示了一个转变。对话不再仅仅涉及妇女为何未能达到期望。妇女越来越多地问，是否应该完全遵守这些期望。"
+    ],
+    [
+     "On Xiaohongshu, a user writing under the name “十元尼美” (Ten Yuan Nimei) described seven years of pressure to marry, beginning when she graduated from university. By 30, she wrote, the pressure had eased — not because her family had accepted her choices, but because people arranging introductions considered her too old for the matchmaking market. At 34, she said, her parents had almost stopped asking.",
+     "在小洪修上，一位以\"QQ\"(十元尼梅)为笔名的用户描述，从她大学毕业时开始，她就承受了7年的婚姻压力。她写道，到30年，压力已经缓解——不是因为她的家人接受了她的选择，而是因为安排介绍的人认为她太老了，不适合搭配市场。34岁时，她说，她的父母几乎停止了询问。"
+    ],
+    [
+     "Her advice to other women began with creating physical distance. Moving from her home province of Hunan to Beijing had largely confined her parents’ pressure to phone calls; later, she moved to Spain. “Sometimes, freedom comes not from persuasion, but from distance,” she wrote.",
+     "她对其他女性的建议开始于创造物理距离。从家乡湖南省迁至北京，在很大程度上限制了她父母打电话的压力;后来，她搬到了西班牙。她写道:“有时，自由不是来自说服，而是来自距离。”"
+    ],
+    [
+     "Other posts question the pressure itself. One shared by the account “渭北春天树” carried the title —“Pressuring someone to marry is, at its core, a form of expulsion.” (催婚的本质是一种驱逐) These conversations no longer see shengnü or unmarried women as a problem, but are turning the conversation on its head to scrutinize traditional conservative family values.",
+     "其他文章质疑压力本身。由“QQ”账户分享的一个标题是:“迫使某人结婚是驱逐的一种形式。” 这些谈话不再将Shengnü或未婚妇女视为一个问题，而是把对话放在头顶上，仔细审查传统的保守家庭价值观。"
+    ],
+    [
+     "Some women have even embraced and reclaimed the characterization of shengnü as a form of empowerment. Online, some social media posts explicitly recast the label through a play on Chinese characters: 剩, meaning “leftover,” becomes 胜, meaning “victorious,” with the same pronunciation, shèng. A Xiaohongshu post shared by an account named “Kevin” declares: “I’m not a ‘leftover woman’; I’m a ‘victorious woman.’” It advocates remaining single rather than settling, pursuing personal growth, and enjoying time alone.",
+     "一些妇女甚至接受并恢复了将Shengnü作为赋予权力的一种形式。一些社交媒体在网络上通过中国人物的剧本明确重制标签: ^,意为\"左传\"(leftover,)成为 $ 12,意为\"充满活力\"(victorous,),发音相同，为shèng.一个名为“Kevin”的账户共享的萧红舒(Xiaohongshu)职位宣称 : “ 我不是一个`左翼妇女 ' , 我是一位`充满活力的妇女 ' 。 ”它主张保持单身而不是定居，追求个人成长，独自享受时间。"
+    ],
+    [
+     "In another post, the creator “小李存钱记” addresses her mother’s worries about her being unmarried at 30. “I’m not a leftover woman! I’m a victorious woman!” reads the text across the image. She describes juggling several jobs and building an online following, presenting her work and earnings as evidence of her worth. The reframing rejects marriage as the measure of success, while placing considerable emphasis on professional achievement and financial independence.",
+     "在另一篇文章中，创作者“QQ”谈到她母亲对30岁未婚的担忧。我不是个左撇子!我是一个胜利的女人!她描述一些工作杂乱无章，并在网上进行跟踪，将她的工作和收入作为她价值的证据。重新定义拒绝将婚姻作为衡量成功与否的标准，同时相当强调职业成就和财务独立。"
+    ],
+    [
+     "These posts do not erase the social stigma of the term shengnü. Rather, they show how users are challenging the label by questioning family pressure, sharing ways to escape it, or replacing “leftover” with “victorious.” Yet the language of victory raises another question. If an unmarried woman must point to her earnings, career, or independence to defend her choices, how much room is there simply to be single?",
+     "这些文章并没有抹去Shengnü一词的社会污名。相反，它们通过质疑家庭压力、分享逃避方式或用“充满活力”取代“左派”来显示用户是如何挑战标签的。 然而，胜利的语言提出了另一个问题。如果未婚妇女必须说明其收入、职业或独立来捍卫其选择，那么单身还有多少余地？"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "作者如何用社交平台上的用词变化，解释婚姻观念的改变？"
+  },
+  {
+   "t": "Which countries have already passed peak population, and when will the rest do so?",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/which-countries-have-already-passed-peak-population-and-when-will-the-rest-do-so",
+   "date": "2026-08-17",
+   "by": "Hannah Ritchie, Edouard Mathieu, Lucas Rodés-Guirao",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "社会议题",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "哪些国家的人口已过峰值，其他国家何时见顶？",
+   "p": [
+    [
+     "Falling fertility rates have created a unique scenario in human history: many countries are experiencing structural population decline.",
+     "生育率的下降创造了人类历史上独特的情景:许多国家正在经历结构性人口下降。"
+    ],
+    [
+     "Many countries around the world are in a unique position in human history: rather than having a constant or growing population, their populations are starting to shrink. This is not a temporary decline, caused by war or famine. There are plenty of population shocks like that in the history books.",
+     "世界上许多国家在人类历史上都处于独特的地位:与其说拥有恒定或不断增长的人口，不如说其人口开始减少。这不是战争或饥荒造成的暂时衰退。历史书中有很多这样的人口冲击。"
+    ],
+    [
+     "Instead, this decline is structural. It is caused by falling birth rates.",
+     "相反，这种下降是结构性的。这是出生率下降造成的。"
+    ],
+    [
+     "If we look at the United Nations’ population estimates and medium projections, 64 countries and territories had already passed peak population in 2026.",
+     "如果我们看看联合国的人口估计和中度预测，就有64个国家和地区在2026年已经过了人口高峰。"
+    ],
+    [
+     "In the map below, you can see which countries they are. Almost all of them are in Europe and East Asia, which have seen rapid reductions in fertility rates and persistently low rates since then. Many Eastern European countries have also seen large numbers emigrating, adding to the decline.",
+     "在下面的地图中，你可以看到它们是哪个国家。它们几乎都在欧洲和东亚，自那时起生育率迅速下降，生育率一直很低。许多东欧国家也出现大量移民，使人口进一步减少。"
+    ],
+    [
+     "There are a few other, more surprising, countries that may have passed their peak, too. Thailand in Southeast Asia — which dropped below two births per woman in the early 1990s — now has a rate below 1.2. Uruguay in South America has also seen fertility rates drop to an average of 1.4 births per woman.",
+     "还有其他几个可能已经过峰的国家，更令人惊讶。东南亚的泰国在1990年代初低于每名妇女生育两胎，现在的比率低于1.2。在南美洲，乌拉圭的生育率也下降到平均每名妇女生育1.4胎。"
+    ],
+    [
+     "Many of these countries have only just passed the peak. But some, such as Japan and Italy, peaked more than a decade ago. In the chart below, you can see the trajectories of a small selection of countries.",
+     "这些国家中有许多刚刚过峰。但是，有的，如日本和意大利，在十多年前达到顶峰。如下图所示，您可以看到小部分国家的轨迹。"
+    ],
+    [
+     "If we include the UN’s projections to the end of the century, the decline is substantial. South Korea and China’s populations could more than halve. Italy could shrink by more than 40%. Spain and Thailand, by a third.",
+     "如果把联合国到本世纪末的预测包括在内，则下降幅度是巨大的。韩国和中国的人口可以超过一半。意大利可能缩水40%以上。西班牙和泰国，以三分之一。"
+    ],
+    [
+     "In the coming decades, many more countries are expected to join them.",
+     "在未来几十年中，预计将有更多的国家加入这些伙伴关系。"
+    ],
+    [
+     "By the 2050s, much of South America is projected to have passed the peak. By the 2060s, much of South Asia may do so. This includes the world’s most populous country today: India.",
+     "到2050年代，预计南美洲大部分地区已经过峰。到2060年代，南亚大部分地区可能都这样做。包括今天世界上人口最多的国家印度。"
+    ],
+    [
+     "In the map below, you can see which specific countries these are. Using the interactive timeline, you can see how this evolves over different time periods.",
+     "在下面的地图中，你可以看到这些具体的国家。使用交互时间线，你可以看到这在不同的时间段是如何演变的。"
+    ],
+    [
+     "These projections of population peaks are based on the UN’s “medium variant” projection, and sensitive to its assumptions about three things: fertility rates, life expectancy, and migration. All of these things are hard to predict 50 years into the future.",
+     "这些人口峰值的预测是基于联合国的 \" 中位变量 \" 预测，并且对其关于生育率、预期寿命和移徙的三件事的假设十分敏感。所有这些事情都难以预测未来50年。"
+    ],
+    [
+     "Recently, we published a tool that allows you to see how future populations would change if these assumptions were different.",
+     "最近，我们出版了一个工具， 允许你看看如果这些假设不同， 未来人口会如何变化。"
+    ],
+    [
+     "One factor that could change these maps a lot is migration rates. Many high-income countries only have constant or growing populations today because of immigration; without it, they’d be shrinking.",
+     "移徙率是可能大大改变这些地图的一个因素。许多高收入国家的人口今天只因移民而不断增长;没有移民，它们就会萎缩。"
+    ],
+    [
+     "In this small map (click to enlarge), you can see which countries would be shrinking (in orange) in 2060, if we were to assume no migration.",
+     "在这张小地图(点击以扩大)中，你可以看到，如果我们假设不迁移的话，2060年哪个国家会缩小(橙色)。"
+    ],
+    [
+     "The United States is one of the most stark examples. You might have noticed that in our earlier peak maps, the US never turned blue. Even by the end of the century, its population is not expected to peak. This is because the UN’s projections assume that there is enough immigration into the country to offset low birth rates.",
+     "美国是最突出的例子之一。你可能已经注意到，在我们早期的峰值图中，美国从来没有变成蓝色。即使到本世纪末，其人口预计也不会达到顶峰。这是因为联合国的预测假设该国有足够的移民来抵消低出生率。"
+    ],
+    [
+     "If we were to assume zero migration in the US, its population would peak soon and would shrink by 60 million by 2100. Compared to the scenario with migration, the US population would be 130 million smaller at the end of the century.",
+     "如果我们假设美国零移民，那么其人口很快就会达到顶峰，到2100年将减少6000万。与移徙情况相比，本世纪末美国人口将减少1.3亿。"
+    ],
+    [
+     "You can see this comparison in the chart below.",
+     "在下图中可以看到这一比较。"
+    ],
+    [
+     "So, for some countries, the timing of population peaks is very sensitive to the assumptions demographers make about future changes in migration rates, fertility rates, and longevity.",
+     "因此，对一些国家来说，人口高峰的时机对人口学家对未来移徙率、生育率和寿命的变化所作的假设非常敏感。"
+    ],
+    [
+     "For others, a shrinking population now seems all but inevitable. In a recent article, I used our population tool to explore what would need to happen to any of these three factors in South Korea to stop its decline. I came away from the experiment concluding that it was next to impossible. The necessary rebounds in fertility rate, leaps in life expectancy, or rise in immigration levels did not seem plausible.",
+     "对其他人来说，人口减少现在似乎无可避免。在最近一篇文章中，我利用我们的人口工具，探讨在南朝鲜这三项因素中的任何一项需要发生什么，以阻止其衰落。我从实验中走出来，结论是这几乎是不可能的。生育率的必要回升、预期寿命的飞跃或移民人数的上升似乎并不合理。"
+    ],
+    [
+     "There, like in many other countries with steep declines, this new demographic reality seems inevitable.",
+     "与许多人口急剧下降的国家一样，这种新的人口现实似乎不可避免。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "找出作者怎样区分人口已见顶的国家和仍在增长的国家。"
+  },
+  {
+   "t": "Climate success stories: A pleasant surprise",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/06/07/climate-success-stories-a-pleasant-surprise/",
+   "date": "2026-06-07",
+   "by": "Written by Ameya Nagarajan",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "自然环境",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "Kenya, the Dominican Republic, Nepal, Tuvalu, Yemen, Brazil — people are fighting the good fight all over the world",
+     "肯尼亚、多米尼加共和国、尼泊尔、图瓦卢、也门、巴西——全世界人民都在为这场好战而斗争。"
+    ],
+    [
+     "When the Global Voices team first broached the idea of covering positive climate stories in May, I was apprehensive. I couldn’t imagine that there were enough positive environmental stories in the global majority for us to manage our target of 10 articles, let alone surpass it. Our Human Perspectives on AI spotlight in April exceeded all expectations, both in the number of pieces we got and the response to them, so I was even more worried.",
+     "全球之声团队在5月首次提出报导气候正面故事的想法时，我无法想象全球大多数人有足够的正面环境故事， 足以让我们掌握十篇文章的目标，我们人类视角在4月对AI的关注超过了所有的期望，无论是我们得到的作品数量还是对这些作品的反应，所以我更担心。"
+    ],
+    [
+     "But then the pitches began to come in, and stories began to be written. Every day, I saw our tracking spreadsheet grow: communities fighting to save and restore rivers, people coming up with amazing solutions to counter specific effects, a focus on the importance of seeds and food production. Kenya, the Dominican Republic, Nepal, Mozambique, Tuvalu, Yemen, Brazil — people are fighting the good fight all over the world.",
+     "但后来投球开始传入，故事也开始写成。每天，我看到我们的追踪电子表格不断增长: 社区为拯救和恢复河流而斗争， 人们提出惊人的解决方案来对抗特定影响， 专注于种子和粮食生产的重要性。肯尼亚、多米尼加共和国、尼泊尔、莫桑比克、图瓦卢、也门、巴西——全世界人民都在为这场好战而斗争。"
+    ],
+    [
+     "Positive change is happening",
+     "积极的变化正在发生"
+    ],
+    [
+     "The story that really brought home the importance of this coverage for me was this one about the partial restoration of the Aral Sea in Central Asia. I was in my early thirties when I first found out about the ecological devastation of the Aral Sea, and I was in shock for a few months, often telling people, “But did you know it’s GONE? We used to draw it on maps, and it’s GONE!?” So reading that it is being successfully revived was truly a moment of wonder. In a year (no, decade) of seemingly endless bad news, it felt like a gift to read about this. And it happened in a region so ignored by the news in general, with action from the state and help from a favoured villain in mainstream English news: China.",
+     "真正给我带来这个报道的重要性的故事， 是关于中亚咸海部分恢复的故事。我30多岁时，我刚发现咸海的生态破坏，几个月来我感到震惊，经常告诉人们，“但你知道这是GONE吗？我们曾经在地图上画它，它是GONE!” 读到它正在被成功复活，确实是一个令人惊奇的时刻。在看似无尽的坏消息的一年(不是，十年)里，读到这个感觉就像一个礼物。这发生在一个被新闻普遍忽略的地区， 国家采取行动，"
+    ],
+    [
+     "That right there is the core importance of telling these stories from the global majority, for the global majority — something we hold very dear at Global Voices. The modern world, while magically connecting us, manages to isolate us.",
+     "这才是全球大多数人讲述这些故事的核心重要性——这是我们在全球之声中非常珍视的。现代世界虽然神奇地连接着我们，却设法孤立了我们。"
+    ],
+    [
+     "It makes sense that we are so tied to the internet and social media, because it allows us to see and hear things we simply could not offline (like Global Voices stories). You could not read a print newspaper from Cameroon in Dhaka, but you can read it online. Yet the internet also somehow manages to isolate us in our bubbles by presenting us exclusively with what it thinks we want, and we so rarely see the communities fighting the same battles as we are in the global majority unless we actively seek them out. This is why Global Voices has committed to prioritising collaborative stories, and this one on successful conservation efforts around the world really reminded me of the many ways we are all still fighting (and winning) the fight.",
+     "我们与网络和社交媒体联系如此紧密， 是有道理的，在达卡，你无法阅读喀麦隆的报纸，但你可以在网上阅读。我们很少看到社群与全球多数人一样， 除非我们积极寻找这些社群，全球之声因此承诺将合作故事列为重点，"
+    ],
+    [
+     "And it’s important to recognise that progress is being made. People are not in fact trapped on a road to inevitable doom, even — especially — in the chronically under-resourced and usually dismissed global majority. Because, as our Climate Justice Editor Sydney Allen put it in her May editorial, “It is important to share replicable, scalable examples of successful climate action because that’s the only way these strategies can be employed in other communities that need them.”",
+     "并且必须认识到进步正在取得进展。事实上，人们并没有被困在通往不可避免的末日的道路上，甚至——特别是——长期资源不足，而且通常被排斥在全球的多数人之中。因为，正如我们的气候正义编辑悉尼·艾伦(Sydney Allen)在5月的社论中所说的那样 , “ 分享气候行动的成功范例很重要，因为只有这样，这些战略才能被其他需要的战略所应用。 ”"
+    ],
+    [
+     "It’s an obvious thing to say, but this spotlight really brought home how important it is to come together as communities to fight our battles and hope to win them. From the Indigenous women in Bolivia organising to fight wildfires and the Indigenous Torwali people of Pakistan trying to save the Swat River, to the Filipinos filing a landmark suit against an oil company and Kenyans reclaiming their land, when people come together, they create movements much more powerful than the sum of their parts.",
+     "但这个聚光灯让大家意识到， 聚集在一起与我们的战役抗争， 希望赢得这场战役的重要性。从玻利维亚的土著妇女组织起来对抗野火和试图拯救斯瓦特河的巴基斯坦土著托瓦利人，到菲律宾人对一家石油公司和肯尼亚人开垦土地提出划时代的诉讼，当人民聚集在一起时，他们制造的运动比其部分的总和要强大得多。"
+    ],
+    [
+     "It’s not just the people — sometimes it’s the state",
+     "不只是人民，有时是国家"
+    ],
+    [
+     "Another aspect that this coverage brought to my attention was that governments are not, in fact, entirely ignoring the problems of the climate crisis. Governments all across Central Asia are responding to the annual air pollution crisis (we’re still waiting for this to happen in India, where every year turns the north into a smog-filled hellscape), covered in a story from our excellent partners over at Vlast.kz.",
+     "这一报道提请我注意的另一个方面是，事实上，各国政府并不完全忽视气候危机的问题。中亚各国政府都在应对每年的空气污染危机(我们仍在等待印度发生这种情况， 印度每年都会把北方变成一片烟雾填满的地狱),"
+    ],
+    [
+     "That progress in Kazakhstan is driven by the government, as are many of the steps being taken in Barbados to reshape the fishing industry, including passing legislation, implementing recovery plans, and collecting data. The Pacific island nation of Tuvalu, which is facing the very real possibility of losing all its land to rising ocean levels, has begun to build the framework to become a “digital nation” — some might call this a gimmick, but it is perhaps the only way to preserve a national identity in the face of the inadequate response to this global crisis.",
+     "哈萨克斯坦的这一进展是政府推动的，巴巴多斯为重塑渔业而采取的许多步骤也是如此，其中包括通过立法、执行恢复计划以及收集数据。图瓦卢的太平洋岛国正面临着将全部土地丧失到不断上升的海洋水平的真正可能性，它已开始建立成为一个“数字国家”的框架——有人可能称这为“奇特”,但是，面对这一全球危机的反应不足，也许这是保持民族特性的唯一办法。"
+    ],
+    [
+     "Women front and centre",
+     "妇女阵线和中心"
+    ],
+    [
+     "It also stood out to me how many women’s groups, communities, and collectives are involved in this restorative work. Broadly speaking, women suffer the most from the ill effects of climate change. Women also tend to be entrusted with caring for and fostering community, since it is a kind of emotional, interpersonal and domestic labour. It is no surprise that women end up fighting on the frontlines of this work. In fact, French feminist and ecologist Françoise d’Eaubonne “argued that the oppression of women and the exploitation of nature stemmed from a system deeply rooted in patriarchal values.”",
+     "我也很清楚地看到有多少妇女团体、社区和集体参与这项恢复性的工作。广义地说，妇女受气候变化的有害影响最大。妇女还往往被委托照顾和培养社区，因为这是一种情感、人际和家务劳动。毫不奇怪，妇女最终在这项工作的前线战斗。事实上，法国女权主义者和生态学家Françoise d'Eaubonne“认为压迫妇女和剥削自然源于根深蒂固的父权价值观。 ”"
+    ],
+    [
+     "I’m quoting our Narrative Analysis Editor Samanta Azpurua, who dived into Ugandan ecofeminism, exploring the narrative that “Women are essential to Uganda’s climate action” for her piece this month. Using the Civic Media Observatory methodology, she pulls up some important context on the history of the feminist and conservation movements in Uganda. That piece is what I call a very GV story: it makes it impossible to ignore the immense intersectionality of life in the global majority. Climate, feminism, Indigenous knowledge, technology used to curtail rights, capitalism, and postcolonialism all have a role to play.",
+     "我引述了我们的叙述分析编辑Samanta Azpurua, 他潜入乌干达生态女性主义，她利用公民媒体观测站的方法，为乌干达女权运动和保护运动的历史勾勒出一些重要的背景。这部作品就是我称之为全球之声的故事:它使得不可能忽视全球大多数人中生命的巨大交叉性。气候、女性主义、土著知识、用来限制权利的技术、资本主义和后殖民主义都能够发挥作用。"
+    ],
+    [
+     "We are always stronger in solidarity",
+     "我们总是更团结"
+    ],
+    [
+     "At the end of the day, it’s the people of the global majority who are and will be the hardest hit by the climate crisis. We are also the people who benefit the most from communication and alliances between global majority nations and civil society groups. We have experiences, inherited knowledge, and approaches that escape the comprehension of the global north, and the more we hear each other’s stories, the better chances we have of surviving the climate crisis.",
+     "最后，全球多数民众是气候危机中受冲击最重的人。我们也是从全球多数国家与民间社会团体之间的沟通和联盟中受益最大的国家。我们的经验、传承的知识、方法都无法从全球北方理解，而且我们越能听到对方的故事，我们就越有可能在气候危机中幸存下来。"
+    ]
+   ],
+   "z": "气候行动的成功故事为何让人意外？",
+   "added": "2026-12-22",
+   "prompt": "哪些例子挑战了人们对气候变化的惯常印象？"
+  },
+  {
+   "t": "Income inequality before and after taxes: how much do countries redistribute income?",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/income-inequality-before-and-after-taxes",
+   "date": "2023-07-03",
+   "by": "Joe Hasell",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "经济商业",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "税收前后，收入差距如何变化？",
+   "p": [
+    [
+     "The redistribution of income achieved by governments through taxes and benefits varies hugely.",
+     "政府通过税收和福利实现的收入再分配差别很大。"
+    ],
+    [
+     "When interpreting data on inequality, it's important to be clear about what is being measured: inequality of what?",
+     "在解读不平等数据时，必须明确衡量的是什么:什么的不平等？"
+    ],
+    [
+     "Usually, it is the inequality of incomes, but even here, there are different concepts to be aware of. The two definitions of income most commonly used are:",
+     "通常，这是收入的不平等，但即使在这里，人们也要意识到不同的概念。最常用的两个收入定义是:"
+    ],
+    [
+     "Incomes counted before people have paid taxes and received any benefits from the government;",
+     "在人民缴纳税款和从政府获得任何福利之前计算的收入;"
+    ],
+    [
+     "Incomes counted after such transfers.",
+     "此类转移后计算的收入。"
+    ],
+    [
+     "Unsurprisingly, the level of inequality measured before and after tax can differ substantially. The difference reflects the extent of redistribution achieved through a country’s tax and benefits system.",
+     "毫不奇怪，在征税前后衡量的不平等程度可能差别很大。这一差别反映了通过一国的税收和福利制度实现再分配的程度。"
+    ],
+    [
+     "The chart below shows a measure of inequality – the Gini coefficient – for both definitions of income in the United States. The higher the Gini, the more unequal incomes are. We see that, after taxes and benefits, inequality in the US is reduced substantially: the incomes of poorer households are higher, and the incomes of richer households are lower.",
+     "下图显示美国收入两个定义的不平等度——吉尼系数。基尼人越高，收入不平等越多。我们看到，在税收和福利之后，美国的不平等已经大大减少:较贫穷家庭的收入更高，较富裕家庭的收入更低。"
+    ],
+    [
+     "The following charts take a look across countries using similar data from another source.",
+     "以下图表利用来自另一个来源的类似数据对各国进行了考察。"
+    ],
+    [
+     "The following scatter chart shows the before-tax and after-tax Gini coefficients in different countries against each other. Three diagonal lines are shown for reference. Along the top ‘No reduction’ line, inequality does not change after redistribution. The further a country falls below this line, the greater the reduction in inequality seen after taxes and benefits. Along the middle reference line, the Gini falls by a third; along the bottom line, it falls by one-half.",
+     "以下散列图显示不同国家的税前和税后吉尼系数相互对应。三条对角线显示以供参考。在“不减少”这一条线上，不平等在再分配之后不会改变。一个国家越是低于这一界限，税收和福利之后不平等的减少就越大。沿着中间参考线，吉尼人跌了三分之一;沿着底线跌了一半。"
+    ],
+    [
+     "We see some correlation between countries’ levels of before-tax and after-tax income inequality. Countries with the highest before-tax inequality tend to be among those with the highest after-tax inequality.",
+     "我们看到各国税前收入和税后收入不平等的程度之间存在一些关联。税前不平等程度最高的国家往往属于税后不平等程度最高的国家。"
+    ],
+    [
+     "However, the chart also shows the significant variation in the extent of redistribution governments achieve through taxes and benefits. Countries as diverse as Belgium, Spain, Japan, the US, Turkey, and Chile all have similar inequality before taxes – a Gini coefficient of around 0.5. But they achieve very different levels of redistribution. In Chile, taxes and benefits reduce inequality only slightly. In the US, the Gini falls by around a fifth. In Japan, it falls by around a third. In Belgium, inequality is reduced by almost half. Although before-tax inequality is similar in these countries, their levels of after-tax inequality are very different.",
+     "然而，图表还显示，政府通过税收和福利实现的再分配程度有很大差异。比利时、西班牙、日本、美国、土耳其和智利等不同的国家在征税前都有类似的不平等 — — 基尼系数约为0.5。但是，它们实现的再分配水平大不相同。在智利，税收和福利只是略微减少不平等。在美国，吉尼人跌了五分之一左右。在日本，它下降约三分之一。在比利时，不平等现象几乎减少了一半。虽然这些国家的税前不平等情况相似，但其税后不平等程度却大不相同。"
+    ],
+    [
+     "The extent of redistribution over time",
+     "一段时间内再分配的程度"
+    ],
+    [
+     "This chart shows another view on the same data, plotting the percentage reduction in the Gini coefficient that countries achieve through redistribution.",
+     "本图表显示了对同一数据的另一个观点，说明了各国通过重新分配而实现的基尼系数的减少百分比。"
+    ],
+    [
+     "What the gap between before-tax and after-tax income inequality can and cannot tell us",
+     "税前收入和税后收入不平等之间的差距能够也不能告诉我们"
+    ],
+    [
+     "It is essential to bear in mind that the before-tax distribution of income is already the result of choices made by individuals who take taxes and benefits into consideration. Although before-tax income is sometimes referred to as ‘market income’, it would be wrong to think the way it is distributed reflects market forces alone, as if no government tax-and-benefits policies existed. You may, for example, be reluctant to increase your working hours if you know that doing so would put you in a different tax bracket.",
+     "必须铭记，收入税前分配已经是考虑税收和福利的个人作出选择的结果。虽然税前收入有时被称为\"市场收入\",但认为其分配方式仅反映市场力量是错误的，似乎不存在政府税收和利益政策。例如，如果您知道增加工作时间会将您置于不同的税级中，您可能不愿意增加工作时间。"
+    ],
+    [
+     "While the change in inequality before and after tax gives us a measure of the extent of government redistribution, it does not tell us the total reduction in inequality caused by this redistribution.",
+     "虽然税前和税后不平等的变化给我们提供了政府再分配程度的尺度，但它并没有告诉我们这种再分配导致的不平等的全面减少。"
+    ],
+    [
+     "Pensions provide another stark example. In the data above, public pensions are considered part of the redistribution achieved by governments; private pensions are not. The incomes of individuals receiving a public pension will be lower before counting these payments. Still, it is not the case that their incomes would be equally low if they lived in a country with no public pension scheme: in this scenario, many of these people would have had private pensions instead.",
+     "养恤金是另一个突出的例子。在上述数据中，公共养恤金被视为政府实现的再分配的一部分;私人养恤金则不然。领取公共养恤金的个人的收入在计算这些付款之前会更低。然而，如果他们生活在一个没有公共养恤金计划的国家，那么他们的收入就不是同样低的:在这种情况下，这些人中许多人本来会有私人养恤金。"
+    ],
+    [
+     "Another example can be found in the work of Thomas Piketty, Emmanuel Saez, and Stefanie Stancheva (2014), who point to evidence that decreasing top marginal tax rates incentivizes top earners, like CEOs, to bargain more aggressively for higher remuneration, thereby increasing pre-tax wage inequality. More generally, taxes and benefits can affect people’s incentives and opportunities in several ways that can shape market outcomes.",
+     "另一个例子是托马斯·皮凯蒂(Thomas Piketty),埃马纽埃尔·萨伊兹(Emmanuel Saez)和斯特凡尼·斯坦切娃(Stefanie Stancheva)(2014年)的著作，他们指出，降低最高边际税率刺激了像首席执行官这样的高收入者更加积极地争取更高的薪酬，从而加大了税前工资不平等。更一般地说，税收和利益可以几种方式影响人们的激励和机会，从而影响市场结果。"
+    ],
+    [
+     "It is also not the case that all redistributive taxes and benefits are reflected in this data. Indirect taxes, such as VAT, are not deducted when measuring after-tax income. VAT is a consumption tax, and some consider such taxes to increase inequality because poorer people spend a higher share of their income on average (or save a lower share).",
+     "数据中并没有反映所有再分配税和利益。在计量税后收入时，不扣除增值税等间接税。增值税是一种消费税，有些人认为这种税会增加不平等，因为较贫穷的人平均花在收入上的份额较高(或节省较低的份额)。"
+    ],
+    [
+     "Conversely, cash transfers are only one part of how governments spend tax revenue. The provision of public goods contributes substantially to people’s standard of living, and in many cases – such as subsidized housing, public education, or healthcare – it may benefit poorer households disproportionately. As with the data in this article, most estimates of after-tax income inequality do not account for such non-cash or in-kind benefits, given the difficulty of valuing and attributing them to individuals.",
+     "相反，现金转移只是政府税收支出的一部分。提供公益物可大大提高人们的生活水平，在许多情况下，例如补贴住房、公共教育或保健，它可能使较贫穷的家庭受益过大。与本条的数据一样，税后收入不平等的大多数估计数字并不反映这种非现金或实物福利，因为很难估价和将其分配给个人。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "比较税前与税后收入。作者提醒读者哪些因素难以计入？"
+  },
+  {
+   "t": "Half of the world’s habitable land is used for agriculture",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/global-land-for-agriculture",
+   "date": "2019-11-11",
+   "by": "Hannah Ritchie, Max Roser",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "自然环境",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "More than three-quarters of global agricultural land is used for livestock, despite meat and dairy making up a much smaller share of the world's protein and calories.",
+     "尽管肉类和乳制品占世界蛋白质和卡路里的比例要小得多，但全球农业用地有四分之三以上用于畜牧业。"
+    ],
+    [
+     "The most visible mark that humanity has left on the planet is the transformation of wild habitats into farmland.",
+     "人类在地球上留下的最显著的标志是将野生栖息地转变为农田。"
+    ],
+    [
+     "If we rewind 1000 years, it is estimated that only 4 million square kilometers — less than 4% of the world’s ice- and desert-free land was used for farming.",
+     "如果我们倒流1000年，估计只有400万平方公里的土地 — — 不到世界无冰和沙漠土地的4% — — 被用于耕作。"
+    ],
+    [
+     "In the visualization, we see the breakdown of global land area today. Around 10% is covered by glaciers, and a further 14% by deserts and other barren land. The rest is what researchers call ‘habitable land’.",
+     "在可视化中，我们看到今天全球陆地面积的崩溃。约10%被冰川覆盖，另有14%被沙漠和其他贫瘠的土地覆盖。其余部分是研究者所称的“可居住土地”。"
+    ],
+    [
+     "Almost half (44%) of the world’s habitable land is used for agriculture. In total, it is an area of 48 million square kilometers (km2). That’s around five times the size of the United States.",
+     "世界上近一半的宜居土地(44%)用于农业。总面积为4 800万平方公里。这大约是美国面积的五倍。"
+    ],
+    [
+     "Croplands comprise one-third of agricultural land, and grazing land comprises two-thirds.",
+     "耕地占农业用地的三分之一，牧场占三分之二。"
+    ],
+    [
+     "However, only half of the world’s croplands are used to grow crops that humans consume directly. We use a lot of land to grow crops for biofuels and other industrial products, and an even more significant share is used to feed livestock.",
+     "然而，世界上只有一半的耕地被用来种植人类直接消耗的作物。我们利用许多土地种植生物燃料和其他工业产品的作物，还有更大份额用于养殖牲畜。"
+    ],
+    [
+     "If we combine global grazing land with the amount of cropland used for animal feed, livestock accounts for 80% of agricultural land use. Most of the world’s agricultural land is used to raise livestock for meat and dairy.",
+     "如果我们将全球牧场与用于动物饲料的耕地数量结合起来，牲畜占农业用地的80%。世界上大部分农田都用于饲养牲畜，作为肉类和奶制品。"
+    ],
+    [
+     "Crops for humans account for 16%. And non-food crops for biofuels and textiles come to 4%.",
+     "人类作物占16%.用于生物燃料和纺织品的非粮食作物占4%。"
+    ],
+    [
+     "Despite the vast land used for livestock animals, they contribute quite a small share of the global calorie and protein supply. Meat, dairy, and farmed fish provide just 17% of the world’s calories and 38% of its protein.",
+     "尽管畜牧用地辽阔，但它们在全球热量和蛋白质供应中贡献了相当小的份额。肉类、奶制品和养殖鱼只占世界热量的17%,占其蛋白质的38%。"
+    ],
+    [
+     "We can also see the simple breakdown of how the world’s land is used in the chart below. As you can see, the land used for livestock — including grazing land and croplands for animal feed — is as large as the entire Americas.",
+     "我们还可以看到下图对世界土地使用方式的简单细分。你们可以看到，牲畜用地——包括放牧地和动物饲料用地——与整个美洲一样大。"
+    ],
+    [
+     "Croplands — used for direct human food and non-food uses such as biofuels — are as large as China's land area.",
+     "耕地——用于直接的人类食品和生物燃料等非食品用途——面积与中国土地面积一样大。"
+    ],
+    [
+     "The world can use much less land for farming",
+     "全世界可以少用土地耕作"
+    ],
+    [
+     "The long-run historical trend of expanding farmland does not have to continue. There are ways that we can cut agricultural land use — by a lot.",
+     "扩大农田的长期历史趋势不必继续下去。我们可以有许多方法可以减少农业用地的使用。"
+    ],
+    [
+     "By shifting towards more plant-based diets, we would save large amounts of land through reductions in grazing land, and croplands for animal feed. By moving away from biofuels we would free up land that is currently used to grow cereals, vegetable oils, and other feedstocks.",
+     "通过转向更基于植物的饮食，我们将通过减少放牧地和农田以用于动物饲料而节省大量土地。通过远离生物燃料，我们将腾出目前用来种植谷物、植物油和其他原料的土地。"
+    ],
+    [
+     "And by improving the productivity of land use — whether using more efficient grazing lands or increasing crop yields — we can continue to produce more food, using less land.",
+     "通过提高土地利用的生产率——无论是使用更有效率的牧场还是提高作物产量——我们可以继续生产更多的粮食，使用更少的土地。"
+    ],
+    [
+     "This would be a huge win if we want to preserve the world’s biodiversity. Food production is the biggest driver of biodiversity loss across the world. This was true for most of our history and is still true today.",
+     "如果我们想要保护世界生物多样性，这将是巨大的胜利。粮食生产是造成全世界生物多样性丧失的最大因素。对我们大部分历史来说，这是事实，今天仍然是事实。"
+    ]
+   ],
+   "z": "全球一半可居住土地用于农业",
+   "added": "2026-12-22",
+   "prompt": "注意农业用地和可居住土地的分母变化，再看作者的结论。"
+  },
+  {
+   "t": "What does folklore have to say? It helps uncover untold facets of Indigenous stories overlooked for generations",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/09/06/what-does-folklore-have-to-say-it-helps-uncover-untold-facets-of-indigenous-stories-overlooked-for-generations/",
+   "date": "2026-09-06",
+   "by": "Written by Sanjib Chaudhary",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "人文文化",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "Some interesting stories I came across during documentation of Tharu Indigenous folklore",
+     "我从Tharu土著民间传说的文献中 了解到一些有趣的故事"
+    ],
+    [
+     "This post is part of Global Voices’ August 2026 Spotlight series, “Indigenous Rights.” This series offers insight into the lives and experiences of Indigenous peoples to build connections across regions, center Indigenous experiences, and share the stories of leaders, activists, community members, and more. You can support this coverage by donating here.",
+     "这篇文章是全球之声2026年8月的Spotlight系列“土著权利 ” 的一部分。 该系列提供了对土著人民生活和经验的洞察力，以建立跨区域的联系，将土著经验作为中心，并分享领导人、活动家、社区成员等的故事。你可以通过在这里捐赠来支持这个报道。"
+    ],
+    [
+     "As a child, I used to sit with my grandmother near a borais (a small earthen pot used to make fire) during the harsh winter days. I would listen to her stories of benevolent and malevolent characters — djinns, spirits, ghosts, witches and wizards, trees, birds and animals that had special significance in the Tharu culture and tradition. She used to sing folk songs and then explain their meaning.",
+     "在严寒的冬季，我小时候常与祖母坐在一个小土锅附近(一个用来烧火的小土锅).我将聆听她关于善良和恶毒人物——精灵、鬼魂、巫师和巫师、树木、鸟类和动物——的故事，这些故事在塔鲁文化和传统中具有特殊意义。她曾经演唱民歌，然后解释其含义。"
+    ],
+    [
+     "I never thought of documenting the Indigenous Tharu folklore until she left this world. Now that she is no more with us, I yearn for those priceless words of wisdom. Fortunately, I had the opportunity to join hands with Amrit Sufi and Subhasish Panigrahi, who have not only been documenting oral culture in India but have also inspired and helped many culture and tradition lovers document their own cultures.",
+     "我从来没有想过记录 土著塔鲁人民间传说 直到她离开这个世界。现在她不再和我们在一起了，我渴望那些无价的智慧之言。幸运的是，我有机会与Amrit Sufi和Subhasish Panigrahi联手，他们不仅记录了印度的口语文化，还启发和帮助了许多文化和传统爱好者记录了自己的文化。"
+    ],
+    [
+     "Documenting Indigenous folklore is time-consuming work. One needs to spend time with the communities before they are comfortable enough to open up and share their folktales, songs, phrases and idioms, not to mention their personal experiences.",
+     "记录土著民间传说是一项耗时的工作。人们需要花时间与社区相处，然后他们才能感到舒适地开放和分享他们的民谣、歌曲、短语和常识，更不用说他们的个人经历。"
+    ],
+    [
+     "While documenting Tharu oral culture in eastern Nepal, I came across many interesting facts that would reveal untold facets of Indigenous stories if researched further.",
+     "在记录尼泊尔东部的Tharu口述文化时， 我发现许多有趣的事实，"
+    ],
+    [
+     "Morangsair: A song of seasonal migration",
+     "Morangsair:季节性迁徙的歌曲"
+    ],
+    [
+     "When I recorded a folk song called “Morangsair” or “Morangesari,” which is still sung in the eastern part of Nepal’s southern plains, I learned about the seasonal migration of young men from the Saptari District, in the easternmost part of Madhesh Province, to Morang District of Koshi Province in eastern Nepal, where it was more fertile and provided work for men wanting to earn some extra money.",
+     "在尼泊尔南部平原的东部地区， 我了解到年轻人季节性地从马德什省最东部的萨普塔里县迁移到尼泊尔东部的科希省莫朗县，"
+    ],
+    [
+     "Sunsari District, named after the Sursair River (nowadays called “Sunsari River”), was part of the Morang District before 1962. Now, we have to cross two rivers, the Koshi River and Sunsari River, to get to Sunsari (earlier Morang) from Saptari. The journey used to be much more difficult in those times, before bridges were built.",
+     "桑萨里区以苏尔赛尔河(新发河称\"桑萨里河\")命名，1962年以前是莫朗区的一部分。现在，我们必须渡过两条河流，即科希河和太阳沙里河，从萨普塔里到达太阳沙里(旧莫朗).在那些时代，在建造桥梁之前，旅程困难得多。"
+    ],
+    [
+     "The folk song is the lament of a young woman who is pleading with her husband not to go to Morang. She talks about the dense forest, the hot climate and the Sursair River, which he would need to cross to get to Morang. However, the song doesn’t mention the Koshi River, which is the biggest river in Nepal and lies ahead of the Sunsari River on the way to Morang.",
+     "民歌是一位年轻女子的哀叹，她恳求丈夫不要去莫朗。她讲述了茂密的森林，炎热的气候和苏尔赛尔河，为了到达莫朗，他需要渡过这条河。但歌词并未提及科希河， 这是尼泊尔最大的河流，"
+    ],
+    [
+     "In the video below, Chandrakala Chaudhary from Itahari, Sunsari District, sings “Morangsair”, also called “Morangesari”:",
+     "在以下影片中， 来自Sunsari区Itahari的Chandrakala Chaudhary演唱了“Morangasair”,"
+    ],
+    [
+     "Researching further, I learned that the current Koshi River had been flowing many kilometres east of where it is now. In the Indian part, the river has shifted almost 100 kilometres west. Also, the Ganges River is called “Sursuri” or “Sursari” in the Guru Granth Sahib, a sacred Sikh scripture. The Sursair and Koshi Rivers eventually terminate in the Ganges.",
+     "在进一步研究中，我了解到，现在的科希河以东已经流了好几公里。在印度部分，河流向西移动了近100公里。另外，Gurus河在一本神圣的锡克教经典《古鲁格兰特·萨希卜》中称为“Sursuri”或“Sursari”。苏尔赛尔河和柯希河最终在恒河中终结。"
+    ],
+    [
+     "Biyahi: When a river is named after a married woman",
+     "Biyahi:当河流以已婚妇女的名字命名时"
+    ],
+    [
+     "Talking with a Tharu elder, Mahabir Chaudhary, in Nepal’s Saptari District, I came across an interesting fact: A river and its tributary have been named after the Tharu words for a married woman.",
+     "在尼泊尔萨普塔里区与一位塔鲁族长老Mahabir Chaudhary交谈时， 我发现一个有趣的事实:一条河流及其支流是以塔鲁语命名的，"
+    ],
+    [
+     "The river has been renamed “Behai” by the Nepali-speaking administrators. However, according to Tharu elders, the river’s original name is “Biyahi,” meaning the “first wife” in Kochila Tharu or Eastern Tharu language. A tributary called “Samdahi” feeds the river. Samdahi is the word for “second wife” in Eastern Tharu. The Samdahi River and Biyahi River, after the confluence, continue flowing as the Biyahi River.",
+     "该河被讲尼泊尔语的行政长官更名为\"Behai\".但是，根据Tharu长老的说法，河流的原名是 \" Biyahi \" ,在Kochila Tharu语或东Tharu语中意为 \" 第一任妻子 \" 。一条名为“Samdahi”的支流为河流提供了食物。Samdahi是东塔鲁语中的“第二任妻子”一词。萨姆达希河和比耶河汇合后，继续作为比耶河流淌。"
+    ],
+    [
+     "Sabudana ke gachhi: The tattoo motif that tells the story of sago pearls",
+     "Sabudana ke Gachhi:讲述沙果珍珠故事的纹身"
+    ],
+    [
+     "These days, sabudana or sago found in the markets is made mainly from cassava root starch. However, traditionally sago pearls were also made from the pith of sago palms. I came to find out about this process of making sago pearls during an interview with elderly Eastern Tharu-speaking women. One of them showed a tattoo that looked like a palm tree and said that it was sabudana ke gachhi. “Gachhi” is a Tharu word for a tree. She also told me that sabudana used to be made from a palm tree.",
+     "这些天，市场上发现的沙布达纳或萨果主要由木薯根淀粉制成。然而，传统上的桑果珍珠也是用桑果棕榈树皮做的。我在采访讲东塔鲁语的年长妇女时，发现了制作沙果珍珠的过程。其中一人展示了一个像棕榈树的纹身，并说这是Sabudana ke gachhi.“Gachhi”是一棵树的塔鲁语词。她还告诉我，萨布达纳曾经是用棕榈树制作的。"
+    ],
+    [
+     "I then researched further and found that in the past they used to cut down the palm trees, scrape the starchy core from the trunk and process it further to make sago pearls. The tradition is still prevalent in some southeastern countries.",
+     "然后，我进行了进一步的研究，发现过去他们用来砍掉棕榈树，从树干中刮去淀粉核，并把它进一步加工，以制作沙果珍珠。这一传统在一些东南国家仍然盛行。"
+    ],
+    [
+     "There are many more stories I have heard while documenting Tharu oral culture that need to be told to a wider audience.",
+     "在记录Tharu口述文化时，"
+    ],
+    [
+     "But I still yearn to recall the stories told to me by my grandmother while sitting together by the fireside on chilly winter days.",
+     "但我仍然渴望想起我祖母在寒冷的冬天坐在火边时给我讲的故事。"
+    ]
+   ],
+   "z": "民间传说如何揭开被忽略的原住民故事？",
+   "added": "2026-12-22",
+   "prompt": "民间故事补充了哪些书面史料容易遗漏的生活细节？"
+  },
+  {
+   "t": "Are people more likely to be lonely in so-called 'individualistic' societies?",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/lonely-not-alone",
+   "date": "2019-12-11",
+   "by": "Esteban Ortiz-Ospina",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "心理行为",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "In countries such as Denmark and Switzerland, it is very common for people to live alone; but contrary to what many believe, this does not translate into higher loneliness. Loneliness and aloneness are not the same.",
+     "在丹麦和瑞士等国家，人们独自生活是非常常见的;但与许多人所相信的相反，这并没有转化为更高的孤独感。孤独与孤独不异。"
+    ],
+    [
+     "There is a popular perception that countries in Northern Europe are heavily individualistic and because of this people in these societies tend to be much lonelier. The data, however, does not support this claim.",
+     "人们普遍认为，北欧各国高度个性化，由于这些社会中的这种人往往更加孤独。然而，数据不能证明这项索赔。"
+    ],
+    [
+     "What is true is that in countries such as Denmark and Switzerland, it is very common for people to live alone. But contrary to what many believe, this does not translate into higher levels of self-reported loneliness.",
+     "诚然，在丹麦和瑞士等国，人们单独生活是非常常见的。但与许多人所相信的相反，这并没有转化为更高层次的自我报告的孤独。"
+    ],
+    [
+     "Below we discuss the data in more detail, and show that this can be partly explained by the fact that loneliness and aloneness are just not the same. Both loneliness and solitude deserve attention, but it’s important not to conflate them.",
+     "下面我们更详细地讨论数据，并表明这可以部分地解释为孤独和孤独是不一样的。孤独与孤独都值得关注，"
+    ],
+    [
+     "Loneliness describes a subjective feeling; this is conceptually distinct from objective physical isolation.",
+     "孤独感描述了一种主观的感受;这在概念上与客观的物理隔离有所区别。"
+    ],
+    [
+     "In the chart here we show estimates on self-reported feelings of loneliness among older adults. The data comes from various surveys asking people directly whether they often experience feelings of loneliness (e.g. “I have no-one with whom I can discuss important matters with”).",
+     "在图中，我们显示了关于老年人自报的孤独感的估计。数据来自各种调查，直接询问人们是否经常感受到孤独的感觉(例如。“我没有任何人可以与我讨论重要事项”。"
+    ],
+    [
+     "The differences in the prevalence of loneliness across countries are very large. At the bottom of the list, Denmark, Switzerland, Sweden and the US all have rates below 30%, while at the top of the list Greece, Israel and Italy all have rates of close to or above 50%.",
+     "各国之间孤独程度的差别很大。在榜底，丹麦、瑞士、瑞典和美国的票率都低于30%,而在榜首，希腊、以色列和意大利的票率都接近或超过50%。"
+    ],
+    [
+     "The data is available only for fifteen countries, but this sample does not suggest that 'rich individualistic societies' are lonelier than others. In fact, at the very bottom are two countries in which the share of people living alone is among the highest in the world.",
+     "这些数据只提供给15个国家，但这一抽样并不表明“富有的个人主义社会”比其他国家更为孤独。事实上，在最底层是世界上独居人口比例最高的两个国家。"
+    ],
+    [
+     "Similar to loneliness, we can measure perceptions of social support by asking people directly. This is what the polling organization Gallup did in their flagship World Poll survey. Specifically, they asked: “If you were in trouble, do you have relatives or friends you can count on to help you whenever you need them, or not?”",
+     "与孤独类似，我们可以通过直接询问人们来衡量对社会支持的看法。这是投票组织盖洛普 在他们的旗舰世界波尔调查中所做的。他们特别问:“如果你有麻烦，你是否有亲戚或朋友可以随时帮助你？"
+    ],
+    [
+     "The chart here presents the results from this survey, plotting the share of people who responded “yes” to this question.",
+     "这里的图表列出了这次调查的结果，并描绘了回答这个问题的“是”的人的比例。"
+    ],
+    [
+     "Differences across countries are not very large. The lowest and highest average levels of support corresponds to Mexico and Iceland, at 80% and 98% respectively.",
+     "各国之间的差别不大。墨西哥和冰岛的平均支助水平最低和最高，分别为80%和98%。"
+    ],
+    [
+     "The second point that stands out is that, again, there’s no support for the claim that richer countries that are considered to be more individualistic (e.g. North European countries) have lower levels of family and friendship support.",
+     "第二点很突出的是，同样地，没有人支持认为较富裕的国家比较个性化的说法(例如。北欧国家)的家庭和友谊支持水平较低。"
+    ],
+    [
+     "Are people who live alone more likely to say they feel lonely?",
+     "一个人住的人 更可能说他们觉得孤独吗？"
+    ],
+    [
+     "The researchers Caitlin Coyle and Elizabeth Dugan explored this question using data from the Health and Retirement Study in the US. In their analysis, covering almost 12,000 respondents over the years 2006-2008, they found that loneliness and social isolation are not highly correlated at the individual level.",
+     "研究人员凯特琳·科伊尔(Caitlin Coyle)和伊丽莎白·杜根(Elizabeth Dugan)利用美国健康与退休研究的数据探讨了这个问题。2006-2008年期间，他们对近12 000名受访者进行了分析，发现孤独和社会孤立在个人层面没有高度关联。"
+    ],
+    [
+     "To be precise, Coyle and Dugan found a correlation coefficient of 0.2. That means the correlation is positive, and it is statistically larger than zero; but it’s not very large in absolute terms. Their study does not provide the raw data, but in general, a scatter plot with correlation 0.2 is pretty much just a cloud of dots.",
+     "确切地说，科伊尔和杜根发现相关系数为0.2.也就是说，这种关联性是正的，统计上它大于零;但绝对值并不大。他们的研究并没有提供原始数据，但一般来说，一个具有0.2相关性的散射图几乎只是一团点的云。"
+    ],
+    [
+     "This means you cannot predict much of the variability in loneliness from observed differences in living arrangements. Some people who live alone are lonely, but many are not. Concluding that someone who lives alone must feel lonely is very often wrong.",
+     "这意味着你无法预测 孤独的多变性 从观察到的 生活安排的差异。有些独居的人很孤独，但许多人不是。认为一个人一个人必须感到孤独往往是错的。"
+    ],
+    [
+     "People do not seem to be more lonely in societies that are traditionally labeled as 'individualistic'.",
+     "在传统上被贴上“个人主义”标签的社会中，人们似乎并不更加孤独。"
+    ],
+    [
+     "What is true is that in these societies it is particularly common for people to live alone. But being alone and feeling lonely don’t always go hand in hand. Many people feel lonely even if they are not physically isolated; and many people who are physically isolated do not feel lonely.",
+     "诚然，在这些社会中，人们单独生活尤其普遍。但孤独与孤独并非总能携手并进。许多人即使没有身体上的孤立，也感到孤独;许多身体上的孤立的人并不感到孤独。"
+    ],
+    [
+     "The aggregate statistics confirm this. Surveys that ask people about living arrangements, time use, and feelings of loneliness, find that solitude, by itself, does not predict feelings of loneliness.",
+     "综合统计数字证实了这一点。调查询问人们生活安排，时间使用，以及孤独感，发现孤独本身并不预言孤独感。"
+    ],
+    [
+     "The fact that people in individualistic countries are not more likely to feel lonely may of course capture differences in expectations regarding social relations. But to the extent that loneliness is a subjective experience, these cross-country differences are still important to understand well-being.",
+     "个人主义国家的人不会更感到孤独，这当然可能反映出人们对社会关系的期望上的分歧。但就孤独是一种主观经历而言，这些跨国差异对于理解福祉仍然很重要。"
+    ],
+    [
+     "Both loneliness and solitude deserve attention, but it’s important not to conflate them.",
+     "孤独与孤独都值得关注，"
+    ],
+    [
+     "The difference between loneliness and solitude can help explain why there’s no evidence of rising loneliness over time, even in countries where solitary living arrangements are becoming increasingly common. In Our World in Data you can read more about trends in loneliness, as well as trends in living arrangements, here:",
+     "孤独与孤独的区别可以帮助解释为何没有证据表明孤独会随时间推移而增加，即使在单独生活安排越来越普遍的国家也是如此。在Our World in Data中，您可以看到更多关于孤独趋势以及生活安排趋势的信息:"
+    ]
+   ],
+   "z": "个人主义社会中的人更容易感到孤独吗？",
+   "added": "2026-12-22",
+   "prompt": "独居和孤独感为何不能画等号？找出作者使用的反例。"
+  },
+  {
+   "t": "The world now produces more seafood from fish farms than wild catch",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/rise-of-aquaculture",
+   "date": "2019-09-13",
+   "by": "Hannah Ritchie",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "经济商业",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "Growing demand for seafood has placed increasing pressures on wild fish populations. One innovation has helped to alleviate some of the pressure on wild fish catch: aquaculture, the practice of fish and seafood farming. Aquaculture production has now overtaken wild fish catch.",
+     "对海产食品的需求不断增加，对野生鱼类种群的压力越来越大。一项创新帮助减轻了对野生鱼捕获量的一些压力:水产养殖、养鱼和海产食品养殖。水产产量现已超过野生鱼捕获量。"
+    ],
+    [
+     "Global production of fish and seafood has quadrupled over the past 50 years. Not only has the world population more than doubled over this period, the average person now eats almost twice as much seafood as half a century ago.",
+     "过去50年来，全球鱼类和海产食品产量翻了两番。在此期间，世界人口不仅翻了一番多，而且目前平均人食用海产品几乎是半个世纪前的两倍。"
+    ],
+    [
+     "This has increased pressure on fish stocks across the world. Globally, the share of fish stocks which are overexploited – meaning we catch them faster than they can reproduce to sustain population levels – has more than doubled since the 1980s and this means that current levels of wild fish catch are unsustainable.",
+     "这增加了对全世界鱼类种群的压力。从全球来看，自20世纪80年代以来，过度开发的鱼类数量增加了一倍以上，这意味着我们捕捉到的鱼比繁殖速度快，以维持种群数量。 这意味着目前野生鱼类捕获量是不可持续的。"
+    ],
+    [
+     "One innovation has helped to alleviate some of the pressure on wild fish catch: aquaculture, the practice of fish and seafood farming. The distinction between farmed fish and wild catch is similar to the difference between raising livestock rather than hunting wild animals. Except that for land-based animals, farming is many thousand years old while it was very uncommon for seafood until just over 50 years ago.",
+     "一项创新帮助减轻了对野生鱼捕获量的一些压力:水产养殖、养鱼和海产食品养殖。养殖鱼和野生渔获的区别类似于饲养牲畜而不是捕猎野生动物的区别。除了陆生动物以外，农业已有几千年历史，而海产食品则非常罕见，直到50多年前才开始种植。"
+    ],
+    [
+     "In the visualizations we see the change in aquaculture and capture fishery production from 1960 onwards. What’s striking is that global wild fish catch has not increased since the early 1990s and instead remained relatively constant at around 90 to 95 million tonnes per year. Fish farming on the other hand is growing very rapidly, from 1960 until 2015 it has increased 50-fold to over 100 million per year.",
+     "在可视化中，我们看到自1960年以来水产养殖和捕捞渔业生产的变化。全球野生鱼捕获量自1990年代初期以来没有增加， 反而保持相对稳定， 每年约9000到9500万吨。另一方面，鱼类养殖增长非常迅速，从1960年到2015年，每年已增至50倍，超过1亿。"
+    ],
+    [
+     "In the 1960s, aquaculture was relatively niche, with an output of a few million tonnes per year. Particularly since the late 1980s, annual production has increased rapidly. In 1990 the world produced only 17 million tonnes. It now produces over 100 million tonnes.",
+     "20世纪60年代，水产养殖业相对较具特色，年产量达几百万吨。特别是自1980年代后期以来，年产量迅速增加。1990年，世界的产量仅为1 700万吨。目前，该物质的产量超过1亿吨。"
+    ],
+    [
+     "As we see, aquaculture production has now surpassed wild catch. It has absorbed almost all of the growth in global demand in recent decades and will continue to play a critical role in protecting wild fish populations as demand for seafood continues to rise.",
+     "我们看到，水产养殖产量现已超过野生渔获量。近几十年来，它几乎吸收了全球需求的所有增长，并将继续在保护野生鱼类方面发挥关键作用，因为对海产食品的需求继续增加。"
+    ]
+   ],
+   "z": "全球养殖海产品产量已超过野生捕捞",
+   "added": "2026-12-22",
+   "prompt": "找出养殖和捕捞产量变化的分界点，区分趋势与解释。"
+  },
+  {
+   "t": "Nepal’s community forests offer climate solutions, one leaf at a time",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/08/02/nepals-community-forests-offer-climate-solutions-one-leaf-at-a-time/",
+   "date": "2026-08-02",
+   "by": "Written by Sanjib Chaudhary",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "自然环境",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "The production of sal leaf plates involves minimal processing or energy usage and have a a low carbon-footprint",
+     "盐叶板的生产涉及极少的加工或能源使用，且具有低碳足迹"
+    ],
+    [
+     "While paper, plastic and styrofoam plates have replaced the traditional leaf plates in most community feasts throughout Nepal, in the country’s rural areas, people still use leaf plates made from bauhinia (a creeper plant) and banana leaves, not to mention the duna, a bowl, and tapari, a plate made from sal (Shorea robusta) leaves and areca palm leaves.",
+     "尼泊尔农村地区大部分社区宴会中， 纸、塑料和石膏板都取代了传统叶板， 但人们仍使用由树叶(一种爬行植物)和香蕉叶制成的叶板，"
+    ],
+    [
+     "“Nepalese use the fresh leaf plates and bowls for many occasions, including religious rituals, children’s rice feeding ceremonies, many festival feasts, and marriage ceremonies,” writes Nepali food blogger Jyoti Pathak. “The dry sal leaf plates are mostly used for picnics, restaurant use, village parties, and at the street food stalls as disposable plates.”",
+     "尼泊尔食品博客Jyoti Pathak写道:「尼泊尔人多次使用新鲜的叶板和碗，“干燥的盐叶板主要用于野餐、餐厅、村民聚会和街道食品摊作为可支配的盘子。”"
+    ],
+    [
+     "With the rising demand for sustainable sal plates and bowls, many small enterprises have sprouted, some supported by non-governmental organisations.",
+     "随着对可持续沙板和碗的需求不断增长，许多小企业纷纷兴起，有些得到非政府组织的支持。"
+    ],
+    [
+     "Binod Baral is a UK-based Chef and Research and Development specialist at Tapari Global Private Limited (established 2017), which commercially produces tapari in Nepal, employing women from more than 1,000 families. He explained the importance of the sal leaf and sustainable manufacturing processes.",
+     "Binod Baral是位于联合王国的Tapari全球私人有限公司(成立于2017年)的主厨和研发专家，该公司在尼泊尔商业上生产Tapari,雇用了1 000多个家庭的妇女。他解释了盐叶和可持续制造工艺的重要性。"
+    ],
+    [
+     "“The production of sal leaf plates involves minimal processing and energy use, resulting in a significantly lower carbon footprint compared to plastic or paper plate manufacturing,” writes Baral. “Sal leaf plates are chemical-free and don’t leach harmful substances into food, unlike some plastic and foam alternatives. This makes them a healthier choice for serving food, particularly in eco-conscious regions like Europe and America.”",
+     "Baral写道:“盐叶板的生产涉及极少的加工和能源使用，导致碳足迹大大低于塑料或纸板制造。”与某些塑料和泡沫替代品不同，这使得她们成为为食品服务的一种更健康的选择，特别是在欧美等生态意识地区。”"
+    ],
+    [
+     "A group of 21 women of the Milijuli Tilakanya Dunatapri Udhyami Firm in Dangisharan Rural Municipality in western Nepal, supported by the Forest and Farm Facility of the Food and Agriculture Organization of the United Nations, produce duna and tapari in an electricity-operated machine manufactured by the National Innovation Centre.",
+     "尼泊尔西部Dangisharan农村城市Milijuli Tilakanya Dunatapri Udhyami公司的21名妇女在联合国粮食及农业组织森林和农场设施的支持下，用国家创新中心制造的一台电力操作机生产日产和塔帕里。"
+    ],
+    [
+     "Likewise, a bio-bowl and plate enterprise, supported by the non-profit People, Energy and Environment Development Association (PEEDA), collects sal leaves as raw materials to produce biodegradable bowls and plates as an eco-friendly alternative to plastic products from the Dhulekhar Community Forest in Pyuthan District of western Nepal.",
+     "同样，一家生物碗和板块企业在非营利人民、能源和环境发展协会的支持下，收集盐叶作为原料，生产可生物降解的碗和板块，作为尼泊尔西部Pyuthan县Dhulekhar社区森林塑料产品的生态友好替代品。"
+    ],
+    [
+     "According to PEEDA, an enterprise managed by 22 women, more than half of whom are Indigenous, combines indigenous practices with improved technology and market-oriented production, transforming traditional skills into a sustainable green enterprise.",
+     "据PEEDA称，由22名妇女(其中一半以上是土著妇女)管理的企业将土著做法与改进技术和面向市场的生产相结合，将传统技能转化为可持续的绿色企业。"
+    ],
+    [
+     "The community forest, covering an area of 488.68 hectares and managed by 339 households, has the potential to annually supply more than 25,000 kilos of sal leaves, which can produce approximately 5.2 million bio-bowls and 1.5 million bio-plates each year.",
+     "社区森林面积488.68公顷，有339户人家管理，每年可供应25000多公斤的沙叶，每年可生产约520万个生物瓶子和150万个生物盘子。"
+    ],
+    [
+     "This is just one of many such community forests, and the women’s group is one of the many groups involved in producing biodegradable bowls and plates. The potential is immense.",
+     "这只是许多此类社区森林之一，妇女团体是参与生产可生物降解碗和板块的许多团体之一。潜力巨大。"
+    ],
+    [
+     "Community forests in Nepal, national forests handed over to local user groups for protection, management and utilization according to the Forest Act (1993) have played a vital role in forest conservation and sustainable resource management.",
+     "尼泊尔的社区森林、国家森林根据《森林法》(1993年)移交给当地用户团体保护、管理和利用，在森林养护和可持续资源管理方面发挥了关键作用。"
+    ],
+    [
+     "Simplifying the handover process and recognising community forest user groups as self-governed, autonomous corporate bodies to manage and use community forest according to a community forest operational plan has led to the broader participation of local communities in forest protection and management.",
+     "简化移交进程，承认社区森林使用者团体是自治的法人团体，根据社区森林业务计划管理和使用社区森林，使地方社区更广泛地参与森林保护和管理。"
+    ],
+    [
+     "According to Nepal’s Ministry of Forests and Environment’s 2020 estimates, nearly 2.58 million hectares of forestland in Nepal have been handed over as community forests. However, the community forests of Nepal have not been able to increase forest productivity, generate income, and create jobs as expected, as some researchers point out.",
+     "根据尼泊尔森林与环境部2020年的估计，尼泊尔近258万公顷林地已作为社区森林移交。然而，正如一些研究人员指出的，尼泊尔的社区森林未能如预期的那样提高森林生产力、创造收入和创造就业机会。"
+    ],
+    [
+     "Despite Nepal’s relatively low contribution to global carbon emissions, the communities are increasingly being adversely affected by climate change, including annual forest fires and the drying up of natural water sources. These challenges have intensified the climate vulnerability of local communities, particularly women.",
+     "尽管尼泊尔对全球碳排放的贡献相对较低，但这些社区正日益受到气候变化的不利影响，包括每年发生的森林火灾和天然水源的枯竭。这些挑战加剧了当地社区，特别是妇女的气候脆弱性。"
+    ],
+    [
+     "In this regard, forest-based initiatives like duna tapari-making enterprises, involving local communities, might offer answers to these interconnected social and environmental challenges.",
+     "在这方面，基于森林的倡议，如由当地社区参与的开发日纳水龙头的企业，可以为这些相互关联的社会和环境挑战提供答案。"
+    ],
+    [
+     "The women from community forest groups, involved in these enterprises, have turned their vulnerability into a means for earning sustainable livelihoods, contributing simultaneously to environmental conservation, climate resilience, and local economic development — one leaf at a time.",
+     "来自社区森林团体的妇女参与了这些企业，她们已经把自身的脆弱性转变为获得可持续生计的手段，同时为环境保护、气候抗御力和地方经济发展作出贡献——一次一个叶子。"
+    ]
+   ],
+   "z": "尼泊尔社区森林如何应对气候变化",
+   "added": "2026-12-22",
+   "prompt": "从森林管理到地方经济，中间有哪些因果环节？"
+  },
+  {
+   "t": "Humans make up just 0.01% of Earth's life — what's the rest?",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/life-on-earth",
+   "date": "2019-04-24",
+   "by": "Hannah Ritchie",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "自然科学",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "How is life on Earth distributed across the taxonomic kingdoms? Humans make up just 0.01% of life: but we've had much larger impacts on shaping the animal kingdom. Livestock now outweighs wild mammals and birds ten-fold.",
+     "地球上的生命分布在生物分类的各个界中，比例如何？人类只占全球生物量的 0.01%，却对动物界产生了远超这一比例的影响。"
+    ],
+    [
+     "Our planet is home to an incredible diversity of organisms. What does Earth's biodiversity look like in the big picture?",
+     "我们的星球是生物多样化的家园。地球的生物多样性在大局中是什么样子？"
+    ],
+    [
+     "In this post, I provide an overview – with a summary graphic – of Earth's biomass, how it is distributed between taxa (the taxonomic group of organisms), and the environments within which they live. This summary is based on the findings of research by Bar-On, Phillips & Milo published in the Proceedings of the National Academy of Sciences (PNAS).",
+     "在本文中， 我用简图概述了地球的生物量， 它如何在生物分类组别( 生物分类组) 和它们生活的环境之间分布。本摘要以Bar-On, Phillips & Milo在国家科学院议事录(PNAS)上发表的研究结果为基础。"
+    ],
+    [
+     "There are several ways we can answer the question of how much life is on Earth. We could, for example, count the number of species, population sizes, or the number of individual organisms. But these metrics can make it difficult to compare between taxa: small organisms may have a large population but still account for a tiny percentage of Earth's organic matter.",
+     "我们可以用几种方法来回答地球上生命的多少问题。例如，我们可以计算物种数量、种群数量或个体生物的数量。但是，这些度量可以使分类之间难以比较:小生物可能拥有大量种群，但仍占地球有机物的很小比例。"
+    ],
+    [
+     "For a meaningful comparison, Bar-On et al. (2018) quantified life using the metric of biomass. Biomass is measured here in tonnes of carbon as it is a key building block of life.",
+     "为了进行有意义的比较，Bar-On等人(2018年)使用生物量的衡量标准量化寿命。生物量是用碳吨测量的，因为它是生命的关键组成部分。"
+    ],
+    [
+     "In the graphic below, I summarize global biomass distribution by taxonomic kingdom (on the left), with a magnified snapshot of the animal kingdom (on the right).",
+     "在下图中，我总结全球生物量的分布，按分类王国(左侧),并用放大的动物王国快照(右侧)."
+    ],
+    [
+     "What are the stand-out points?",
+     "站立点是什么？"
+    ],
+    [
+     "Plants – mainly trees – dominate life on Earth: they account for more than 82% of biomass;",
+     "植物——主要是树木——主宰着地球上的生命:它们占生物量的82%以上;"
+    ],
+    [
+     "Surprisingly, in second place is the life we cannot see: tiny bacteria sum up to 13%;",
+     "令人惊讶的是，第二是我们无法看到的生命:微小细菌总和高达13%;"
+    ],
+    [
+     "While our perceptions are often focused on the animal kingdom, it accounts for only 0.4%;",
+     "虽然我们的看法往往侧重于动物王国，但只有0.4%。"
+    ],
+    [
+     "Humans account for just 0.01% of the biomass, so we'd need about 70 trillion of us to match Earth's collective biomass.",
+     "人类只占生物量的0.01%, 所以我们需要大约70万亿我们来匹配地球的集体生物量。"
+    ],
+    [
+     "Humans comprise a tiny share of life on Earth — 0.01% of the total and 2.5% of animal biomass (animal biomass is shown in the right-hand box on the visualization above).",
+     "人类占地球上生命的极小部分——占总生物量的0.01%,占动物生物量的2.5%(动物生物量见上述可视化的右框)。"
+    ],
+    [
+     "But we are also responsible for the animals we raise. Humans alone may seem insignificant, but our hunger for raising livestock means we have played a major role in shifting the balance of animal life: livestock account for 4% of animal biomass.",
+     "但我们也要为饲养的动物负责。人类本身可能显得微不足道，但我们对饲养牲畜的饥饿意味着我们在改变动物生命平衡方面起了主要作用:牲畜占动物生物量的4%。"
+    ],
+    [
+     "Livestock accounts for more biomass than all humans on Earth, more than 50% greater than humans.",
+     "牲畜的生物量比地球上所有人类多，比人类多出50%以上。"
+    ],
+    [
+     "And livestock accounts for much more than all wildlife: Wild mammals and birds collectively account for only 0.38% — livestock, therefore, outweighs wild mammals and birds by a factor of ten.",
+     "而牲畜比所有野生动物多得多:野生哺乳动物和鸟类总共只占0.38%——因此，牲畜比野生哺乳动物和鸟类多十倍。"
+    ]
+   ],
+   "z": "人类只占地球生物量的 0.01%，其余是什么？",
+   "added": "2026-12-22",
+   "prompt": "人类所占的生物量和人类造成的影响有何反差？"
+  },
+  {
+   "t": "Nigeria’s Dambe is evolving. Its communities should not be left behind",
+   "m": "Global Voices",
+   "url": "https://globalvoices.org/2026/08/31/nigerias-dambe-is-evolving-its-communities-should-not-be-left-behind/",
+   "date": "2026-08-31",
+   "by": "Written by Nshua Cali-Dibang",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "c": "体育文化",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "p": [
+    [
+     "If Dambe becomes increasingly commercialised, who establishes the policies governing it?",
+     "如果达姆贝日益商业化，由谁制定管理政策？"
+    ],
+    [
+     "By Nshua Cali-Dibang",
+     "由Nshua Cali-Dibang(英语:Nshua Cali-Dibang)翻译 ."
+    ],
+    [
+     "This post is part of Global Voices’ August 2026 Spotlight series, “Indigenous Rights.” This series offers insight into the lives and experiences of Indigenous peoples to build connections across regions, center Indigenous experiences, and share the stories of leaders, activists, community members, and more. You can support this coverage by donating here.",
+     "这篇文章是全球之声2026年8月的Spotlight系列“土著权利 ” 的一部分。 该系列提供了对土著人民生活和经验的洞察力，以建立跨区域的联系，将土著经验作为中心，并分享领导人、活动家、社区成员等的故事。你可以通过在这里捐赠来支持这个报道。"
+    ],
+    [
+     "As Dambe fighters gather for a contest, the scene can look like a simple fight. Two opponents face one another, surrounded by drums, chants and spectators waiting for the first strike. Yet behind the spectacle is a tradition deeply associated with the Hausa people of Nigeria and West Africa.",
+     "随着达姆贝战斗机的集合参加一场比赛，场景可以看起来像一场简单的战斗。两名反对者相互对峙，周围是鼓声，高呼和观众等待第一次罢工。然而，这一场景背后有一个与尼日利亚和西非豪萨人民有着深刻联系的传统。"
+    ],
+    [
+     "Dambe is a traditional combat sport historically practised by Hausa communities, particularly among butchers and tradesmen. According to BBC Sport, the sport was associated with festivals and harvest periods and was regarded as a test of bravery. Its history has also been connected to preparing men for warfare and, in some communities, rites of passage.",
+     "达姆贝(Dambe)是豪萨社区，特别是屠夫和商人历史上从事的一种传统战斗运动。据BBC Sport报道，该体育与节日和收获期有关，被认为是对勇敢的考验。其历史也与为男子备战有关，在一些社区中，也与通过仪式有关。"
+    ],
+    [
+     "Dambe is going global",
+     "达姆比正在走向全球"
+    ],
+    [
+     "For generations, therefore, Dambe has existed within particular communities and social relationships. But today, the sport is moving beyond those traditional settings. Its appearance on social media has introduced it to audiences far beyond Nigeria. Dambe Warriors, for example, used YouTube to transform local competitions into content for a global audience, with millions of views coming from outside Nigeria.",
+     "因此，代代相传，达姆贝一直存在于特定社区和社会关系中。但今天，体育正在超越这些传统环境。它在社交媒体上的出现，向尼日利亚以外的受众介绍了它。例如，Dambe Warriors利用YouTube将地方比赛转化为全球观众的内容，数百万的观众来自尼日利亚境外。"
+    ],
+    [
+     "This visibility presents an important opportunity. Greater exposure can create new audiences, income and recognition for fighters. BBC Sport reported that Dambe's online popularity had grown dramatically, while promoters hoped the sport could move beyond its local origins and become internationally recognised.",
+     "这种能见度提供了一个重要机会。更大的曝光率可以为战士创造新的受众，收入和认可。BBC Sport报道称，达姆贝的网络受欢迎程度大幅提升，而推动者则希望体育能超越本地起源，获得国际认可。"
+    ],
+    [
+     "But visibility also raises a question about who gets to define Dambe as it enters the mainstream.",
+     "但能见度也引起了一个问题:当达姆贝进入主流时，谁可以定义达姆贝。"
+    ],
+    [
+     "Connected beliefs and traditions",
+     "将信仰和传统联系在一起"
+    ],
+    [
+     "One of the clearest examples is the spiritual dimension surrounding some Dambe fighters. Reporting by Al Jazeera documented fighters wearing amulets, undertaking fortification rituals and using herbal preparations before competitions. These practices demonstrate that, for some practitioners, Dambe is connected to beliefs and traditions that extend beyond the physical contest.",
+     "最明显的例子之一是围绕一些Dambe战士的精神层面。半岛电视台的报导记录了身穿军服、参加强化仪式和在比赛前使用草药制剂的战士。这些做法表明，对于一些从业者来说，Dambe与超出物理竞争的信仰和传统有关。"
+    ],
+    [
+     "This raises an important question about how Indigenous cultural practices are interpreted. An object that may appear to an outside observer as decoration can carry a completely different meaning for the person who wears it. Rather than deciding what these practices mean from outside, their meaning should be understood through the voices of the people and communities who practise them.",
+     "这提出了如何解释土著文化习俗的一个重要问题。物体在外观观察者看来可能是装饰品，对于佩戴者来说，其意义可以完全不同。与其从外部决定这些做法的含义，不如通过实施这些做法的民众和社区的声音来理解其含义。"
+    ],
+    [
+     "Influence of professional sporting structures",
+     "专业体育结构的影响"
+    ],
+    [
+     "Dambe is also changing structurally. Modern organisers are introducing rules intended to make competitions safer and easier to follow. According to BBC Sport, African Warriors introduced three three-minute rounds, a points system, and clearer definitions of knockdowns as part of efforts to make the sport safer and fairer.",
+     "达姆贝也在结构上变化。现代组织者正在引入规则，旨在使竞争更加安全，更容易遵循。BBC Sport指出，非洲勇士队引入了三轮三分钟的比赛，一个积分系统，以及更清晰的倒计时定义，作为让运动更加安全，更加公平的努力的一部分。"
+    ],
+    [
+     "These changes are not necessarily a threat to tradition. Professionalisation can bring better opportunities, safety measures, sponsorship and income for fighters. The same BBC report documented fighters earning prize money and organisers attracting international interest.",
+     "这些变化不一定是对传统的威胁。专业化可为战斗人员带来更好的机会、安全措施、赞助和收入。同一份英国广播公司的报告记录了那些赚取奖金的战士和吸引国际关注的组织者。"
+    ],
+    [
+     "Yet modernisation raises another question: what should be preserved, and who decides?",
+     "然而，现代化提出了另一个问题:应该保留什么，由谁决定？"
+    ],
+    [
+     "The question of preservation",
+     "保全问题"
+    ],
+    [
+     "If Dambe becomes increasingly commercialised, who establishes the policies governing it? Should decisions come primarily from government and sports administrators, private promoters, cultural institutions, traditional authorities, or the communities that have historically practised the sport?",
+     "如果达姆贝日益商业化，由谁制定管理政策？是否应当主要由政府和体育管理人员、私人促进者、文化机构、传统当局或历来从事体育运动的社区作出决定？"
+    ],
+    [
+     "There may not be a simple answer. Regulation can provide structure and safety, while professionalisation can create opportunities that traditional competitions may not have been able to offer. But if decisions about the future of Dambe are made without meaningful participation from its communities, there is a risk that the sport's cultural context becomes secondary to its commercial value.",
+     "可能没有简单的答案。监管可以提供结构和安全，而专业化则可以创造传统竞争可能无法提供的机会。但是，如果有关Dambe未来的决定没有社区有意义的参与，体育的文化背景就有可能成为其商业价值的次要。"
+    ],
+    [
+     "This is where Dambe becomes relevant to Indigenous rights.",
+     "这就是达姆贝与土著权利相关的地方。"
+    ],
+    [
+     "Dambe’s future",
+     "达姆贝的未来"
+    ],
+    [
+     "Cultural heritage is not simply something to be displayed during festivals or packaged for outside audiences. It can be living knowledge, practised by communities and adapted by each generation. The question is therefore not whether Dambe should remain exactly as it was in the past. Communities themselves may want the sport to change.",
+     "文化遗产不仅仅是在节日期间展示或为外界观众包装的东西。它可以是活的知识，由社区实践，由每一代人加以改造。因此，问题不在于达姆贝是否应保持过去那样。社区本身可能希望体育有所改变。"
+    ],
+    [
+     "The more important question is whether they have a meaningful voice in deciding how it changes.",
+     "更重要的问题是，他们在决定如何改变时是否有有意义的发言权。"
+    ],
+    [
+     "As Dambe moves from community arenas to YouTube channels, organised championships and professional sporting structures, its future should involve the people who have carried the tradition forward. Fighters, elders, organisers, cultural practitioners and community members should be part of conversations about its regulation, representation, commercialisation and preservation.",
+     "Dambe从社区竞技场转到YouTube频道、组织起来的锦标赛和专业体育结构，斗士、长者、组织者、文化工作者和社区成员应参与有关其规范、代表性、商业化和保护的对话。"
+    ],
+    [
+     "The future of Dambe does not have to be a choice between tradition and modernity. The sport can grow while remaining connected to its cultural roots.",
+     "达姆贝的未来不必是传统和现代之间的选择。体育运动可以发展，同时保持与文化根基的联系。"
+    ],
+    [
+     "But growth should not mean that the communities that gave Dambe its meaning become spectators in the story of its future.",
+     "但增长不应意味着赋予达姆贝其意义的社区成为其未来故事中的旁观者。"
+    ],
+    [
+     "The question is no longer simply how far Dambe can go. It is who gets to decide where it goes.",
+     "问题不再是达姆贝能走多远。由谁来决定它走向何处。"
+    ]
+   ],
+   "z": "尼日利亚传统拳击正在改变，社区能否参与决定它的未来？",
+   "added": "2026-12-22",
+   "prompt": "传统体育走向商业化后，作者最关心谁拥有决定权？"
+  },
+  {
+   "t": "Collective pessimism and our inability to guess the happiness of others",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/collective-pessimism-and-our-inability-to-guess-the-happiness-of-others",
+   "date": "2017-09-11",
+   "by": "Esteban Ortiz-Ospina",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "心理行为",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "集体悲观：为什么我们低估了别人的幸福感？",
+   "p": [
+    [
+     "We tend to underestimate the average happiness of people around us. The chart here shows this for countries around the world, using data from Ipsos' Perils of Perception—a cross-country survey asking people to guess what others in their country have answered to the happiness question in the World Value Survey.",
+     "我们往往低估周围人的平均幸福感。这里的图表用Ipsos'Perils of Pereption的数据来显示世界各国的情况——一项跨国调查，要求人们猜测本国其他人在世界价值调查中对幸福问题的答案是什么。"
+    ],
+    [
+     "The horizontal axis in this chart shows the actual share of people who said they are 'Very Happy' or 'Rather Happy' in the World Value Survey; the vertical axis shows the average guess of the same number (i.e. the average guess that respondents made of the share of people reporting to be 'Very Happy' or 'Rather Happy' in their country).",
+     "本图中的水平轴显示在世界价值调查中表示自己是\"Very Happy\"或\"Rather Happy\"的人的实际比例;垂直轴显示的是相同数字的平均猜测(即被调查者对报告为\"Very Happy\"或\"Rather Happy\"的人的比例所作的平均猜测)."
+    ],
+    [
+     "If respondents would have guessed the correct share, all observations would fall on the red 45-degree line. But as we can see, all countries are far below the 45-degree line. In other words, people in every country underestimated the self-reported happiness of others. The most extreme deviations are in Asia—South Koreans think that 24% of people report being happy, when in reality 90% do.",
+     "如果被调查者猜到了正确的份额，所有观测结果都会落在红45度线上。但是，正如我们所看到的那样，所有国家远远低于45度线。换句话说，每个国家的人民都低估了别人自我报告的幸福。最极端的偏差发生在亚洲——韩国人认为24%的人报告幸福，而实际上90%的人快乐。"
+    ],
+    [
+     "The highest guesses in this sample (Canada and Norway) are 60%—this is lower than the lowest actual value of self-reported happiness in any country in the sample (corresponding to Hungary at 69%).",
+     "这个样本中最高的猜测(加拿大和挪威)是60<unk>,这低于样本中任何国家自我报告的幸福的实际最低值(对应匈牙利为69%)."
+    ],
+    [
+     "Why do people get their guesses so wrong? It's not as simple as brushing aside these numbers by saying they reflect differences in 'actual' vs. reported happiness.",
+     "为什么人们会这么猜错呢？说这些数字反映了\"事实\"和\"报道的幸福\"的区别，并不像刷这些数字那么简单。"
+    ],
+    [
+     "One possible explanation is that people tend to misreport their own happiness, therefore the average guesses might be a correct indicator of true life satisfaction (and an incorrect indicator of reported life satisfaction). However, for this to be true, people would have to commonly misreport their own happiness while assuming that others do not misreport theirs.",
+     "一种可能的解释是，人们往往错误地报告自己的幸福，因此，平均猜测可能是真实生活满意度的正确指标(以及所报告的生活满意度的不正确指标).然而，要做到这一点，人们通常不得不错误地报告自己的幸福，同时假设其他人不会错误地报告自己的幸福。"
+    ],
+    [
+     "And people are not bad at judging the well-being of other people who they know: There is substantial evidence showing that ratings of one's happiness made by friends correlate with one's happiness, and that people are generally good at evaluating emotions from simply watching facial expressions.",
+     "人们在判断其他人的幸福方面并不坏:有实质性证据表明，朋友对一个人的幸福的评级与一个人的幸福相关，人们一般都擅长通过单纯观看面部表情来评价情绪。"
+    ],
+    [
+     "An alternative explanation is that this mismatch is grounded in the well-established fact that people tend to be positive about themselves, but negative about other people they don't know.It has been observed in other contexts that people can be optimistic about their own future, while at the same time being deeply pessimistic about the future of their nation or the world. We discuss this phenomenon in more detail in our article on optimism and pessimism.",
+     "另一种解释是，这种不匹配是基于一个既定的事实，即人们往往对自己持积极态度，而对他们不认识的其他人持消极态度。 人们在其他情况下观察到，人们可以对自己的未来感到乐观，同时对自己的国家或世界的未来深感悲观。我们在关于乐观和悲观的文章中更详细地讨论了这一现象。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "区分受访者自己的幸福感与他们对别人幸福感的猜测。"
+  },
+  {
+   "t": "No matter how you ask, more Americans are negative than positive about AI",
+   "m": "Our World in Data",
+   "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
+   "date": "2026-11-16",
+   "by": "Max Roser",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "c": "科技创新",
+   "kind": "feature",
+   "daily": true,
+   "w": [],
+   "z": "无论怎么问，对 AI 持负面态度的美国人都更多",
+   "p": [
+    [
+     "Five high-quality surveys ask about AI in different ways. Their wording matters, but the overall picture is consistent.",
+     "五次优质调查以不同方式询问人工智能。它们的措辞很重要，但总体情况是一致的。"
+    ],
+    [
+     "Online, the benefits and risks of artificial intelligence are intensely debated. Yet we all know that the online world is far from representative, and so I wanted to know what Americans more broadly think about it.",
+     "在线上，人工智能的好处和风险受到激烈的辩论。然而我们都知道，网络世界远非具有代表性，所以我想知道美国人对此有什么更广泛的想法。"
+    ],
+    [
+     "But when it comes to surveys, I tend to be cautious. What people report in a survey can shift quite substantially when a question is worded slightly differently or when respondents can choose their answer from different options.",
+     "但是，在调查方面，我总是谨慎的。当一个问题措辞略有不同，或者当答复者可以从不同的选择中选择答案时，人们在调查中报告的内容可以发生相当大的变化。"
+    ],
+    [
+     "So instead of just relying on one survey, I searched for a range of recent high-quality surveys and put them together in this chart.",
+     "因此，我不再仅仅依靠一次调查， 而是寻找一系列最近的高质量调查， 把它们放在这张图表中。"
+    ],
+    [
+     "As you can see, the survey’s wording does matter. When a middle answer is offered, many people take it — 37% did in Pew’s recent survey, shown at the top — and a smaller share reports a positive view: in both Pew’s and Gallup’s surveys, only 9% chose it.",
+     "如您所见，调查的措辞确实很重要。当给出一个中间答案时，很多人会接受这个答案 — — 37%是在皮尤最近的调查中做出的，在最高层显示 — — 而较小的份额报告是一个积极的观点:在皮尤和盖洛普的调查中，只有9%的人选择了这个答案。"
+    ],
+    [
+     "What surprised me is how consistent the overall result is. Every survey finds that more Americans have a negative view of AI than a positive one. In Pew’s survey, 52% say they are “more concerned than excited”, and 9% are “more excited than concerned” — a ratio of more than five to one. When Pew first asked this in 2021, the ratio was about two to one.",
+     "令我惊讶的是，总体结果有多一致。每次调查都发现，对人工智能持负面看法的美国人多于持正面看法的美国人。在皮尤的调查中，52%的人表示他们\"比兴奋更关心\",9%的人\"比担心更兴奋\"——这个比例超过五比一。当皮尤在2021年首次提出这个问题时，比例约为2比1."
+    ],
+    [
+     "Few Americans are enthusiastic about AI. When people have strong feelings, they are mostly negative. In the Ipsos survey, 17% said AI is an “extremely bad” thing for society, and just 2% said “extremely good”.",
+     "很少有美国人对人工智能充满热情。当人们有强烈的感情时，他们大多是消极的。在Ipsos的调查中，17%的人说人工智能对社会来说是“极其糟糕的”,只有2%的人说“非常好”。"
+    ],
+    [
+     "People’s worries extend to the most extreme risks. In a Quinnipiac poll in September 2026, Americans were asked: “How concerned are you that future AI systems could potentially threaten human survival?” 35% said they are somewhat concerned and 38% said they are very concerned. Most Americans (73%) believe there is a risk that AI could threaten the survival of humanity.",
+     "人们的担忧延伸到了最极端的风险。在2026年9月的一次奎尼皮亚克民意调查中，美国人被问道 : “ 你对未来的人工智能系统可能威胁人类生存有什么担忧？ ”35%的人说他们有些担心，38%的人说他们非常关心。大多数美国人(73%)认为，人工智能有可能威胁人类的生存。"
+    ],
+    [
+     "And concern about AI is not confined to one party. In Pew’s survey, 56% of Democrats and 49% of Republicans are more concerned than excited about AI. And in both parties, only around one in ten are more excited than concerned.",
+     "并且对人工智能的关注并不限于一方。在皮尤的调查中，56%的民主党人和49%的共和党人更关心人工智能，而不是兴奋。在双方中，只有十分之一的人比担心的更兴奋。"
+    ],
+    [
+     "There is no question that many find the prospects of AI exciting. But what this data shows is that for more Americans, the concerns are larger. If the industry wants to earn the public’s trust, it will have to take these widespread concerns much more seriously than it has so far.",
+     "毫无疑问，许多人认为人工智能的前景令人振奋。但这些数据表明，对于更多的美国人来说，关注更大。如果业界想赢得公众的信任，它就必须比迄今为止更认真地对待这些广泛的关切。"
+    ]
+   ],
+   "added": "2026-12-22",
+   "prompt": "问题措辞会影响回答，为什么作者仍然认为总体结论可靠？"
   }
  ],
  "feeds": {

@@ -21,3 +21,9 @@
 .night .kicker{color:#e9a384}
 @media(max-width:850px){.browse{grid-template-columns:repeat(4,1fr)}.browse input{grid-column:1/-1}.edition{gap:0 20px}}
 @media(max-width:700px){.edition{display:block;padding:14px 0 0}.pick{display:block;width:100%}.pick:first-child .story{padding:16px}.pick:first-child svg{height:130px}.rail button:first-child{max-width:100%}.rail{gap:8px;padding-bottom:26px}.issue h1{font-size:26px}.issue .flex{gap:6px}.issue em{font-size:9px}.issue .soft{padding:7px 9px;font-size:12px}.browse{grid-template-columns:1fr 1fr}.library .row h3{font-size:20px}.library .row small{line-height:2}}
+.sections{display:flex;flex-wrap:wrap;gap:8px 24px;border-bottom:1px solid var(--line);margin:16px 0}
+.sections button{font-size:14px;padding:10px 0;border-radius:0;border-bottom:2px solid transparent}
+.sections [aria-pressed=true]{font-weight:600;color:var(--ink);border-color:var(--ink)}
+.featureZh{font-size:15px;margin:3px 0 7px;opacity:.86}
+.readPrompt{border-left:3px solid var(--ink);padding:10px 16px;background:#69997712;margin-top:20px;line-height:1.8}
+@media(max-width:600px){.sections{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.sections button{text-align:left}}

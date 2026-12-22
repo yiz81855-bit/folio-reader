@@ -3,6 +3,7 @@ const feed=JSON.parse(r('daily.json'))
 for(const a of feed.articles){
  const permitted=a.kind==='abstract'
  ? /^https:\/\/doi\.org\/10\.(1186|1057|1038)\/[a-z0-9.-]+$/.test(a.url)&&a.license==='https://creativecommons.org/licenses/by/4.0/'&&a.issn
+ : a.m==='Our World in Data'?a.kind==='feature'&&/^https:\/\/ourworldindata\.org\/[a-z0-9-]+$/.test(a.url)&&a.license==='https://creativecommons.org/licenses/by/4.0/'
  : a.m==='Global Voices'&&/^https:\/\/globalvoices\.org\//.test(a.url)
  if(!permitted||!a.by||!a.p.length||!a.p.every(([en,zh])=>en&&zh))throw Error('Invalid article')
 }
