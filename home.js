@@ -54,7 +54,7 @@ function home(){
  const select=(label,key,arr,v)=>`<select aria-label="${label}" onchange="${key}=this.value;list()">${options(arr,v)}</select>`
  main.innerHTML=`${readingDesk(items,latest,picks)}<div class="flex spread issue"><div><em>FOLIO　 /　 DAILY EDITION</em><h1>今日三篇</h1></div><div class="flex"><small>${new Date().toLocaleDateString('zh-CN',{month:'long',day:'numeric',weekday:'long'})}</small><button class="soft" onclick="modal('选文依据',document.querySelector('#rules').innerHTML)">选文依据</button></div></div>
  <template id="rules"><p>每天按本机日期从外刊全文中选出泛读、精读、拓展各一篇。优先短篇、含逻辑衔接的文章与不同题材，降低已读文章的优先级。少于 50 词、重复段落过多或快讯标题的文章只留在书架。</p><br><p>标记「认识」会增加相同词在推荐中的权重，「不熟」会降低权重。覆盖率按已认识词的出现次数占全文词次计算。未标记时只参考文本、阅读进度和每日轮换。题材和难度为自动估计。</p></template>
- <div class="edition">${picks.map((x,j)=>`<button class="pick" onclick="read(${x.i})">${j===0?art(x.i>=0&&x.i<3?x.i:2):''}<div class="story">
+ <div class="edition">${picks.map((x,j)=>`<button class="pick" onclick="read(${x.i})">${cover(x,j===0?"lead":"side")}<div class="story">
  <div class="kicker">0${j+1}　${['今日泛读','今日精读','今日拓展'][j]}　 /　${E(x.subject)} · ${E(x.m)}</div>
  <h3 lang=en>${E(x.t)}</h3>${x.z?`<div class="sub">${E(x.z)}</div>`:''}
  <small>${badge(x)} · ${E(x.date.slice(0,4))}　·　${x.s.yes+x.s.no?'已知 '+x.s.rate:('约 '+Math.ceil(x.d.total/120)+' 分钟')}　→</small></div></button>`).join('')}</div>
@@ -77,7 +77,7 @@ function shelf(items){
  if(order==='fit')rows.sort((a,b)=>b.fit-a.fit)
  if(order==='short')rows.sort((a,b)=>a.d.total-b.d.total)
  if(order==='new')rows.sort((a,b)=>((b.i>=3)-(a.i>=3))||(a.i>=3?b.i-a.i:(b.added||b.date).localeCompare(a.added||a.date)||a.i-b.i))
- $('#list').innerHTML=`<div class="flex spread"><small>${rows.length} / ${items.filter(x=>belongs(x,sectionKey)).length} 篇</small>${fresh||topic||spanKey||level||query?'<button onclick="fresh=false;topic=spanKey=level=query=\'\';home()">清除筛选</button>':''}</div><div class="list library">${rows.map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.subject)}</span><div><h3>${E(x.t)}</h3>${x.kind==="feature"?`<div class="featureZh">${E(x.z)}</div>`:""}<small>${x.kind==="abstract"?"研究摘要 · ":""}${E(x.m)}　${E(x.date)} · ${badge(x)} · ${coverage(x)}${x.s.no?' · 不熟 '+x.s.no+' 词次':''}${x.daily?' · 机译':''}</small></div><span>${x.progress?Math.round(x.progress*100)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||'<footer>没有符合条件的文章，请放宽筛选。</footer>'}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
+ $('#list').innerHTML=`<div class="flex spread"><small>${rows.length} / ${items.filter(x=>belongs(x,sectionKey)).length} 篇</small>${fresh||topic||spanKey||level||query?'<button onclick="fresh=false;topic=spanKey=level=query=\'\';home()">清除筛选</button>':''}</div><div class="list library">${rows.map(x=>`<button class=row onclick="read(${x.i})">${cover(x,"mini")}<div><h3>${E(x.t)}</h3>${x.kind==="feature"?`<div class="featureZh">${E(x.z)}</div>`:""}<small>${E(x.subject)} · ${x.kind==="abstract"?"研究摘要 · ":""}${E(x.m)}　${E(x.date)} · ${badge(x)} · ${coverage(x)}${x.s.no?' · 不熟 '+x.s.no+' 词次':''}${x.daily?' · 机译':''}</small></div><span>${x.progress?Math.round(x.progress*100)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||'<footer>没有符合条件的文章，请放宽筛选。</footer>'}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
 }
 
 
