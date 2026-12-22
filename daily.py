@@ -85,20 +85,47 @@ def run():
    data["feeds"][name]={"date":datetime.now(timezone.utc).isoformat(),"rows":rows[:15]}
    print(name,len(rows));ok+=1
   except Exception as e:print("::warning::",name,str(e))
- if not ok:raise RuntimeError("All feeds failed")
- n=0
- if pool:
-  tr=engine()
-  for link,t,date,by,ps in pool:
+ import journals
+ day=journals.today()
+ added=0
+ # Scheduled and manual retries share one daily batch.
+ if not any(a.get('added')==day for a in data['articles']):
+  def insert(a):
+   nonlocal added
+   title=lambda s:re.sub('[^a-z0-9]','',s.lower())
+   if a['url'] in seen or any(title(b['t'])==title(a['t']) for b in data['articles']):return False
+   if not all(re.search('[一-鿿]',zh) for en,zh in a['p'] if len(en.split())>8):return False
+   data['articles'].append(dict(a,added=day))
+   seen.add(a['url']);added+=1
+   return True
+  tr=None
+  def translate(a):
+   nonlocal tr
    try:
-    zh=tr([t,*ps])
-    print(t,zh[0],len(ps))
-    data["articles"].append(dict(t=t,z=zh[0],url=link,by=by,date=date,p=list(zip(ps,zh[1:])),m="Global Voices",c="国际",w=[],daily=True))
-    n+=1
-    if n>=3:break
-   except Exception as e:print("::warning::",e)
-  if not n:raise RuntimeError("No successful translations")
- print("eligible",len(pool),"added",n)
+    if tr is None:tr=engine()
+    en=a.pop('english')
+    zh=tr([a['t'],*en])
+    if not re.search('[一-鿿]',zh[0]):return False
+    return insert(dict(a,z=zh[0],p=list(zip(en,zh[1:]))))
+   except Exception as e:print('::warning::',e);return False
+  for link,t,date,by,ps in pool[:5]:
+   translate(dict(t=t,url=link,by=by,date=date,english=ps,m="Global Voices",c="国际",w=[],daily=True))
+   if added>=2:break
+  if added<2:
+   for group in journals.candidates(seen):
+    for a in group[:3]:
+     if translate(a):break
+    if added>=2:break
+  if not added:
+   for a in json.loads(Path("reserve.json").read_text('utf8')):
+    if insert(a):break
+  if not added:
+   for group in journals.candidates(seen,24*(1+datetime.now(timezone.utc).toordinal()%15)):
+    if any(translate(a) for a in group[:3]):break
+  if not added:print('::warning::No eligible new reading today')
+ if not ok and not added:print('::warning::Using cached feeds')
+ print("added",added)
+
  f.write_text(json.dumps(data,ensure_ascii=False,indent=1),encoding="utf8")
 if __name__=="__main__":run()
 

@@ -1,7 +1,10 @@
 const fs=require('fs'), r=f=>fs.readFileSync(f,'utf8')
 const feed=JSON.parse(r('daily.json'))
 for(const a of feed.articles){
- if(!/^https:\/\/globalvoices\.org\//.test(a.url)||!a.by||!a.p.length||!a.p.every(([en,zh])=>en&&zh))throw Error('Invalid article')
+ const permitted=a.kind==='abstract'
+ ? /^https:\/\/doi\.org\/10\.(1186|1057|1038)\/[a-z0-9.-]+$/.test(a.url)&&a.license==='https://creativecommons.org/licenses/by/4.0/'&&a.issn
+ : a.m==='Global Voices'&&/^https:\/\/globalvoices\.org\//.test(a.url)
+ if(!permitted||!a.by||!a.p.length||!a.p.every(([en,zh])=>en&&zh))throw Error('Invalid article')
 }
 if(new Set(feed.articles.map(x=>x.url)).size!==feed.articles.length)throw Error('Duplicate')
 const dict=require('zlib').gunzipSync(fs.readFileSync('lex.json.gz')).toString()

@@ -1,0 +1,250 @@
+[
+ {
+  "t": "Development and validation of the parental educational anxiety scale for children and adolescents",
+  "url": "https://doi.org/10.1186/s40359-026-05997-y",
+  "by": "Furong Lu, Xinru Wu, Xiaojing Hao, Biyu Fan, Qian Zhang",
+  "date": "2026-11-25",
+  "m": "BMC Psychology",
+  "c": "心理行为",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2050-7283",
+  "z": "儿童青少年家长教育焦虑量表的编制与验证",
+  "p": [
+   [
+    "Parental educational anxiety has been identified as a risk factor associated with both parental and child mental and physical health. To advance research in this area, the present study aimed to develop and validate a Parental Educational Anxiety Scale (PEAS) for parents of children and adolescents.",
+    "父母教育方面的焦虑已被确定为与父母和儿童身心健康有关的风险因素。为推动这一领域的研究,本研究报告旨在为儿童和青少年的父母制定和验证家长教育焦虑程度表。"
+   ],
+   [
+    "An initial item pool was generated through literature review and semi-structured interviews and refined into a preliminary questionnaire, which was administered to a large parent sample. The data were subjected to item analysis, exploratory and confirmatory factor analysis, measurement invariance testing, and assessments of reliability and validity (convergent, discriminant, and criterion-related).",
+    "通过文献审查和半结构化的访谈,初步形成了一个项目库,并改进成一个初步调查表,该调查表由大型母样本管理。对数据进行了项目分析、探索性和确认性因素分析、测量变化性测试以及可靠性和有效性评估(一致性、歧视性和与标准有关的评估)。"
+   ],
+   [
+    "The resulting scale comprises 38 items across five dimensions: educational competence anxiety, future development anxiety, learning performance anxiety, school adaptation anxiety, and physical and mental health anxiety. Confirmatory factor analysis supported the five-factor structure.",
+    "由此产生的规模包括38项,涉及5个层面:教育能力焦虑、未来发展焦虑、学习表现焦虑、学校适应焦虑以及身心健康焦虑。确定因素分析支持五因素结构。"
+   ],
+   [
+    "The internal consistency coefficients for the total scale and subscales ranged from 0.886 to 0.972, with a split-half reliability of 0.913 and a test-retest reliability of 0.844, all indicating strong reliability. The scale demonstrated measurement invariance across gender, age, and residence, as well as good discriminant and convergent validity.",
+    "总尺度和亚尺度的内部一致性系数在0.886到0.972之间,分半可靠性为0.913,测试-复试可靠性为0.844,都表明可靠性很强.衡量尺度显示,性别、年龄和居住情况不尽相同,而且具有良好的歧视性和趋同性。"
+   ],
+   [
+    "Significant positive correlations with the Self-Rating Anxiety Scale (SAS) ( r = 0.275 to 0.402) further supported its criterion-related validity. In conclusion, the PEAS shows sound psychometric properties and is a reliable tool for assessing educational anxiety in the present Chinese parent samples, although broader national validation remains necessary.",
+    "与自适应焦虑指数(SAS)(r=0.275至0.402)的重大正相关关系进一步支持其与标准相关的有效性。综上所述,PEAS显示出健全的心理计量特性,是目前中国母体样本中评估教育焦虑的可靠工具,尽管仍有必要进行更广泛的全国性验证。"
+   ]
+  ]
+ },
+ {
+  "t": "Higher education assessments in the age of GenAI: a systematic review",
+  "url": "https://doi.org/10.1186/s41239-026-00627-4",
+  "by": "Helen Crompton, Diane Burke",
+  "date": "2026-10-16",
+  "m": "International Journal of Educational Technology in Higher Education",
+  "c": "教育成长",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2365-9440",
+  "z": "生成式 AI 时代的高等教育评价：系统综述",
+  "p": [
+   [
+    "Assessment in higher education has long centered on core principles such as validity, authenticity, and alignment with learning outcomes, alongside ongoing debates about how best to support academic integrity and meaningful feedback. The emergence of generative artificial intelligence (GenAI) is now placing renewed pressure on these established principles, prompting institutions to reconsider how assessment is designed, delivered, and evaluated.",
+    "高等教育评估长期以来一直以有效性、真实性、与学习成果一致等核心原则为中心,同时不断就如何最好地支持学术诚信和有意义的反馈展开辩论。基因人工智能(GenAI)的出现,正在对这些既定原则施加新的压力,促使各机构重新考虑如何设计、交付和评价评估。"
+   ],
+   [
+    "While a growing body of research has examined GenAI’s role in teaching and learning broadly, less synthesis exists on how it is reshaping assessment specifically, and how these shifts relate to long-standing assessment theory and practice. This systematic review provides an up-to-date examination of empirical research published between 2024 and 2026 on how GenAI is influencing assessment practices and supporting educators in assessing student learning.",
+    "虽然越来越多的研究从广义上审视了GenAI在教学和学习方面的作用,但对于它如何具体地重新塑造评估以及这些转变与长期评估理论和实践的关系,则缺乏综合性。这一系统综述对2024年至2026年间发表的关于GenAI如何影响评估实践和支持教育工作者评估学生学习的经验性研究提供了最新的审查."
+   ],
+   [
+    "Using PRISMA, 72 studies were identified and analyzed. The findings show that research was conducted across 24 countries and 20 academic disciplines.",
+    "利用PRISMA,确定并分析了72项研究。研究结果表明,在24个国家和20个学术学科开展了研究。"
+   ],
+   [
+    "Two overarching research purposes emerged: (1) investigating the use of GenAI in assessment and (2) examining perceptions of GenAI in assessment. Qualitative approaches were the most common research methodology.",
+    "出现了两个总体研究目的:(1) 调查在评估中利用GenAI的情况;(2) 在评估中审查对GenAI的看法。定性方法是最常见的研究方法。"
+   ],
+   [
+    "Three major assessment design approaches emerged in response to GenAI: (1) process orientation, (2) authenticity, and (3) oral and dialogical approaches. Five ways educators used GenAI across the assessment process were identified: (1) creating assessments, (2) practice for assessments, (3) grading, (4) transparency of learning, and (5) feedback.",
+    "针对GenAI出现了三大评估设计方法:(1)流程导向,(2)真实性,(3)口头和对话方法.在整个评估过程中,确定了教育工作者使用GenAI的五种方式:(1) 创建评估,(2) 评估做法,(3) 评级,(4) 学习透明度,(5) 反馈。"
+   ],
+   [
+    "Together, these findings situate GenAI’s influence with the broader trajectory of assessment scholarship and provides researchers, educators, institutional leaders, and policymakers a clearer picture of how assessment practices are being negotiated in response to GenAI",
+    "这些结论合在一起,将GenAI的影响与更广泛的评估奖学金轨迹相结合,使研究人员、教育工作者、机构领导人和决策者更清楚地了解如何根据GenAI的要求谈判评估做法。"
+   ]
+  ]
+ },
+ {
+  "t": "Effectiveness of a health education program among pre-service early childhood education teachers at Capital University: an interventional study",
+  "url": "https://doi.org/10.1186/s12889-026-30166-6",
+  "by": "Ghada M. Ismail, Yaser A. Kh. Okasha, Nehal Refaat Raouf, Sherry M. Fouad",
+  "date": "2026-12-15",
+  "m": "BMC Public Health",
+  "c": "医学健康",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "1471-2458",
+  "z": "首都大学学前教育师范生健康教育项目的效果：一项干预研究",
+  "p": [
+   [
+    "Teachers play a crucial role in delivering health education and equipping students with essential knowledge and skills for disease prevention, proper nutrition, personal hygiene, and healthy lifestyle practices. This study aimed to assess the baseline level of health-related knowledge among pre-service teachers in the Early Childhood Education Department at the Faculty of Education and to evaluate the effectiveness of a structured health education intervention program.",
+    "教师在提供健康教育和使学生掌握预防疾病、适当营养、个人卫生和健康生活方式方面的基本知识和技能方面发挥着关键作用。这项研究旨在评估教育学院幼儿教育系执教前教师与健康有关的知识的基线水平,并评估结构化的健康教育干预方案的有效性。"
+   ],
+   [
+    "An interventional pretest-posttest study was conducted between November 2025 and May 2026 among 640 pre-service teachers at Capital University, Cairo, Egypt. Baseline assessment was done using a structured questionnaire covering nutrition, personal hygiene, infectious diseases, and first aid. A 3-month health education intervention was implemented, followed by post-assessment. Data were analyzed using McNemar’s test.",
+    "2025年11月至2026年5月期间,在埃及开罗首都大学640名执教前教师中进行了一项干预性预测试后测试研究。基线评估采用结构化问卷,涵盖营养、个人卫生、传染病和急救。实施了为期3个月的卫生教育干预措施,随后进行了评估。利用麦克尼马尔的测试分析数据。"
+   ],
+   [
+    "At baseline, knowledge and positive health attitudes were deficient across domains, with less than one-third of pre-service teachers demonstrating adequate understanding. Following the intervention, knowledge and attitudes improved significantly across all domains. All pre-post differences were statistically significant by McNemar’s test ( p < 0.001).",
+    "基线是,各领域的知识和积极健康态度都不足,不到三分之一的执教前教师表现出足够的理解。干预之后,所有领域的知识和态度都大为改善。根据麦克内马尔的测试(p < 0.001),所有前期差异在统计学上都具有显著意义。"
+   ],
+   [
+    "A structured health education intervention significantly improved the knowledge and attitudes of pre-service teachers regarding nutrition, personal hygiene, infectious diseases, and first aid.",
+    "结构化的健康教育干预措施大大提高了执教前教师对营养、个人卫生、传染病和急救的了解和态度。"
+   ]
+  ]
+ },
+ {
+  "t": "Evolving role of educators in higher education: an interview study on three perspectives",
+  "url": "https://doi.org/10.1186/s41239-026-00642-5",
+  "by": "Adrijana Krebs, Lana Ivanjek, Alexander Steinmaurer",
+  "date": "2026-11-26",
+  "m": "International Journal of Educational Technology in Higher Education",
+  "c": "教育成长",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2365-9440",
+  "z": "高校教育者角色的变迁：基于三种视角的访谈研究",
+  "p": [
+   [
+    "Existing research on AI in higher education has emphasized digital competencies and technology integration, however, less attention has been paid to how changing educator roles are understood across stakeholder groups and shaped by institutional conditions. This qualitative study examines how educators, students, and educational developers construct the evolving role of educators in response to educational technologies, including generative AI, and how these changes are shaped by emotional responses and institutional conditions.",
+    "现有关于高等教育中的AI的研究强调数字能力和技术融合,但是对不同利益攸关群体如何理解不断变化的教育者角色以及体制条件如何塑造的关注较少。这一定性研究审视了教育者、学生和教育开发者如何根据教育技术,包括遗传性AI,构建教育者不断变化的作用,以及这些变化如何因情绪反应和体制条件而形成。"
+   ],
+   [
+    "Drawing on semi-structured interviews with 20 participants, the study employs inductive reflexive thematic analysis within a contextualist, interpretive framework, using interactionist role theory and, to a lesser extent, control-value theory to interpret role changes and emotional responses to technology, respectively. The findings indicate that the educator role is being renegotiated rather than replaced.",
+    "该研究利用对20名参与者的半结构化访谈,在一个背景主义,诠释主义框架内采用诱导性反射性主题分析,使用互动主义角色理论,在较小的程度上使用控制-价值理论分别解释角色变化和对技术的情感反应.调查结果表明,正在重新谈判而不是取代教育者的作用。"
+   ],
+   [
+    "Technology was predominantly framed as assistance rather than substitution, while educators remained positioned as responsible for pedagogical judgment, ethical oversight, and human guidance. Emotional responses to technology were mixed and often shaped by uncertainty, trust, and perceived control.",
+    "技术主要被设定为援助而不是替代,而教育者仍然处于负责教学判断、道德监督和人的指导的地位。对技术的情绪反应好坏参半,往往由不确定因素、信任和感知的控制决定。"
+   ],
+   [
+    "Role adaptation was also described as strongly mediated by institutional conditions, including workload, large classes, research–teaching tensions, and uneven engagement with professional development. The paper contributes by shifting attention from technology adoption alone to the interactional, emotional, and institutional processes through which the educator’s role is being reworked in higher education.",
+    "角色调整还被描述为由体制条件,包括工作量、大班级、研究-教学紧张关系和对专业发展的参与不平衡而有力调解。本文通过将注意力从技术的采用转移到互动、情感和体制的过程,使教育者的作用在高等教育中重新发挥作用。"
+   ]
+  ]
+ },
+ {
+  "t": "Where is the evidence? Mapping research on digitalization in higher education: A scoping review of German conference abstracts",
+  "url": "https://doi.org/10.1186/s41239-026-00641-6",
+  "by": "Anke Wischgoll, Christina Wekerle",
+  "date": "2026-11-23",
+  "m": "International Journal of Educational Technology in Higher Education",
+  "c": "教育成长",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2365-9440",
+  "z": "证据在哪里？通过德国会议摘要梳理高等教育数字化研究",
+  "p": [
+   [
+    "Digitalization has become a central topic in higher education, yet its empirical investigation remains fragmented. This study aims to map research patterns and potential gaps reflected in conference abstracts in the German higher education context using the C♭-model as a theoretical framework.",
+    "数字化已成为高等教育的一个中心课题,但其经验调查仍然支离破碎。这项研究旨在利用CQQ模型作为理论框架,绘制德国高等教育背景下会议摘要中反映的研究模式和潜在差距。"
+   ],
+   [
+    "A conference-based review was conducted, drawing on abstracts from major educational research conferences from 2023 to 2024. The selection and screening process followed an adapted PRISMA approach for scoping reviews, modified to account for conference-based data sources rather than database searches.",
+    "利用2023年至2024年主要教育研究会议的摘要,进行了会议审查。选择和筛选过程遵循了经过调整的PRISMA方法进行范围界定审查,经过修改后用于核算基于会议的数据来源,而不是数据库搜索。"
+   ],
+   [
+    "Abstracts were analyzed using theory-driven and inductively developed coding categories, and descriptive methods as well as evidence gap maps were applied. The results reveal that digitalization is explicitly addressed in only a small proportion of abstracts.",
+    "对摘要的分析采用理论驱动和导引法开发的编码类别,并采用了描述方法和证据差距图。结果显示,只有一小部分摘要明确述及数字化问题。"
+   ],
+   [
+    "Research is strongly focused on student-related outcomes, particularly knowledge and skills, often combined with motivational variables. The main part of factors of the C♭-model are rarely examined.",
+    "研究主要侧重于与学生有关的结果,特别是知识和技能,往往与动机变量相结合。CQQ-模型的主要因素部分很少被检查."
+   ],
+   [
+    "Most notably, learner engagement and learning activities, which constitute the conceptual core of the model through the ICAP framework, are largely absent from the analyzed abstracts. Overall, the findings indicate a fragmented research landscape with limited alignment between theoretical frameworks and empirical practice.",
+    "最值得注意的是,在分析摘要中基本上没有通过会计师协会框架开展作为模型概念核心的学习者参与和学习活动。总的来说,研究结果表明,研究情况是零散的,理论框架与经验实践之间的一致性有限。"
+   ],
+   [
+    "By providing a systematic mapping of current research activities, this study contributes to a more nuanced understanding of digitalization in higher education and highlights critical areas requiring further empirical attention, especially on learner engagement.",
+    "本研究系统地勾画了当前的研究活动,有助于更细致地了解高等教育中的数字化问题,并突出了需要进一步以实证方式关注的关键领域,特别是在学习者参与方面。"
+   ]
+  ]
+ },
+ {
+  "t": "Mind the AI policy gap: a policy analysis across global funding bodies",
+  "url": "https://doi.org/10.1186/s41239-026-00637-2",
+  "by": "Cecilia Ka Yuk Chan",
+  "date": "2026-11-05",
+  "m": "International Journal of Educational Technology in Higher Education",
+  "c": "教育成长",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2365-9440",
+  "z": "关注 AI 政策缺口：对全球科研资助机构的政策分析",
+  "p": [
+   [
+    "Research funding bodies have significant influence on what research is prioritised, how it is conducted, and what standards are enforced. While a number of global frameworks provide normative guidance on AI ethics, there is a clear gap in understanding how these principles are implemented at the funding-body level.",
+    "研究资助机构对哪些研究被列为优先事项、如何开展以及执行哪些标准有重大影响。虽然一些全球框架为AI道德操守提供了规范指导,但在了解这些原则如何在供资机构一级得到实施方面显然存在差距。"
+   ],
+   [
+    "This study aims to examine the current AI policies and guidelines of research funding bodies across different geographical regions. Inductive thematic analysis was adopted to analyse 56 AI-related policies from 46 funding agencies across the US, the UK, Europe, Australia, Singapore, Mainland China, and Hong Kong.",
+    "这项研究旨在审查不同地理区域研究供资机构的现行AI政策和准则。采用了入门专题分析,以分析来自美国、联合王国、欧洲、澳大利亚、新加坡、中国大陆和香港的46个供资机构的56项AI相关政策。"
+   ],
+   [
+    "The analysis revealed five common themes: human-centredness, safeguarding, embeddedness, governance, and AI readiness. It was also found that current funding-specific policies lack explicit guidelines on how broad principles and macro-level regulations can be interpreted and applied in AI-enabled research funding processes.",
+    "分析揭示了五个共同主题:以人为本、保护、嵌入、治理和AI准备状态。还发现,目前具体供资政策缺乏明确的指导方针,无法说明如何在AI驱动的研究供资进程中解释和适用广泛的原则和宏观层面的条例。"
+   ],
+   [
+    "The findings underscore the important role of funding agencies as key actors in defining responsible AI use in research processes. Finally, the practical implications of this study for regulators, funding bodies, and researchers are discussed, highlighting the value of policy document analysis in shaping ethical, transparent, and responsible AI frameworks.",
+    "研究结果强调了供资机构作为关键行为者在界定研究过程中对AI的负责任使用方面的重要作用。最后,讨论了这项研究对监管者、供资机构和研究人员的实际影响,强调了政策文件分析在构建道德、透明和负责任的AI框架方面的价值。"
+   ]
+  ]
+ },
+ {
+  "t": "Prompts, cues, and nudges interventions in higher education: a systematic review",
+  "url": "https://doi.org/10.1186/s41239-026-00636-3",
+  "by": "Sabina Rako, Diana Šimić, Bart Rienties",
+  "date": "2026-11-09",
+  "m": "International Journal of Educational Technology in Higher Education",
+  "c": "教育成长",
+  "daily": true,
+  "w": [],
+  "kind": "abstract",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "issn": "2365-9440",
+  "z": "高等教育中的提示、线索与助推干预：系统综述",
+  "p": [
+   [
+    "For over a decade, learning analytics has significantly enhanced understanding and development of learning and teaching processes in higher education. In this setting, prompts, cues, and nudges, among others, have gained attention as specific analytics-informed interventions aimed at influencing learners’ behaviour, engagement, and self-regulation.",
+    "十多年来,学习分析学大大增强了对高等教育学习和教学过程的理解和发展.在这一背景下,各种提示、提示和推力等都得到了关注,成为了旨在影响学习者行为、参与和自我调节的具体分析手段。"
+   ],
+   [
+    "Prompts and cues primarily stem from educational psychology, while nudges derive from behavioural economics, but all three aim to direct learners towards more effective learning decisions. This paper explores the effectiveness of prompts, cues and nudges, as well as the opportunities and challenges associated with their implementations in higher education.",
+    "提示和提示主要来自教育心理学,而暗示则来自行为经济学,但所有这三项都旨在引导学习者做出更有效的学习决定。本文探讨了激励、提示和推动的效果,以及与其在高等教育中的实施相关的机遇和挑战。"
+   ],
+   [
+    "Using a systematic literature review guided by the PRISMA framework, the study synthesizes 39 experimental and quasi-experimental studies reported in 31 papers. The results show that these interventions are implemented across diverse higher education settings and differ in their goals, technological designs, and targeted outcomes.",
+    "该研究利用由PRISMA框架指导的系统文献审查,综合了31篇论文中报告的39项实验和准实验性研究.结果显示,这些干预措施在不同的高等教育环境中实施,其目标、技术设计和目标结果各不相同。"
+   ],
+   [
+    "Overall, the evidence suggests positive but domain-specific effects: prompts are most often linked to self-regulation, engagement, and knowledge-related outcomes, cues to cognitive and attentional processes, and nudges to behavioural engagement, while all three are associated with positive outcomes in learning and academic performance. Prompts were the most frequently studied intervention and showed the widest range of measured outcomes.",
+    "总体而言,这些证据表明了积极但针对具体领域的影响:诱因往往与自我调控、参与和与知识有关的结果、认知和注意力过程的提示以及行为参与的推动相联系,而这三个因素都与学习和学术表现方面的积极成果联系在一起。提示是最经常研究的干预,并显示出最广泛的衡量结果。"
+   ],
+   [
+    "This study also highlights Perceptions and Affective Outcomes as an important but underexplored area for future research across analytics-informed prompts, cues, and nudges. The findings further highlight the importance of experimental and quasi-experimental studies for strengthening evidence in learning analytics research.",
+    "这项研究还突出强调了认识和情感结果是未来研究的一个重要但探讨不足的领域,涉及分析 -- -- 知情的提示、提示和助推。研究结果进一步突出了实验和准实验研究在学习分析研究中加强证据的重要性."
+   ]
+  ]
+ }
+]
