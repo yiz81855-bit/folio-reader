@@ -1,12 +1,12 @@
 db.reflections??={}
 function readingDesk(items,latest,picks){
- const count=items.filter(x=>x.progress===1).length
  const words=db.words.filter(x=>x.due<=Date.now()).length
- if(!latest&&!words&&!count&&!db.clips.length)return ''
- const next=latest||picks.find(x=>!x.progress)||picks[0]||items[0]
- const stats=[count?`已读 ${count} 篇`:'',db.clips.length?`摘录 ${db.clips.length} 句`:''].filter(Boolean).join(' · ')
- return `<section class=coach><div><small>${latest?'上次读至第 '+((db.read[next.i].pos||0)+1)+' 段':'继续阅读'}${stats?' · '+stats:''}</small><h3>${E(next.t)}</h3></div>
- <div class=flex><button class=primary onclick="read(${next.i})">继续阅读</button>${Object.keys(db.reflections).length?`<button class=soft onclick="reflectionList()">笔记</button>`:''}${words?`<button class=soft onclick="go(2);begin()">复习生词 (${words})</button>`:''}</div></section>`
+ const notes=Object.keys(db.reflections).length
+ if(!latest&&!words&&!notes)return ''
+ return `<section class=resumeLine>
+ ${latest?`<button class=resumeTitle onclick="read(${latest.i})"><b>继续阅读</b><span>${E(latest.t)}</span></button>`:''}
+ ${notes?'<button onclick="reflectionList()">阅读笔记</button>':''}
+ ${words?`<button onclick="go(2);begin()">复习生词 (${words})</button>`:''}</section>`
 }
 function reflect(){
  const note=db.reflections[id]||{}
