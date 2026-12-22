@@ -56,7 +56,7 @@ function autoPractice(){
  return rows
 }
 let paper=[],attempt
-function startPractice(){
+function startPractice(timed=false){
  paper=manualQuestions[id]||autoPractice()
  if(!paper.length){workshop('阅读理解','<p>可用英文不足，暂时无法生成有原文依据的题目。</p>');return}
  const signature=JSON.stringify(paper).split('').reduce((h,c)=>Math.imul(31,h)+c.charCodeAt(0)|0,0)
@@ -64,10 +64,12 @@ function startPractice(){
  if(!attempt||attempt.signature!==signature){
   attempt=db.practice[id]={signature,answers:[],index:0,missed:[],round:0}
   newRound(false)
- }else displayQuestion()
+ }else if(timed&&attempt.done)newRound(false)
+ else displayQuestion()
 }
-function newRound(retry){
- attempt.group=retry?[...attempt.missed]:paper.map((_,i)=>i)
+function newRound(retry,custom){
+ attempt.flags=[];attempt.retry=retry
+ attempt.group=custom|| (retry?[...attempt.missed]:paper.map((_,i)=>i))
  attempt.index=0;attempt.done=false;attempt.round++
  for(const i of attempt.group)attempt.answers[i]=null
  save();displayQuestion()
@@ -91,6 +93,7 @@ function displayQuestion(){
  <small>第 ${k+1} 题 · ${E(q[1])}</small><h3 lang=en>${E(q[2])}</h3>
  ${order.map((n,i)=>`<button class="choice ${done?n===0?'pass':answers[k]===n?'fail':'':answers[k]===n?'answered':''}" aria-pressed="${answers[k]===n}" ${done?'disabled':''} onclick="attempt.answers[${k}]=${n};save();displayQuestion()"><b>${ABC[i]}</b><span>${E(q[n+3])}${done&&n===0?' ✓':done&&answers[k]===n?' ×':''}</span></button>`).join('')}
  ${done?`<div class=route><b>正确答案 ${ABC[order.indexOf(0)]}　你的选择 ${ABC[order.indexOf(answers[k])]}</b><p>${E(q[7])}</p><button class=soft onclick="showProof(${+q[0]-1})">定位原文 · 第 ${q[0]} 段 ↗</button></div>`:''}
+ ${!done?`<button class=flag aria-pressed="${!!attempt.flags?.includes(k)}" onclick="toggleFlag(${k})">${attempt.flags?.includes(k)?"✓ 已标记没把握":"○ 没把握，明天再练"}</button>`:db.revisit[id+":"+k]?`<small>已安排复习 · ${new Date(db.revisit[id+":"+k].due).toLocaleString("zh-CN")}</small>`:""}
  <div class="flex spread"><button onclick="dlg.close();resumeButton()">回读原文</button>
  ${index?'<button onclick="attempt.index--;save();displayQuestion()">上一题</button>':''}
  ${index<group.length-1?'<button class=soft onclick="attempt.index++;save();displayQuestion()">下一题</button>':''}
@@ -100,11 +103,12 @@ function displayQuestion(){
 function submitPaper(){
  if(attempt.done||attempt.group.some(i=>attempt.answers[i]==null))return
  attempt.done=true;attempt.index=0
- attempt.missed=attempt.group.filter(i=>attempt.answers[i]!==0)
- attempt.last=Date.now()
+ attempt.missed=[...new Set([...attempt.missed.filter(i=>!attempt.group.includes(i)),...attempt.group.filter(i=>attempt.answers[i]!==0)])]
+ attempt.last=Date.now();finishRound()
  save();displayQuestion()
 }
 function resumeButton(){
+ if($("#elapsed"))return
  document.querySelectorAll('.proof').forEach(el=>el.classList.remove('proof'))
  $('#backExam')?.remove()
  $('.reader').insertAdjacentHTML('beforeend',`<button id=backExam class=primary onclick="this.remove();document.querySelector('.proof')?.classList.remove('proof');startPractice()">${attempt.done?'返回解析':'继续答题'}　↗</button>`)

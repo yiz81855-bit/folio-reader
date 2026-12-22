@@ -108,3 +108,17 @@ dialog:has(.seminar){width:min(780px,95vw);padding:clamp(16px,3vw,32px)}
 .reader .proof{background:#d9a83c20;box-shadow:inset 4px 0 #d8a13f;padding-inline:14px}
 #backExam{position:fixed;right:5vw;bottom:6vh;z-index:5;box-shadow:0 2px 12px #182f342e}
 @media(max-width:500px){.practice .choice{padding:9px;font-size:15px}.practice h3{font-size:19px}.practice .flex{gap:8px}.worklinks .examStart{grid-column:1/-1}}
+.coach{display:flex;align-items:center;justify-content:space-between;gap:18px;border-top:2px solid var(--ink);padding:18px 0 22px}
+.coach h3{font:600 22px/1.25 Georgia,serif;margin:0 0 8px;overflow-wrap:anywhere}
+.coach>.flex{flex:none;flex-wrap:wrap}
+.solo{max-width:950px;margin:auto;padding-bottom:60px}
+.solo h1{font:600 clamp(30px,4vw,46px)/1.2 Georgia,serif;margin:30px 0}
+.solo p{font:clamp(20px,2.3vw,25px)/1.8 Georgia,serif;margin:24px 0;overflow-wrap:anywhere}
+.solo small{display:inline-block;min-width:32px;font:14px Georgia,serif}
+.track{position:sticky;top:0;background:#fafaf7;padding:12px 0;border-block:1px solid var(--line)}
+.night .track{background:#161c20}
+#elapsed{font-variant-numeric:tabular-nums}
+.skill{display:grid;grid-template-columns:5em 1fr 3em;align-items:center;gap:14px;margin-top:16px}
+.skill progress{width:100%;accent-color:var(--ink)}
+.flag{margin-bottom:18px;font-size:14px;color:var(--ink)}
+@media(max-width:760px){.coach{align-items:stretch;flex-direction:column;gap:10px}.coach>.flex{gap:8px}.track{font-size:14px;gap:6px}}
