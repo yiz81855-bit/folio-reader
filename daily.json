@@ -2423,8 +2423,14 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-22T07:29:22.695282+00:00",
+   "date": "2026-12-22T09:10:43.989844+00:00",
    "rows": [
+    [
+     "国际",
+     "A human resource specialist in China admits men are prioritized in hiring decisions",
+     "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+     "2026-12-22"
+    ],
     [
      "国际",
      "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
@@ -2508,17 +2514,11 @@
      "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
      "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
      "2026-12-13"
-    ],
-    [
-     "国际",
-     "Q&A: Meet Kambai Akau, Tyap Language Activist",
-     "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
-     "2026-12-12"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-22T07:29:22.867626+00:00",
+   "date": "2026-12-22T09:10:44.142147+00:00",
    "rows": [
     [
      "科学",
@@ -2613,7 +2613,7 @@
    ]
   },
   "NASA": {
-   "date": "2026-12-22T07:29:23.008056+00:00",
+   "date": "2026-12-22T09:10:44.833707+00:00",
    "rows": [
     [
      "太空",
@@ -2678,7 +2678,7 @@
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-22T07:29:21.134107+00:00",
+   "date": "2026-12-22T09:10:41.403494+00:00",
    "rows": [
     [
      "科技",
@@ -2773,7 +2773,7 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-22T07:29:21.300126+00:00",
+   "date": "2026-12-22T09:10:41.644451+00:00",
    "rows": [
     [
      "健康",
@@ -2838,7 +2838,7 @@
    ]
   },
   "Scientific American": {
-   "date": "2026-12-22T07:29:21.402626+00:00",
+   "date": "2026-12-22T09:10:41.786793+00:00",
    "rows": [
     [
      "科学",
@@ -2933,7 +2933,7 @@
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-22T07:29:21.599617+00:00",
+   "date": "2026-12-22T09:10:41.910228+00:00",
    "rows": [
     [
      "教育",
@@ -3028,7 +3028,7 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-22T07:29:21.631425+00:00",
+   "date": "2026-12-22T09:10:41.951712+00:00",
    "rows": [
     [
      "商业",
