@@ -80,3 +80,17 @@ header>div{gap:clamp(12px,3vw,44px)}
 .sense strong{display:block;font:20px Georgia;margin:4px 0}
 .night .sense{background:#2c3839}.night .examBar select option{background:#20292c}
 @media(max-width:550px){.examBar{gap:5px;font-size:12px}.examBar button,.examBar select,.choices button{padding:6px 7px}.wordPanel{padding:15px}.wordRow small{display:block}.lookup{max-height:65dvh}}
+.worklinks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:19px 0 6px;font-size:14px;color:var(--ink);font-weight:600}
+.worklinks button{padding:6px 0;border-radius:0;border-bottom:1px solid var(--line)}
+.focus .worklinks{display:none}
+dialog:has(.seminar){width:min(780px,95vw);padding:clamp(16px,3vw,32px)}
+.seminar{overflow-wrap:anywhere;margin-top:20px;line-height:1.8}
+.seminar article{padding:20px 0;border-top:1px solid var(--line)}
+.seminar b{margin-left:6px;color:var(--ink)}
+.seminar p[lang=en]{font:20px/1.6 Georgia,serif}
+.seminar small{margin:10px 0}
+.seminar .route{background:#69997716;padding:14px;margin:14px 0;color:var(--ink);border-left:3px solid var(--ink)}
+.seminar mark{background:#ffd795;color:#433119}
+.seminar textarea{font:19px/1.6 Georgia,serif}
+.block>.flex{flex-wrap:wrap}
+@media(max-width:500px){.worklinks{display:grid;grid-template-columns:1fr 1fr;gap:4px 15px}.worklinks button{text-align:left}.seminar .soft{padding:6px 9px}}
