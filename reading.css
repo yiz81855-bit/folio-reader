@@ -94,3 +94,17 @@ dialog:has(.seminar){width:min(780px,95vw);padding:clamp(16px,3vw,32px)}
 .seminar textarea{font:19px/1.6 Georgia,serif}
 .block>.flex{flex-wrap:wrap}
 @media(max-width:500px){.worklinks{display:grid;grid-template-columns:1fr 1fr;gap:4px 15px}.worklinks button{text-align:left}.seminar .soft{padding:6px 9px}}
+.worklinks .examStart{font-weight:bold;border-bottom:2px solid var(--ink)}
+.practice h3{font:600 22px/1.4 Georgia,serif;margin-bottom:15px}
+.practice .choice{display:flex;align-items:baseline;gap:14px;width:100%;text-align:left;line-height:1.45;font-size:16px;border:1px solid var(--line);padding:12px;margin-bottom:9px;opacity:1}
+.practice .choice b{margin:0}
+.choice span{min-width:0}
+.qsteps,.qactions{display:flex;gap:8px;margin:16px 0}
+.qsteps button{border:1px solid var(--line);padding:6px 10px;min-width:36px}
+.qsteps .current{outline:2px solid var(--ink);outline-offset:2px}
+.practice .answered,.practice .pass{background:#3e997b24;color:var(--ink);border-color:var(--ink)}
+.practice .fail{background:#d5615021;border-color:#c85e41}
+.practice .choice:last-of-type{margin-bottom:22px}
+.reader .proof{background:#d9a83c20;box-shadow:inset 4px 0 #d8a13f;padding-inline:14px}
+#backExam{position:fixed;right:5vw;bottom:6vh;z-index:5;box-shadow:0 2px 12px #182f342e}
+@media(max-width:500px){.practice .choice{padding:9px;font-size:15px}.practice h3{font-size:19px}.practice .flex{gap:8px}.worklinks .examStart{grid-column:1/-1}}
