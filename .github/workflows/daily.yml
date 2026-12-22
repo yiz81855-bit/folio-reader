@@ -12,7 +12,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     permissions:
       contents: write
       pages: write
@@ -24,6 +24,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,6 +34,16 @@ jobs:
           key: folio-argos-en-zh-19
       - run: pip install beautifulsoup4 ctranslate2 sentencepiece
       - run: python -u daily.py
+      - uses: actions/cache@v4
+        with:
+          path: .folio-model/*.gguf
+          key: folio-qwen3-4b-3605803b
+      - name: Generate Chinese reading guides
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && ! git diff --quiet HEAD^ HEAD -- brief_daily.py; then
+            export CHECK_MODEL=true
+          fi
+          python -u brief_daily.py
       - run: pip install 'spacy>=3.8.7,<3.9' 'https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
       - run: python syntax.py
       - run: node build.cjs
@@ -40,7 +51,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add daily.json
+          git add daily.json briefs.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public reading archive'
             git push origin HEAD:main

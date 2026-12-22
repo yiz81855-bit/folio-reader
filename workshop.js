@@ -39,14 +39,14 @@ function outline(){
  const part=path?.filter(x=>x[0]<=i+1).pop()
  const cue=en.match(/^(however|in contrast|although|nevertheless|yet|but|instead|for example|for instance|because|as a result|therefore|thus|overall|in conclusion|first|second|finally|in addition|moreover)\b/i)?.[0]
  const role=cue?(/^(because|as a result|therefore|thus)$/i.test(cue)?'交代因果':/^for /i.test(cue)?'举例说明':/overall|conclusion/i.test(cue)?'归纳':/first|second|finally|addition|moreover/i.test(cue)?'递进补充':'转折或让步'):i===0?'引入':i===a.p.length-1?'收束':'展开'
- const tag=guides[id]?.[3]?.split('|')[i]||part?.[1]||role
+ const tag=book?.roles?.[i]||guides[id]?.[3]?.split('|')[i]||part?.[1]||role
  return `<article id="idea${i+1}">${ref(i)} <small>${E(tag)}${cue?' · '+E(cue)+' / '+role:''}</small>
  <h3>${E(book?.rows[i]||(zh?shortIdea(zh,a.z||''):'此段未附中文译文，可对照原文自行概括'))}</h3>
  <details><summary>原文与译文</summary><p lang=en>${E(en)}</p>${E(zh||'')}</details>
  <button onclick="sentences(${i})">选句仿写 →</button></article>`
  })
  const route=path?path.map(([n,label],k)=>{const end=(path[k+1]?.[0]||a.p.length+1)-1;return `<button onclick="document.getElementById('idea${n}').scrollIntoView({block:'start'})">${n}${end>n?'–'+end:''}　${E(label)}</button>`}).join(' → '):''
- workshop('段落大意与逻辑',`<div class=ideas><h3>${E(book?.title||a.z||a.t)}</h3>${route?`<div class=route>${route}</div>`:'<small>有译文的段落按中文译文自动摘编，逻辑提示供参考。</small>'}${rows.join('')}</div>`)
+ workshop('段落大意与逻辑',`<div class=ideas><h3>${E(book?.title||a.z||a.t)}</h3>${book?.logic?`<p>${E(book.logic)}</p><small>根据英文原文自动分析 · 请结合原文核对</small>`:''}${route?`<div class=route>${route}</div>`:'<small>有译文的段落按中文译文自动摘编，逻辑提示供参考。</small>'}${rows.join('')}</div>`)
 }
 function stance(){
  const guide=guides[id]

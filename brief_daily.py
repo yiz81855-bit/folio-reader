@@ -116,6 +116,7 @@ def run():
     if not todo and not smoke:
         print('All articles have current briefs')
         return
+    print('Articles awaiting analysis:',len(todo), 'preview:', smoke)
     with server():
         if smoke:
             sample=next(a for a in data['articles'] if len(a['p'])==7)
@@ -128,4 +129,5 @@ def run():
 
 if __name__=='__main__':
     run()
+
 
