@@ -107,22 +107,33 @@ main.addEventListener('click',e=>{
  break
  }
 })
+let curParse=null
+function speakLine(i,j){
+ const s=syntax[id]?.[i]?.[j]?.[0]
+ if(s)speak(s)
+}
 function analyzeBlock(i,j){
  const sentences=syntax[id]?.[i];if(!sentences)return
- if(j==null)j=sentences.reduce((best,s,n)=>s[0].length>sentences[best][0].length?n:best,0)
+ const longest=sentences.reduce((best,s,n)=>s[0].length>sentences[best][0].length?n:best,0)
+ if(j==null)j=0
+ curParse=[i,j,sentences.length]
  const [line,parts,mods]=sentences[j]
- const roles={'主语':'动作或状态的主体','谓语':'主句的核心动作或状态','宾语':'动作涉及的对象','表语':'说明主语的状态或身份','宾补':'补充说明宾语','间接宾语':'动作的接受者','引导词':'引出主句'}
  const core=parts.some(x=>x[0]==='谓语')&&parts.some(x=>x[0]==='主语')
- const explanation={'定语从句':'回看它修饰的先行词。','状语从句':'留意连接词表达的时间、条件或因果关系。','非限定补语':'观察不定式或分词如何补全前面的动词。','内容从句':'把整个从句当作一个信息单元来读。','后置修饰':'把这部分放回被修饰的名词前理解。','介词短语':'先跳过这一短语读主干，再补上具体信息。','并列谓语':'检查两个动作是否共用一个主语。'}
- let nav=`<div class="flex spread sentence-nav"><button ${!j?'disabled':''} onclick="analyzeBlock(${i},${j-1})">← 上一句</button><small>第 ${i+1} 段　${j+1} / ${sentences.length}</small><button ${j+1>=sentences.length?'disabled':''} onclick="analyzeBlock(${i},${j+1})">下一句 →</button></div>`
- modal('AI 句法精读',`${nav}<div class=sample>${E(line)}</div>
- <button class=soft onclick="speak(syntax[id][${i}][${j}][0])">▷ 朗读本句</button>
- <h4>句子主干</h4>${core?'':'<small>可能是标题、片段或省略句，未识别出完整主谓，请对照原文。</small>'}
- <div class=parts>${parts.map(([k,v])=>`<div><b>${k}</b><strong>${E(v)}</strong><small>${roles[k]||''}</small></div>`).join('')}</div>
- ${mods.length?'<h4>分句与修饰</h4>':''}${mods.map(([k,v,h])=>`<section class=mod><b>${k}</b>　${E(h)}<strong>${E(v)}</strong><small>${explanation[k]||''}</small></section>`).join('')}
- ${a.p[i][1]?`<details><summary>查看整段译文</summary><p>${E(a.p[i][1])}</p></details>`:''}
- <small class=model>spaCy 英语依存句法模型 · 自动分析可能有误</small>`)
+ const longHint=sentences.length>1?(j===longest?'<span class=longBadge>长句</span>':`<button class=soft onclick="analyzeBlock(${i},${longest})">看本段长句（第 ${longest+1} 句）</button>`):''
+ let nav=`<div class="flex spread sentence-nav"><button ${!j?'disabled':''} onclick="analyzeBlock(${i},${j-1})">← 上一句</button><div class="flex"><small>第 ${i+1} 段 · ${j+1} / ${sentences.length}</small>${longHint}</div><button ${j+1>=sentences.length?'disabled':''} onclick="analyzeBlock(${i},${j+1})">下一句 →</button></div>`
+ modal('句法结构',`${nav}<div class=sample>${E(line)}</div>
+ <button class=soft onclick="speakLine(${i},${j})">朗读本句</button>
+ <h4>主干</h4>${core?'':'<small>片段或省略句</small>'}
+ <div class=parts>${parts.map(([k,v])=>`<div><b>${k}</b><strong>${E(v)}</strong></div>`).join('')}</div>
+ ${mods.length?'<h4>从句与修饰</h4>':''}${mods.map(([k,v,h])=>`<section class=mod><b>${k}</b>　${E(h)}<strong>${E(v)}</strong></section>`).join('')}
+ ${a.p[i][1]?`<details style="margin-top:16px"><summary>本段参考译文</summary><p>${E(a.p[i][1])}</p></details>`:''}`)
  dlg.classList.add('analysis');dlg.scrollTop=0
 }
-dlg.addEventListener('close',()=>{dlg.classList.remove('analysis');stopAudio()})
+document.addEventListener('keydown',e=>{
+ if(!dlg.open||!dlg.classList.contains('analysis')||!curParse)return
+ const [i,j,len]=curParse
+ if(e.key==='ArrowLeft'&&j>0){e.preventDefault();analyzeBlock(i,j-1)}
+ if(e.key==='ArrowRight'&&j+1<len){e.preventDefault();analyzeBlock(i,j+1)}
+})
+dlg.addEventListener('close',()=>{dlg.classList.remove('analysis');curParse=null;if(audioIdx<0)stopAudio()})
 

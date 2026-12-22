@@ -357,7 +357,7 @@ const senseRules=[
   "especially"
  ],
  [
-  "however,",
+  "however(?=\\s*,)",
   "however",
   "",
   "然而，引出转折",
@@ -426,9 +426,11 @@ const senseRules=[
   "威胁，危及（作动词时）",
   "endanger"
  ]
-].map(([pat,...args])=>[new RegExp("\\b(?:"+pat+")"+(pat.endsWith(",")?"":"\\b"),"gi"),...args])
+].map(([pat,...args])=>[new RegExp("\\b(?:"+pat+")"+(pat.endsWith(")")?"":"\\b"),"gi"),...args])
 
 db.mastery??={}
+const coreWords=new Set('a about after all also am an and any are as at back be because been before being between both but by can come could day did do does doing down during each even few first for from get give go good had has have having he her here hers him himself his how i if in into is it its itself just know last like look made make many may me might more most much must my myself new no not now of off on once one only or other our ours out over own people said same see she should since so some such take than that the their theirs them themselves then there these they think this those through time to too two under up us use used using very want was way we well were what when where which while who whom why will with within without work world would year years you your yours'.split(' '))
+const abbrClean=/\b(?:e\.g|i\.e|et\s+al|vs|dr|mr|mrs|ms|prof|fig|figs|u\.s|u\.k)\./gi
 const wordPattern=/[a-z]+(?:['’][a-z]+)*/gi
 const cleanWord=w=>w.toLowerCase().replaceAll('’',"'").replace(/'s$/,'')
 function lemma(w){
@@ -441,8 +443,13 @@ const cacheStats=new WeakMap()
 function vocab(x){
  if(cacheStats.has(x.p))return cacheStats.get(x.p)
  let counts=new Map(),n=0
- for(let [en] of x.p)for(let m of en.matchAll(wordPattern)){
-  const k=lemma(m[0]);counts.set(k,(counts.get(k)||0)+1);n++
+ for(let [en] of x.p){
+  const cleaned=en.replace(abbrClean,' ')
+  for(let m of cleaned.matchAll(wordPattern)){
+   const raw=cleanWord(m[0])
+   if(raw.length<2&&raw!=='a'&&raw!=='i')continue
+   const k=lemma(raw);counts.set(k,(counts.get(k)||0)+1);n++
+  }
  }
  const words=[...counts].sort((a,b)=>b[1]-a[1])
  const result={words,n}
@@ -456,7 +463,7 @@ function summary(x){
  }
  return {yes,no,n,rate:yes+no?((yes<n?Math.min(99.9,100*yes/n):100).toFixed(1)+'%'):'待标记'}
 }
-function coverage(x){let d=summary(x);return `已知覆盖 ${d.rate}`}
+function coverage(x){let d=summary(x);return d.yes+d.no?`词汇 ${d.rate}`:'词表'}
 function setWord(k,value){
  if(db.mastery[k]===value)delete db.mastery[k];else db.mastery[k]=value
  save()
@@ -467,7 +474,7 @@ function choice(k){
  return [1,-1].map((v,i)=>`<button data-score="${v}" aria-pressed="${db.mastery[k]===v}">${i?'不熟':'认识'}</button>`).join('')
 }
 function examBar(){
- return `<div class="examBar flex"><button onclick="showWords()" id=vStat>${coverage(a)}</button><select aria-label="词汇标注" onchange="formatChange('examMode',this.value)">${[['','原文标注'],['1','六级词'],['2','考研词'],['3','六级 + 考研'],['4','熟词僻义与替换']].map(([k,t])=>`<option value="${k}" ${(db.examMode||'')===k?'selected':''}>${t}</option>`).join('')}</select><button onclick="senseList()">词义与替换</button>${db.examMode==="3"?`<small><span class="examMark mark1">六级</span>　<span class="examMark mark2">考研</span>　<span class="examMark mark3">共有</span></small>`:""}</div>`
+ return `<div class="examBar flex"><button onclick="showWords()" id=vStat>${coverage(a)}</button><select aria-label="词汇标注" onchange="formatChange('examMode',this.value)">${[['','默认标注'],['1','六级词'],['2','考研词'],['3','六级 + 考研'],['4','熟词与搭配']].map(([k,t])=>`<option value="${k}" ${(db.examMode||'')===k?'selected':''}>${t}</option>`).join('')}</select><button onclick="senseList()">搭配替换</button></div>`
 }
 function studyMarkup(s){
  let mode=Number(db.examMode)
@@ -491,15 +498,25 @@ function studyMarkup(s){
 }
 function showWords(){
  const {words,n}=vocab(a)
- modal('个人词汇覆盖率',`<section id=statBox></section><div class="flex wordFilters"><select id=scope aria-label="词表筛选"><option value=0>全部 ${words.length}</option><option value=1>六级 ${words.filter(([w])=>flags(w)&1).length}</option><option value=2>考研 ${words.filter(([w])=>flags(w)&2).length}</option><option value=3>两者共有</option></select><select id=stateFilter aria-label="掌握情况"><option value=all>全部状态</option><option value=0>未标记</option><option value=-1>不熟</option><option value=1>认识</option></select><input id=termQuery placeholder="搜原形"></div><div id=wordRows></div><small>按全文英文词次计算，含重复词和专名。仅计主动标为认识的词，未标记单列。识别到的变形按原形合并，跨文章生效。再点已选项可撤销。</small><small>六级、考研为 ECDICT 备考参考，未命中不代表超纲。</small>`)
+ const contentCount=words.filter(([w])=>!coreWords.has(w)).length
+ modal('本文词表',`<section id=statBox></section><div class="flex wordFilters"><select id=scope aria-label="词表筛选"><option value="core">核心实词 ${contentCount}</option><option value="0">全部 ${words.length}</option><option value="1">六级 ${words.filter(([w])=>flags(w)&1).length}</option><option value="2">考研 ${words.filter(([w])=>flags(w)&2).length}</option><option value="3">六级 + 考研</option></select><select id=stateFilter aria-label="掌握情况"><option value=all>全部状态</option><option value=0>未标记</option><option value=-1>不熟</option><option value=1>认识</option></select><input id=termQuery placeholder="搜索单词"></div><div id=wordRows></div>`)
  dlg.classList.add('wordPanel')
- const stats=()=>{let {rate,yes,no}=summary(a)
- $('#statBox').innerHTML=`<h3>${rate}</h3>共 ${n} 词次 · 已知 ${yes} · 不熟 ${no} · 未标记 ${n-yes-no}<div class=track><i style="width:${yes*100/(n||1)}%"></i><i style="width:${no*100/(n||1)}%"></i></div>`}
+ const stats=()=>{
+  let {rate,yes,no}=summary(a)
+  const unmarkedCore=words.filter(([w])=>coreWords.has(w)&&!db.mastery[w])
+  $('#statBox').innerHTML=`<div class="flex spread"><h3>${rate}</h3>${unmarkedCore.length?`<button class=soft id=markCoreBtn>一键标熟基础词 (${unmarkedCore.length})</button>`:''}</div>共 ${n} 词次 · 已知 ${yes} · 不熟 ${no} · 未标记 ${n-yes-no}<div class=track><i style="width:${yes*100/(n||1)}%"></i><i style="width:${no*100/(n||1)}%"></i></div>`
+  if($('#markCoreBtn'))$('#markCoreBtn').onclick=()=>{
+   for(const [w] of unmarkedCore)db.mastery[w]=1
+   save();if($('#vStat'))$('#vStat').textContent=coverage(a)
+   document.querySelectorAll('.examMark').forEach(el=>el.classList.toggle('familiar',db.mastery[lemma(el.textContent)]===1))
+   render(false);notify('已将本文 '+unmarkedCore.length+' 个高频基础词标为认识')
+  }
+ }
  let rows,limit
  function render(reset=true){
  if(reset){limit=50;$('#wordRows').scrollTop=0}
- let f=+$('#scope').value,v=$('#stateFilter').value,q=$('#termQuery').value.trim().toLowerCase()
- rows=words.filter(([k])=>(flags(k)&f)===f&&(v==='all'||+v===(db.mastery[k]||0))&&k.includes(q))
+ let rawScope=$('#scope').value,coreOnly=rawScope==='core',f=coreOnly?0:+rawScope,v=$('#stateFilter').value,q=$('#termQuery').value.trim().toLowerCase()
+ rows=words.filter(([k])=>(!coreOnly||!coreWords.has(k)||q)&&(flags(k)&f)===f&&(v==='all'||+v===(db.mastery[k]||0))&&k.includes(q))
  $('#wordRows').innerHTML=rows.slice(0,limit).map(([k,count],i)=>`<div class="flex wordRow" data-index="${i}"><span>${E(k)} <small>×${count} ${labels(k)}</small></span><div class=choices>${choice(k)}</div></div>`).join('')||'<p>暂无匹配词汇</p>'
  if(rows.length>limit)$('#wordRows').insertAdjacentHTML('beforeend','<button id=moreWords class=soft>显示更多</button>')
  stats()
@@ -520,9 +537,9 @@ function matches(s){
  let result=[]
  for(let [re,key,common,meaning,alt] of senseRules){
  for(let m of s.matchAll(re)){
- let start=m.index,end=start+m[0].length
- if(result.some(v=>v.start<end&&v.end>start))continue
- result.push({start,end,raw:m[0],key,common,meaning,alt})
+ let start=m.index,raw=m[0].replace(/[,.;:!?]+$/,''),end=start+raw.length
+ if(!raw||result.some(v=>v.start<end&&v.end>start))continue
+ result.push({start,end,raw,key,common,meaning,alt})
  }}
  if(matchCache.size>500)matchCache.clear()
  matchCache.set(s,result.sort((a,b)=>a.start-b.start))
@@ -534,6 +551,6 @@ function senseBox(item){
 function senseList(){
  const list=new Map()
  a.p.forEach(([s],i)=>matches(s).forEach(t=>{if(!list.has(t.key+t.alt))list.set(t.key+t.alt,{t,i})}))
- modal('词义与替换',`<small>按搭配匹配，需结合语境判断。替换时注意时态、词性与句式。</small>${[...list.values()].map(({t,i})=>senseBox(t)+`<button class=soft onclick="dlg.close();if(db.mode===2)formatChange('mode',1);document.getElementById('p${i}').scrollIntoView()">回到第 ${i+1} 段 ↗</button>`).join('')||'<p>本篇暂未命中已整理的搭配。</p>'}`)
+ modal('搭配与替换',`${[...list.values()].map(({t,i})=>senseBox(t)+`<button class=soft onclick="dlg.close();if(db.mode===2)formatChange('mode',1);document.getElementById('p${i}').scrollIntoView()">第 ${i+1} 段 ↗</button>`).join('')||'<p>本篇暂无匹配搭配。</p>'}`)
 }
 

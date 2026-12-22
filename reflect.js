@@ -1,24 +1,24 @@
 db.reflections??={}
 function readingDesk(items,latest,picks){
- const next=latest||picks.find(x=>!x.progress)||picks[0]||items[0]
  const count=items.filter(x=>x.progress===1).length
  const words=db.words.filter(x=>x.due<=Date.now()).length
- return `<section class=coach><div><em>FOLIO　 /　${latest?'上次读到第 '+((db.read[next.i].pos||0)+1)+' 段':'今日精读'}</em><h3>${E(next.t)}</h3>
- <small>${E(next.subject)} · ${next.d.total} 词　已读完 ${count} 篇　摘录 ${db.clips.length} 句</small></div>
- <div class=flex><button class=primary onclick="read(${next.i})">${latest?'继续阅读':'开始精读'} →</button><button class=soft onclick="reflectionList()">阅读笔记</button>${words?`<button onclick="go(2);begin()">复习 ${words} 个词</button>`:''}</div></section>`
+ if(!latest&&!words&&!count&&!db.clips.length)return ''
+ const next=latest||picks.find(x=>!x.progress)||picks[0]||items[0]
+ const stats=[count?`已读 ${count} 篇`:'',db.clips.length?`摘录 ${db.clips.length} 句`:''].filter(Boolean).join(' · ')
+ return `<section class=coach><div><small>${latest?'上次读至第 '+((db.read[next.i].pos||0)+1)+' 段':'继续阅读'}${stats?' · '+stats:''}</small><h3>${E(next.t)}</h3></div>
+ <div class=flex><button class=primary onclick="read(${next.i})">继续阅读</button>${Object.keys(db.reflections).length?`<button class=soft onclick="reflectionList()">笔记</button>`:''}${words?`<button class=soft onclick="go(2);begin()">复习生词 (${words})</button>`:''}</div></section>`
 }
 function reflect(){
  const note=db.reflections[id]||{}
- const labels=['用一句话概括作者想说什么','哪一处证据或转折最重要？','还有哪里没读懂？']
+ const labels=['核心主旨','关键论据或转折','待查证之处']
  const guide=guides[id]
  const refs=guide?guide[3].split('|'):a.p.map((_,i)=>anchorAt(i))
- workshop('读后复述',`<small>可以用中文理清逻辑，也可以直接用英文复述。笔记自动保存在本机。</small>
- ${labels.map((label,k)=>`<label class=reflect>${label}<textarea rows=2 data-field="${k}">${E(note[k]||'')}</textarea></label>`).join('')}
+ workshop('读后复述',`${labels.map((label,k)=>`<label class=reflect>${label}<textarea rows=2 data-field="${k}">${E(note[k]||'')}</textarea></label>`).join('')}
  <small id=reflectionState></small>
- <details class=checkText><summary>展开对照 · 回看文章脉络</summary>
- ${guide?`<p>${E(guide[2])}</p>`:'<small>以下为本机提取的英文关键句</small>'}
+ <details class=checkText><summary>对照全文脉络</summary>
+ ${guide?`<p>${E(guide[2])}</p>`:''}
  ${refs.map((r,i)=>`<article>${ref(i)}　${E(r)}${guide?`<p lang=en>${E(anchorAt(i))}</p>`:''}</article>`).join('')}</details>
- <button class=soft onclick="reflectionList()">全部阅读笔记</button>`)
+ <button class=soft onclick="reflectionList()">全部笔记</button>`)
  for(const field of dlg.querySelectorAll('[data-field]'))field.oninput=()=>{
  note[field.dataset.field]=field.value;note.time=Date.now()
  if([0,1,2].some(i=>note[i]?.trim()))db.reflections[id]=note

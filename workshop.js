@@ -36,27 +36,27 @@ function outline(){
  const result=`<article>${ref(i)} <b>${E(stage)}</b>${link?`<small>${E(link)} · ${role}</small>`:''}<p lang=en>${E(head)}</p><button onclick="sentences(${i})">选句仿写 →</button></article>`
  return result
  })
- workshop('段落主旨与逻辑',`<small>${labels?'中文导读 · 英文关键句由本机选取':'自动提取关键句与衔接线索，请结合上下文判断'}</small><div class=route>${stages.filter((x,i,arr)=>x!==arr[i-1]).map(E).join(' → ')}</div>${rows.join('')}`)
+ workshop('篇章脉络',`<div class=route>${stages.filter((x,i,arr)=>x!==arr[i-1]).map(E).join(' → ')}</div>${rows.join('')}`)
 }
 function stance(){
  const guide=guides[id]
  const signals=[
- [/\b(may|might|could|perhaps|uncertain|potentially|suggests?|appears?|likely)\b/i,'谨慎推断','这类词可能给结论留出余地，注意区分可能性与确定事实。'],
- [/\b(should|must|need to|essential|crucial|recommend|we propose)\b/i,'主张或建议','确认谁提出要求、行动对象是谁。'],
- [/\b(promising|effective|beneficial|valuable|thankfully|welcome)\b/i,'积极评价','确认肯定的是哪项具体成果。'],
- [/\b(concern|unfortunately|disheartening|problematic|fail(?:s|ed)?|limitations?|harmful)\b/i,'担忧或保留','留意批评的对象与范围。']
+ [/\b(may|might|could|perhaps|uncertain|potentially|suggests?|appears?|likely)\b/i,'审慎推断'],
+ [/\b(should|must|need to|essential|crucial|recommend|we propose)\b/i,'主张与建议'],
+ [/\b(promising|effective|beneficial|valuable|thankfully|welcome)\b/i,'正面评价'],
+ [/\b(concern|unfortunately|disheartening|problematic|fail(?:s|ed)?|limitations?|harmful)\b/i,'保留或批评']
  ]
  const hits=[]
  a.p.forEach((_,i)=>linesOf(i).forEach(s=>{
  const reported=/[“”"]|\b(said|says|argued|according to|told|respondents|participants reported|she believes|he believes)\b/i.test(s)
- for(const [r,label,why] of signals){
+ for(const [r,label] of signals){
  const m=r.exec(s);if(!m)continue
  const neg=/\b(not|no|never|hardly|unlikely|without)\b/i.test(s.slice(0,m.index))
- const tag=reported?'引语或转述 · 核对说话人':neg?'可能有否定修饰':label
- hits.push(`<article>${ref(i)} <b>${tag}</b><p lang=en>${E(s.slice(0,m.index))}<mark>${E(m[0])}</mark>${E(s.slice(m.index+m[0].length))}</p><small>${reported?'转述内容不能直接代表作者立场。':neg?'先确认否定范围，再判断倾向。':why}</small></article>`);break
+ const tag=reported?'引述观点':neg?'含否定修饰':label
+ hits.push(`<article>${ref(i)} <b>${tag}</b><p lang=en>${E(s.slice(0,m.index))}<mark>${E(m[0])}</mark>${E(s.slice(m.index+m[0].length))}</p></article>`);break
  }
  }))
- workshop('作者观点与态度',(guide?`<h3>${guide[1]}</h3><p>${guide[2]}</p>${ref(guide[0]-1)}<p lang=en>${E(a.p[guide[0]-1][0])}</p>`:'')+`<small>语气线索 · 自动匹配，需结合上下文辨认立场。</small>${hits.join('')||'<p>未找到明确语气词，仅凭这些文字难以判断作者态度。</p>'}`)
+ workshop('作者立场',(guide?`<h3>${guide[1]}</h3><p>${guide[2]}</p>${ref(guide[0]-1)}<p lang=en>${E(a.p[guide[0]-1][0])}</p>`:'')+(hits.join('')||'<p>文中以客观陈述为主，未见明显情感倾向词。</p>'))
 }
 function sentences(i){
  const choices=(i===undefined?a.p.map((_,n)=>n):[i]).flatMap(n=>linesOf(n).map((s,k)=>({s,k,n,f:frameFor(s)})))
@@ -71,7 +71,7 @@ function clipLine(n,k){
 }
 function editClip(i){
  const c=db.clips[i],f=frameFor(c.s)
- workshop('仿写练习',`<small>${E(get(c.id).t)} · 第 ${c.n+1} 段</small><p lang=en>${E(c.s)}</p><div class=route>${f[1]} · 参考句式<br>${E(f[2])}</div><label>换一个话题，保留原句的逻辑关系<textarea id=draft rows=5 placeholder="在此写下英文仿句…" lang=en>${E(c.draft)}</textarea></label><small id=draftState>已保存在此浏览器</small><div class=flex><button class=primary onclick="notebook()">我的摘录</button><button onclick="openSource(${i})">返回原段</button><button class=right onclick="removeClip(${i})">删除摘录</button></div>`)
+ workshop('仿写',`<small>${E(get(c.id).t)} · 第 ${c.n+1} 段</small><p lang=en>${E(c.s)}</p><div class=route>${f[1]}<br>${E(f[2])}</div><textarea id=draft rows=5 placeholder="写下你的仿句…" lang=en>${E(c.draft)}</textarea><small id=draftState></small><div class=flex><button class=primary onclick="notebook()">摘录集</button><button onclick="openSource(${i})">回原文</button><button class=right onclick="removeClip(${i})">删除</button></div>`)
  $('#draft').oninput=e=>{c.draft=e.target.value;$('#draftState').textContent=save()?'已保存 · '+(c.draft.match(/[a-z]+/gi)||[]).length+' 词':'保存失败，请复制草稿'}
 }
 function removeClip(i){if(confirm('删除摘录及对应仿写？')){db.clips.splice(i,1);save();notebook()}}

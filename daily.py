@@ -48,7 +48,7 @@ def engine():
  def translate(lines):
   ids=[]; batches=[]; result=[""]*len(lines)
   for i,line in enumerate(lines):
-   for sentence in re.split(r'(?<=[.!?])\s+(?=[A-Z“"])',line):
+   for sentence in re.split(r'(?<!\be\.g)(?<!\bi\.e)(?<!\bvs)(?<!\bMr)(?<!\bMs)(?<!\bDr)(?<=[.!?])\s+(?=[A-Z“"])',line):
     words=sentence.split()
     for j in range(0,len(words),70):
      tokens=tok.encode(" ".join(words[j:j+70]),out_type=str)
@@ -59,6 +59,8 @@ def engine():
    hyp=out.hypotheses[0]
    if len(hyp)>=319:raise ValueError("translation truncated")
    result[i]+="".join(hyp).replace("▁"," ").strip()
+   result[i]=re.sub(r'\s*\(原始内容存档于[\d-]+\)\.?\s*','',result[i])
+   result[i]=re.sub(r'\(英语:[^)]+\)','',result[i]).replace('(例如。','（例如 ')
   if any(not p or re.search(r'(.{3,15})\1{5}',p) for p in result) or not re.search('[一-鿿]',result[0]+result[1]):raise ValueError("translation failed")
   return result
  return translate

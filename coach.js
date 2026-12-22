@@ -1,6 +1,6 @@
 db.rounds??=[]
 db.revisit??={}
-let clockStart=0
+let clockStart=0,clockManualPause=false
 const durationText=ms=>Math.floor(ms/60000)+':'+String(Math.floor(ms/1000)%60).padStart(2,'0')
 function tickClock(){
  const session=db.timed
@@ -14,20 +14,43 @@ function pauseClock(){
  if(!clockStart)return
  tickClock();clockStart=0;save()
 }
-setInterval(()=>{tickClock();if(clockStart&&Date.now()-(db.timed.saved||0)>10000){db.timed.saved=Date.now();save()}},1000)
+function toggleClock(){
+ if(!db.timed)return
+ if(clockStart){
+  pauseClock();clockManualPause=true
+ }else{
+  clockStart=Date.now();clockManualPause=false
+ }
+ if($('#clockBtn'))$('#clockBtn').textContent=clockStart?'暂停':'继续'
+ $('.solo')?.classList.toggle('paused',!clockStart)
+}
+setInterval(()=>{tickClock();if(clockStart&&db.timed&&Date.now()-(db.timed.saved||0)>10000){db.timed.saved=Date.now();save()}},1000)
 document.addEventListener('visibilitychange',()=>{
  if(document.hidden)pauseClock()
- else if($('#elapsed')&&db.timed)clockStart=Date.now()
+ else if($('#elapsed')&&db.timed&&!clockManualPause)clockStart=Date.now()
 })
 window.addEventListener('pagehide',pauseClock)
-function train(n){
- if(db.timed&&db.timed.id!==n&&!confirm('开始另一篇会结束上次计时，已选答案会保留。继续吗？'))return
+function train(n=id){
+ if(n===''||n==null)n=id
+ const target=get(n)
+ if(!target?.p?.length)return
+ if(db.timed&&db.timed.id!==n&&!confirm('开始另一篇会覆盖上次未结束的计时。继续吗？'))return
  if(db.timed?.id!==n)db.timed={id:n,ms:0}
  stopAudio();if(focusMode)setFocus(false)
- id=n;a=get(n)
+ id=n;a=target;clockManualPause=false
  clockStart=Date.now()
- main.innerHTML=`<div class=solo><div class="flex spread track"><button onclick="go(0)">← 暂停并返回</button><b id=elapsed>${durationText(db.timed.ms)}</b><button class=primary onclick="timedQuestions()">开始答题</button></div><h1>${E(a.t)}</h1>${a.p.map(([s],i)=>`<p lang=en><small>${i+1}</small>${E(s)}</p>`).join('')}<button class=primary onclick="timedQuestions()">开始答题</button></div>`
- scrollTo(0,db.timed.pos||0);save()
+ const words=difficulty(a).total
+ main.innerHTML=`<div class=solo><div class="flex spread soloBar"><button class=soft onclick="pauseClock();read(${n})">← 返回</button><div class="flex timerHud"><b id=elapsed>${durationText(db.timed.ms)}</b><small>${words} 词</small><button id=clockBtn onclick="toggleClock()">暂停</button></div><div class=flex><button class=soft onclick="timedQuestions()">答题</button><button class=primary onclick="finishTimedRead()">读完测速</button></div></div><h1>${E(a.t)}</h1>${a.p.map(([s],i)=>`<p lang=en><small>${String(i+1).padStart(2,'0')}</small>${E(s)}</p>`).join('')}<div class="flex spread soloEnd"><span></span><div class=flex><button class=soft onclick="timedQuestions()">阅读小测</button><button class=primary onclick="finishTimedRead()">读完测速</button></div></div></div>`
+ requestAnimationFrame(()=>scrollTo(0,db.timed.pos||0));save()
+}
+function finishTimedRead(){
+ tickClock();pauseClock()
+ const ms=Math.max(1000,db.timed?.ms||1000),words=difficulty(a).total
+ const wpm=Math.round(words*60000/ms)
+ const rec=db.read[id]??={time:0,done:[],pos:0,notes:[]}
+ rec.done=a.p.map((_,i)=>i);rec.pos=0;rec.time=Date.now();rec.lastWpm=wpm;rec.lastMs=ms
+ delete db.timed;save();read(id)
+ modal('计时完成',`<div class=wpmCard><div class=wpmBig>${wpm} <small>WPM</small></div><p>${words} 词 · ${durationText(ms)}</p></div><div class="flex spread" style="margin-top:18px"><button class=soft onclick="dlg.close();go(0)">返回书架</button><div class=flex><button class=soft onclick="reflect()">读后复述</button><button class=primary onclick="dlg.close()">双语对照</button></div></div>`)
 }
 window.addEventListener('scroll',()=>{if($('#elapsed')&&db.timed)db.timed.pos=scrollY},{passive:true})
 function timedQuestions(){
