@@ -14,7 +14,7 @@ const bank=JSON.parse(r('questions.json'))
 for(const [id,rows] of Object.entries(bank)){
  if(rows.length!==5||rows.some(q=>q.length!==8||!syntax[id]?.[+q[0]-1]||new Set(q.slice(3,7)).size!==4))throw Error('Invalid questions '+id)
 }
-const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+r('workshop.js')+'\n'+r('home.js'))+"\n"+r('reading.js'))
+const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('reflect.js')+'\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+r('workshop.js')+'\n'+r('home.js'))+"\n"+r('reading.js'))
 new Function(s.split('<script>')[1].split('</script>')[0])
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',s)

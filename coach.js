@@ -84,22 +84,6 @@ function firstStats(){
  }
  return {total,right,types:[...types.values()].sort((a,b)=>b.n-b.correct-(a.n-a.correct))}
 }
-function coaching(items){
- const due=dueQuestions(),sets=Object.keys(due),count=Object.values(due).flat().length
- const words=db.words.filter(w=>w.due<=Date.now()).length
- const stats=firstStats(),weak=stats.types.find(t=>t.n>t.correct)
- const next=items.filter(x=>manualQuestions[x.i]&&!db.practice[x.i]).sort((x,y)=>{
- const score=t=>t.fit+(weak&&manualQuestions[t.i].some(q=>q[1]===weak.type)?12:0)-Math.abs(380-t.d.total)/35
- return score(y)-score(x)
- })[0]
- const unfinished=Object.keys(db.practice).find(i=>!db.practice[i].done)
- const target=db.timed?.id??(unfinished!=null?+unfinished:sets.length?+sets[0]:next?.i)
- const task=db.timed?'继续计时':unfinished!=null?'继续答题':sets.length?'复习到期题':'英文计时练习'
- const handler=db.timed?'train('+target+')':unfinished!=null?'read('+target+');startPractice()':sets.length?'reviewDue('+target+')':'train('+target+')'
- return `<section class=coach><div><em>STUDY　 /　阅读训练</em><h3>${target!=null?E(get(target).t):'已练完当前专题，去书架选一篇重读吧'}</h3>
- <small>${stats.total?'首次正确 '+stats.right+' / '+stats.total+(weak?'　·　可加强 '+E(weak.type):''):'先读英文，交卷后看解析'}　·　到期题 ${count}　·　待复习生词 ${words}</small></div>
- <div class="flex">${target!=null?`<button class=primary onclick="${handler}">${task} →</button>`:''}<button class=soft onclick="progressReport()">学习报告</button></div></section>`
-}
 function progressReport(){
  const stats=firstStats(),due=dueQuestions()
  const tips={细节:'圈出题干中的人物、时间和范围，再逐项核对。',推断:'找出依据，排除扩大范围、颠倒因果的选项。',主旨:'先概括各段作用，再选覆盖全文的说法。',态度:'区分作者与受访者，留意 may、yet 和否定。',词义:'把候选词放回原句，检查搭配与上下文。',例证:'回到例子前一句，找出它要支持的观点。'}

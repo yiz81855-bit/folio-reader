@@ -122,3 +122,9 @@ dialog:has(.seminar){width:min(780px,95vw);padding:clamp(16px,3vw,32px)}
 .skill progress{width:100%;accent-color:var(--ink)}
 .flag{margin-bottom:18px;font-size:14px;color:var(--ink)}
 @media(max-width:760px){.coach{align-items:stretch;flex-direction:column;gap:10px}.coach>.flex{gap:8px}.track{font-size:14px;gap:6px}}
+.reflect{display:block;margin:16px 0 8px;font-weight:600}
+.reflect textarea{font:17px/1.65 Georgia,"Microsoft YaHei",serif}
+.checkText{margin:15px 0}
+.checkText summary{cursor:pointer;color:var(--ink);padding:12px 0}
+.endRead{margin-top:24px;color:var(--ink);font-size:14px}
+.coach{border-top:0;border-bottom:1px solid var(--line);padding-top:0;margin:0 0 24px}
