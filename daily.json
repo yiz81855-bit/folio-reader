@@ -2423,7 +2423,7 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-22T05:40:51.046287+00:00",
+   "date": "2026-12-22T07:29:22.695282+00:00",
    "rows": [
     [
      "国际",
@@ -2518,7 +2518,7 @@
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-22T05:40:51.311837+00:00",
+   "date": "2026-12-22T07:29:22.867626+00:00",
    "rows": [
     [
      "科学",
@@ -2613,7 +2613,7 @@
    ]
   },
   "NASA": {
-   "date": "2026-12-22T05:40:51.408941+00:00",
+   "date": "2026-12-22T07:29:23.008056+00:00",
    "rows": [
     [
      "太空",
@@ -2678,7 +2678,7 @@
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-22T05:40:49.008977+00:00",
+   "date": "2026-12-22T07:29:21.134107+00:00",
    "rows": [
     [
      "科技",
@@ -2773,7 +2773,7 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-22T05:40:49.106560+00:00",
+   "date": "2026-12-22T07:29:21.300126+00:00",
    "rows": [
     [
      "健康",
@@ -2838,7 +2838,7 @@
    ]
   },
   "Scientific American": {
-   "date": "2026-12-22T05:40:49.205286+00:00",
+   "date": "2026-12-22T07:29:21.402626+00:00",
    "rows": [
     [
      "科学",
@@ -2933,8 +2933,14 @@
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-22T05:40:49.473871+00:00",
+   "date": "2026-12-22T07:29:21.599617+00:00",
    "rows": [
+    [
+     "教育",
+     "Tuesday briefing: How author Katherine Rundell is getting children reading again",
+     "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
+     "2026-12-22"
+    ],
     [
      "教育",
      "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
@@ -2969,12 +2975,6 @@
      "教育",
      "Revealed: major childcare group funded criminal defence of paedophile staff member",
      "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-     "2026-12-15"
-    ],
-    [
-     "教育",
-     "Burnham plans to embed AI across UK public services and economy",
-     "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
      "2026-12-15"
     ],
     [
@@ -3028,7 +3028,7 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-22T05:40:49.674772+00:00",
+   "date": "2026-12-22T07:29:21.631425+00:00",
    "rows": [
     [
      "商业",
