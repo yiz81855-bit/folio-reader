@@ -1,0 +1,23 @@
+.issue{margin-bottom:20px}
+.issue h1{font:600 32px/1.35 "Songti SC",SimSun,serif;letter-spacing:.05em}
+.edition{display:grid;grid-template-columns:1.04fr 1fr;gap:0 36px;border-block:1px solid var(--line);padding:20px 0}
+.pick{text-align:left;border-radius:0;min-width:0;overflow-wrap:anywhere}
+.pick:first-child{grid-row:span 2;position:relative;display:flex;flex-direction:column;background:#e9eee7;border-radius:9px;overflow:hidden}
+.pick:first-child svg{width:100%;height:clamp(148px,14vw,215px);flex:1 0 auto}
+.story{padding:20px 0}
+.pick:first-child .story{padding:20px 24px;width:100%}
+.pick:nth-child(3){border-top:1px solid var(--line)}
+.pick h3{font:600 clamp(22px,1.95vw,30px)/1.15 Georgia,serif;letter-spacing:-.024em;margin:8px 0;text-wrap:pretty}
+.pick:first-child h3{font-size:clamp(30px,3vw,43px)}
+.kicker{color:#a34626;font-size:13px;font-weight:600;letter-spacing:.06em}
+.sub{font-size:14px;opacity:.82}
+.story small{margin-top:14px}
+.rail{padding:14px 0 34px;color:var(--ink);font-size:14px}
+.rail button:first-child{max-width:65%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
+.browse{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px;margin:16px 0 12px}
+.browse>*{min-width:0;width:100%;padding:10px;border:1px solid var(--line);border-radius:7px;font-size:14px}
+.library .row>div{min-width:0;overflow-wrap:anywhere}
+.night .pick:first-child{background:#223431}
+.night .kicker{color:#e9a384}
+@media(max-width:850px){.browse{grid-template-columns:repeat(4,1fr)}.browse input{grid-column:1/-1}.edition{gap:0 20px}}
+@media(max-width:700px){.edition{display:block;padding:14px 0 0}.pick{display:block;width:100%}.pick:first-child .story{padding:16px}.pick:first-child svg{height:130px}.rail button:first-child{max-width:100%}.rail{gap:8px;padding-bottom:26px}.issue h1{font-size:26px}.issue .flex{gap:6px}.issue em{font-size:9px}.issue .soft{padding:7px 9px;font-size:12px}.browse{grid-template-columns:1fr 1fr}.library .row h3{font-size:20px}.library .row small{line-height:2}}

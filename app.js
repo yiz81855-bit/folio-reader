@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),main=$('main'),dlg=$('dialog'),E=v=>String(
 let db={imports:[],words:[],read:{},mode:1},page=0,filter='',query='',a,id,queue=[],timer,rate=1,playing=false
 try{Object.assign(db,JSON.parse(localStorage.getItem(key)||'{}'))}catch{$('#warn').textContent='无法访问本机记录'}
 function save(){try{localStorage.setItem(key,JSON.stringify(db));return true}catch{$('#warn').textContent='浏览器空间不足或禁用存储，当前更改未保存。';return false}}
-const sources=[['Global Voices','全球之声','https://globalvoices.org/'],['ScienceDaily','每日科学','https://www.sciencedaily.com/'],['NASA','美国航天局','https://www.nasa.gov/']]
+const sources=[['BBC Technology', '英国广播公司 · 科技', 'https://www.bbc.co.uk/news/technology'],['NPR Health', '美国公共广播 · 健康', 'https://www.npr.org/sections/health-shots/'],['Scientific American', '科学美国人', 'https://www.scientificamerican.com/'],['Guardian Education', '卫报 · 教育', 'https://www.theguardian.com/education'],['Guardian Business', '卫报 · 商业', 'https://www.theguardian.com/business'],['Global Voices','全球之声','https://globalvoices.org/'],['ScienceDaily','每日科学','https://www.sciencedaily.com/'],['NASA','美国航天局','https://www.nasa.gov/']]
 const stamp=d=>new Date(d).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false})
 for(let [m,z,u] of sources)if(daily.feeds[m])pubs.push([m,z,u,daily.feeds[m].rows])
 const updates=Object.values(daily.feeds).map(f=>f.date).sort()
@@ -22,24 +22,26 @@ return `<svg preserveAspectRatio="xMidYMid slice" class="art" viewBox="0 0 400 2
 `<rect width="400" height="205" fill="#a9cbce"/><circle cx="114" cy="62" r="38" fill="#ffefc6"/><path fill="#f3edd8" d="M0 106L83 96 160 106 240 91 400 109V205H0"/><path fill="#458895" d="M0 114H400V205H0z"/>${rep(22,j=>`<path stroke="#bce1d7" d="M${(j*89)%380} ${118+j*4}h${10+j*3}"/>`)}<path fill="#24555b" d="M400 54L344 81 301 82 235 124 283 133 254 146 197 161 220 186 139 205H400"/><path fill="#89a176" d="M400 43L289 79 231 123 305 100 400 88z"/><g stroke="#173c4b" fill="none" stroke-width="3">${rep(5,j=>`<path transform="translate(${142+j*23} ${39+j*j*3}) scale(${1-j*.12})" d="M-13 -3Q-6-5 0 2Q4-6 12-7"/>`)}</g><path fill="#143e44" d="M0 146L123 205H0Z"/>`
 ][i%3]}<rect width="100%" height="100%" filter="url(#n${i})" opacity=".19"/></svg>`
 }
-function go(n){level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
+function go(n){topic="";spanKey="";order="fit";level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
 function draw(){if(focusMode)setFocus(false);
 $('nav').innerHTML=['精读书架','外刊目录','生词本','阅读记录'].map((s,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})">${s}</button>`).join('')
-main.innerHTML=`<div class="flex spread"><div><em>${['READING ROOM','PUBLICATIONS','VOCABULARY','HISTORY'][page]}</em><h1>${['精读书架','外刊目录','生词本','阅读记录'][page]}</h1></div>${page<2?`<div class="flex filters">${page===0?`<select aria-label="按难度筛选" onchange="level=this.value;list()"><option value="">全部难度</option>${ranks.map((t,i)=>`<option value="${i}" ${level===String(i)?"selected":""}>${t}</option>`).join("")}</select>`:""}<input type=search placeholder="搜索文章、刊物或栏目" oninput="query=this.value.toLowerCase().trim();list()"></div>`:''}</div>${page<2&&updates.length?`<small style="margin-top:12px">最近同步　${stamp(updates.at(-1))} 北京时间　·　${daily.articles.length} 篇双语外刊　·　<button onclick="location.reload()">刷新</button></small>`:""}<div id="list"></div>`
+if(page===0){home();return}
+main.innerHTML=`<div class="flex spread"><div><em>${['READING ROOM','PUBLICATIONS','VOCABULARY','HISTORY'][page]}</em><h1>${['精读书架','外刊目录','生词本','阅读记录'][page]}</h1></div>${page<2?`<div class="flex filters">${page===0?`<select aria-label="按难度筛选" onchange="level=this.value;list()"><option value="">全部难度</option>${ranks.map((t,i)=>`<option value="${i}" ${level===String(i)?"selected":""}>${t}</option>`).join("")}</select>`:""}<input type=search placeholder="搜索文章、刊物或栏目" oninput="query=this.value.toLowerCase().trim();window.list()"></div>`:''}</div>${page<2&&updates.length?`<small style="margin-top:12px">最近同步　${stamp(updates.at(-1))} 北京时间　·　${daily.articles.length} 篇双语外刊　·　<button onclick="location.reload()">刷新</button></small>`:""}<div id="list"></div>`
 list()
 }
 function link(url,label){return `<a target="_blank" rel="noopener noreferrer" href="${E(url)}">${E(label)} ↗</a>`}
 function list(){
 let archives=['https://www.theatlantic.com/magazine/backissues/','https://archive.nationalgeographic.com/','https://www.economist.com/weeklyedition/archive'];let out=$('#list'),items=[...daily.articles.map((x,i)=>({...x,i:-1-i})).sort((a,b)=>b.date.localeCompare(a.date)),...all().map((x,i)=>({...x,i}))],match=x=>x.toLowerCase().includes(query),tabs=arr=>`<div class=tabs>${['',...new Set(arr)].map((s,i)=>`<button class="${filter===s?'on':''}" onclick="filter=this.dataset.f;list()" data-f="${E(s)}">${E(s||'全部')}</button>`).join('')}</div>`,none='<footer>暂无内容</footer>'
+if(page===0){shelf(items);return}
 if(page===1){
-out.innerHTML=`<div class=grid>${pubs.map(([m,z,u],i)=>`<button class=card onclick="filter=filter===pubs[${i}][0]?'':pubs[${i}][0];list()" style="${filter===m?'outline:2px solid #174f47':''}"><div class="flex pad"><div class="badge b${i}">${['A','N','E','G','S','N'][i]}</div><div><h3>${m}</h3>${z}</div></div></button>`).join('')}</div><div class="flex spread"><h2>${filter||'精选目录'}</h2>${filter?link(pubs.find(x=>x[0]===filter)[2],'官网期刊目录')+'　'+(daily.feeds[filter]?'更新于 '+stamp(daily.feeds[filter].date):link(archives[pubs.findIndex(x=>x[0]===filter)],'历史期号')):''}</div>${filter==='The Atlantic'?'<p>'+link('https://www.theatlantic.com/magazine/toc/2025/02/','2025 年 2 月刊')+'　'+link('https://www.theatlantic.com/magazine/toc/2025/01/','2025 年 1 月刊')+'</p>':''}<small>全球之声、每日科学与 NASA 每日同步 · 其他刊物为手选链接，部分需订阅</small><div class=list>${pubs.slice().sort((a,b)=>Number(!!daily.feeds[b[0]])-Number(!!daily.feeds[a[0]])).flatMap(([m,z,u,rows])=>rows.filter(r=>(!filter||filter===m)&&match(m+z+r.join(' '))).map(([c,t,url,d])=>`<a class=row href="${E(url)}" target=_blank rel=noreferrer><div><h3>${E(t)}</h3><small>${m}　·　${E(c)}　${E(d)}</small></div><span>原文 ↗</span></a>`)).join('')||none}</div>`;return}
+out.innerHTML=`<div class=grid>${pubs.map(([m,z,u],i)=>`<button class=card onclick="filter=filter===pubs[${i}][0]?'':pubs[${i}][0];list()" style="${filter===m?'outline:2px solid #174f47':''}"><div class="flex pad"><div class="badge b${i}">${m[0]}</div><div><h3>${m}</h3>${z}</div></div></button>`).join('')}</div><div class="flex spread"><h2>${filter||'精选目录'}</h2>${filter?link(pubs.find(x=>x[0]===filter)[2],'官网期刊目录')+'　'+(daily.feeds[filter]?'更新于 '+stamp(daily.feeds[filter].date):link(archives[pubs.findIndex(x=>x[0]===filter)],'历史期号')):''}</div>${filter==='The Atlantic'?'<p>'+link('https://www.theatlantic.com/magazine/toc/2025/02/','2025 年 2 月刊')+'　'+link('https://www.theatlantic.com/magazine/toc/2025/01/','2025 年 1 月刊')+'</p>':''}<small>${Object.keys(daily.feeds).length} 个栏目每日同步 · 其他刊物为手选链接，部分需订阅</small><div class=list>${pubs.slice().sort((a,b)=>Number(!!daily.feeds[b[0]])-Number(!!daily.feeds[a[0]])).flatMap(([m,z,u,rows])=>rows.filter(r=>(!filter||filter===m)&&match(m+z+r.join(' '))).map(([c,t,url,d])=>`<a class=row href="${E(url)}" target=_blank rel=noreferrer><div><h3>${E(t)}</h3><small>${m}　·　${E(c)}　${E(d)}</small></div><span>原文 ↗</span></a>`)).join('')||none}</div>`;return}
 if(page===2){
 let due=db.words.filter(x=>x.due<=Date.now())
 out.innerHTML=`<div class="flex spread" style="margin-top:24px"><span>已收藏 ${db.words.length} 项　·　待复习 ${due.length}</span><button class=primary onclick="begin()" ${db.words.length?'':'disabled'}>${due.length?'开始复习':'自由复习'}</button></div><div class=list>${db.words.map((x,i)=>`<div class=row><div><h3>${E(x.w)}</h3>${E(x.z)}<small>${E(get(x.id).t)} · ${x.due>Date.now()?new Date(x.due).toLocaleDateString():'待复习'}</small></div><span><button onclick="speak(db.words[${i}].w)">朗读</button>　<button onclick="read(${x.id})">原文</button>　<button onclick="db.words.splice(${i},1);save();list()">移除</button></span></div>`).join('')||'<footer>在精读文章中点击标注，或选中词句添加到生词本。</footer>'}</div>`;return}
 let rows=items.filter(x=>(page!==0||!level||difficulty(x).rank===Number(level))&&match(x.m+x.t+x.z+x.c+x.date)&&(!filter||x.c===filter))
 if(page===3)rows=rows.filter(x=>db.read[x.i]).sort((x,y)=>db.read[y.i].time-db.read[x.i].time)
 let prog=x=>Math.round((db.read[x.i]?.done.length||0)*100/x.p.length)
-out.innerHTML=(page===0?`<div class=grid>${rows.slice(0,3).map((x,ii)=>`<button class=card onclick="read(${x.i})">${art(ii)}<div class=pad><div class="flex spread tag"><span>${E(x.c)} · ${E(x.date)}</span><span>${badge(x)}</span></div><h3>${E(x.t)}</h3><small>${E(x.z)} · ${E(x.daily?x.m:x.by)}</small><div class="flex spread"><b>${db.read[x.i]?'继续阅读':'开始精读'}　→</b><span>${x.daily?x.p.length+" 段 · 机译":x.w.length+" 处标注"}</span></div></div></button>`).join('')}</div><div class="flex spread"><h2>文章列表</h2>${tabs(items.map(x=>x.c))}</div>`:'')+`<div class=list>${rows.sort((x,y)=>page===0?Number(y.i>=3)-Number(x.i>=3):0).map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.c)}</span><div><h3>${E(x.t)}</h3><small>${E(x.m)}　${E(x.date)} · ${badge(x)} · ${coverage(x)}</small></div><span>${prog(x)?prog(x)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||none}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
+out.innerHTML=`<div class=list>${rows.map(x=>`<button class=row onclick="read(${x.i})"><span class=tag>${E(x.c)}</span><div><h3>${E(x.t)}</h3><small>${E(x.m)}　${E(x.date)} · ${badge(x)} · ${coverage(x)}</small></div><span>${prog(x)?prog(x)+'%':db.read[x.i]?'继续':'未读'}　→</span></button>`).join('')||none}</div><footer>Folio　 /　阅读记录仅存于当前浏览器</footer>`
 }
 
 let audio,record,selected=''
@@ -170,6 +172,7 @@ applyTheme()
 
 
 /*STUDY*/
+/*HOME*/
 go(0)
 
 
@@ -186,5 +189,6 @@ function typography(){
  <label class=pref>段内行距<select onchange="formatChange('leading',+this.value)">${[1.55,1.78,2,2.2].map(x=>`<option value="${x}" ${(db.leading||1.78)===x?'selected':''}>${x} 倍</option>`).join('')}</select></label>
  <div class="pref"><button onclick="db.size=23;db.leading=1.78;db.parallel=false;formatChange('width','wide');dlg.close()">恢复默认</button><button class=primary onclick="dlg.close()">完成</button></div>`)
 }
+
 
 

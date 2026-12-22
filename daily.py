@@ -8,6 +8,12 @@ from bs4 import BeautifulSoup
 import ctranslate2 as ct, sentencepiece as sp
 
 sources=[
+ ('BBC Technology', 'bbc.co.uk', 'https://feeds.bbci.co.uk/news/technology/rss.xml', '科技'),
+ ('NPR Health', 'npr.org', 'https://feeds.npr.org/1128/rss.xml', '健康'),
+ ('Scientific American', 'scientificamerican.com', 'https://www.scientificamerican.com/platform/syndication/rss/', '科学'),
+ ('Guardian Education', 'theguardian.com', 'https://www.theguardian.com/education/rss', '教育'),
+ ('Guardian Business', 'theguardian.com', 'https://www.theguardian.com/business/rss', '商业'),
+
  ("Global Voices","globalvoices.org","https://globalvoices.org/feed/","国际"),
  ("ScienceDaily","sciencedaily.com","https://www.sciencedaily.com/rss/top/science.xml","科学"),
  ("NASA","nasa.gov","https://www.nasa.gov/feed/","太空")]
@@ -68,7 +74,9 @@ def run():
     if u.scheme!="https" or not u.hostname or not (u.hostname==host or u.hostname.endswith("."+host)):continue
     title=text(html.unescape(item.findtext("title","")))
     if not title:continue
-    date=parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
+    try:date=parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
+    except (ValueError,TypeError):continue
+    if any(r[2]==link for r in rows):continue
     rows.append([tag,title,link,date])
     if name=="Global Voices" and link not in seen:
      content=parse(item)
