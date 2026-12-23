@@ -125,11 +125,11 @@ function editClip(i){
  $('#draft').oninput=e=>{c.draft=e.target.value;$('#draftState').textContent=save()?'已保存 · '+(c.draft.match(/[a-z]+/gi)||[]).length+' 词':'保存失败，请复制草稿'}
 }
 function removeClip(i){if(confirm('删除摘录及对应仿写？')){db.clips.splice(i,1);save();notebook()}}
-function openSource(i){const c=db.clips[i];dlg.close();stopAudio();read(c.id);jumpPara(c.n)}
+function openSource(i){const c=db.clips[i];dlg.close();stopAudio();read(c.id,()=>jumpPara(c.n))}
 function notebook(){
  workshop('我的摘录',db.clips.length?`<button class=soft onclick="exportClips()">导出 Markdown</button>`+db.clips.map((c,i)=>`<article><small>${E(get(c.id).t)} · 第 ${c.n+1} 段</small><p lang=en>${E(c.s)}</p><p>${E(c.draft||'尚未仿写')}</p><div class=flex><button class=primary onclick="editClip(${i})">继续仿写</button><button onclick="openSource(${i})">返回原段</button></div></article>`).reverse().join(''):'<p>打开文章，点「写作佳句」或段落旁的「摘句」开始。</p>')
 }
 function exportClips(){
  const body=db.clips.map(c=>`## ${get(c.id).t} · 第 ${c.n+1} 段\n\n${get(c.id).url||'个人导入'}\n\n> ${c.s}\n\n${frameFor(c.s)[2]}\n\n仿写：${c.draft}`).join('\n\n')
- const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([body],{type:'text/markdown;charset=utf-8'}));link.download='Folio-写作摘录.md';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1500)
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([body],{type:'text/markdown;charset=utf-8'}));link.download='options-写作摘录.md';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1500)
 }

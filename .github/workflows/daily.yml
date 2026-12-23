@@ -1,4 +1,4 @@
-name: Folio Daily
+name: options daily
 on:
   schedule:
     - cron: '17 22 * * *'
@@ -33,7 +33,14 @@ jobs:
           path: en-zh.zip
           key: folio-argos-en-zh-19
       - run: pip install beautifulsoup4 ctranslate2 sentencepiece
-      - run: python -u daily.py
+      - run: python -u catalog.py
+        continue-on-error: true
+      - name: Refresh permitted articles and existing feeds
+        run: |
+          if ! python -u daily.py; then
+            echo "::warning::Keeping previous article archive"
+            git restore -- daily.json
+          fi
       - uses: actions/cache@v4
         with:
           path: .folio-model/*.gguf
@@ -43,7 +50,10 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = push ] && ! git diff --quiet HEAD^ HEAD -- brief_daily.py; then
             export CHECK_MODEL=true
           fi
-          python -u brief_daily.py
+          if ! python -u brief_daily.py; then
+            echo "::warning::New guides unavailable, keeping the last validated archive"
+            git restore -- daily.json briefs.json
+          fi
       - run: pip install 'spacy>=3.8.7,<3.9' 'https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
       - run: python syntax.py
       - run: node build.cjs
@@ -51,7 +61,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add daily.json briefs.json
+          git add daily.json briefs.json catalog.json issues.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public reading archive'
             git push origin HEAD:main

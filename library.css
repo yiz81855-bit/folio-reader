@@ -96,7 +96,7 @@ body:has(.issue) header .theme,body:has(.issue) header .primary{font-size:14px}
 }
 .night .journal .journalSearch input{background:transparent;color:inherit}.night .journalSearch input::placeholder{color:#b4c3be}.journal .pubChoices button:focus-visible{outline-offset:-2px}
 
-/* Folio / feature pages */
+/* options / feature pages */
 body:has(.reader) header>div{padding-top:10px}
 body:has(.reader) .brand{font-size:56px;padding-bottom:8px}
 body:has(.reader) .dateline{display:none}

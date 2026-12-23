@@ -9,14 +9,15 @@ for(let [m,z,u] of sources)if(daily.feeds[m])pubs.push([m,z,u,daily.feeds[m].row
 const updates=Object.values(daily.feeds).map(f=>f.date).sort()
 const lex={'according to':'根据，按照','in order to':'为了，表示目的','in terms of':'就……而言','as well as':'以及','rather than':'而非','in addition to':'除了……之外','as a result':'因此，结果','at least':'至少','for instance':'例如','for example':'例如','in the face of':'面对……','has been':'现在完成时，常与过去分词或表语连用','more than':'超过','less than':'不到，少于','even though':'即使，尽管','in contrast':'相比之下','in fact':'事实上','at the same time':'与此同时','in recent years':'近年来','in response to':'回应，针对','access to':'获得或使用……的机会','despite':'尽管，后接名词或动名词','however':'然而，表示转折','although':'虽然，引导让步从句','including':'包括','among':'在……之中','throughout':'贯穿，遍及','grassroots':'基层的，草根的','industry pressure':'行业压力','redemocratization':'重新民主化','infrastructure':'基础设施','legislation':'立法，法律法规','government policies':'政府政策','community':'社区，群体','impact':'影响','regulation':'规章，监管','evidence':'证据','international':'国际的','environmental':'环境的'}
 for(let x of daily.articles){
+ if(x.file)continue
  const raw=x.p.map(p=>p[0]).join('\n')
  x.w=Object.entries(lex).flatMap(([k,v])=>{let hit=raw.match(new RegExp('\\b'+k+'\\b','i'));return hit?[[hit[0],v]]:[]})
 }
 const get=n=>n<0?daily.articles[-1-n]:all()[n]
 const all=()=>[...seed,...db.imports],notify=s=>{$('#note').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#note').textContent='',2800)}
-function go(n){sectionKey="reading";pauseClock();fresh=false;topic="";spanKey="";order="fit";level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
-function draw(){masthead();if(focusMode)setFocus(false);
-$('nav').innerHTML=['精读书架','外刊目录','生词本','阅读记录'].map((s,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})">${s}</button>`).join('')
+function go(n){activeIssue=-1;catalogPage=0;sectionKey="reading";pauseClock();fresh=false;topic="";spanKey="";order="fit";level="";stopAudio();page=n;filter='';query='';scrollTo(0,0);draw()}
+function draw(){stopTraining();openToken++;masthead();if(focusMode)setFocus(false);
+$('nav').innerHTML=['今日杂志','外刊目录','生词本','阅读记录'].map((s,i)=>`<button class="${i===page?'on':''}" onclick="go(${i})">${s}</button>`).join('')
 if(page===0)home();else libraryPage()
 }
 function link(url,label){return `<a target="_blank" rel="noopener noreferrer" href="${E(url)}">${E(label)} ↗</a>`}
@@ -29,6 +30,7 @@ $("#list").innerHTML=page===1?pubIndex(match):page===2?wordLedger(match):reading
 let audio,record,selected='',audioIdx=-1,audioMode='',audioPaused=false
 function syncAudioUI(){
  const full=!!audio&&audioMode==='all'
+ if($('#dictate'))$('#dictate').textContent=full?(audioPaused?'继续':'暂停'):'听写'
  if($('#play')){$('#play').textContent=full?(audioPaused?'继续':'暂停'):'朗读';$('#play').classList.toggle('on',full)}
  document.querySelectorAll('.block').forEach(el=>el.classList.toggle('speaking',!!audio&&audioIdx===+el.id.slice(1)))
  document.querySelectorAll('.speakBtn').forEach(b=>{
@@ -97,9 +99,12 @@ function setRate(v){
  }
 }
 function modal(title,body){dlg.innerHTML=`<div class="flex spread dlgHead"><h2>${title}</h2><button aria-label="关闭" onclick="dlg.close()">✕</button></div>${body}`;dlg.showModal()}
-function read(n){pauseClock();
+async function read(n,after){
+ const token=++openToken
+ if(!await hydrate(n)||token!==openToken)return
+ stopTraining();pauseClock();
 stopAudio();id=n;a=get(id);selected='';record=db.read[id]??={time:0,done:[],pos:0,notes:[]};record.time=Date.now();save();scrollTo(0,0);reader()
-if(record.pos)$('#p'+record.pos)?.scrollIntoView()
+if(record.pos)$('#p'+record.pos)?.scrollIntoView();after?.()
 }
 function notes(){return [...record.notes,...a.w]}
 function marked(s){
@@ -157,18 +162,18 @@ function toggleParaZh(i){
 }
 document.addEventListener('pointerdown',e=>{if(!$('#paraMenu')?.contains(e.target)&&!e.target.closest?.('.paraDot'))hideParaMenu()})
 window.addEventListener('scroll',hideParaMenu,{passive:true})
-function reader(){selected="";hideParaMenu()
+function reader(){if(fade){fade=null;stopAudio()}selected="";hideParaMenu()
 if(!a?.p)return
 let bilingual=a.p.every(p=>p[1]),mode=bilingual?db.mode:0
 main.innerHTML=`<div data-font="${E(db.typeface||'book')}" class="reader ${db.width||'wide'} ${db.parallel&&mode===1?'parallel':''}" style="--size:${db.size||21}px;--leading:${db.leading||1.82}"><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回</button><small>${E(a.m)}　${E(a.date)}</small><button onclick="showRating()" class=ratingInfo>${badge(a)}</button></div><span class=issue aria-hidden=true></span><div class=articleIntro><div><h1>${E(a.t)}</h1><div class=subtitle>${E(a.z)}</div></div>${cover(a,"front")}</div><div class=byline>${E(a.by)}${a.daily?`<span class=source><span>${link(a.url,a.kind==="abstract"?"论文原文":"原文")}</span><span>${a.kind==="abstract"||a.m==="Our World in Data"?link(a.license,"CC BY 4.0"):link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}</span>${a.kind==="abstract"?"<span>研究摘要</span>":""}</span>`:""}</div>
-<div class=tools><div class=seg>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="formatChange('mode',${i})">${x}</button>`).join(''):''}</div><button id=play title="全文朗读" onclick="toggleFullPlay()">朗读</button><button onclick="typography()">排版</button><button class=focusBtn onclick="setFocus(!focusMode)">沉浸</button><button class=moreBtn aria-expanded=false aria-controls=readingDesk onclick="readerMore()">精读与写作</button><button class=theme onclick="swapTheme()"></button><small class=right id=readCount>${record.done.length}/${a.p.length}</small><i class=readmeter id=readMeter style="width:${100*record.done.length/a.p.length}%"></i><div class="studyStrip" id=readingDesk hidden><div class="worklinks" onclick="if(event.target.closest('button'))readerMore(false)"><button onclick="outline()">段落大意与逻辑</button><button onclick="sentences()">佳句仿写</button><button onclick="stance()">作者立场</button><button onclick="notebook()">我的摘录</button><button onclick="reflect()">复述笔记</button></div>${examBar()}<div class="extraPrefs"><button id=paraSwitch aria-pressed=false onclick="paragraphMode()">段落操作</button>${mode===1?`<button class="desktop ${db.parallel?'on':''}" onclick="formatChange('parallel',!db.parallel)">左右对照</button>`:''}<select class=rateSel aria-label=语速 onchange="setRate(+this.value)">${[.75,1,1.25,1.5].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">标注</button></div></div></div>
+<div class=tools><div class=seg>${bilingual?['英','双','中'].map((x,i)=>`<button class="${mode===i?'on':''}" onclick="formatChange('mode',${i})">${x}</button>`).join(''):''}</div><button id=play title="全文朗读" onclick="toggleFullPlay()">朗读</button><button class=fadeStart onclick="startFade()">渐隐</button><button class=focusBtn onclick="setFocus(!focusMode)">沉浸</button><button class=moreBtn aria-expanded=false aria-controls=readingDesk onclick="readerMore()">精读与写作</button><button class=theme onclick="swapTheme()"></button><small class=right id=readCount>${record.done.length}/${a.p.length}</small><i class=readmeter id=readMeter style="width:${100*record.done.length/a.p.length}%"></i><div class="studyStrip" id=readingDesk hidden><div class="worklinks" onclick="if(event.target.closest('button'))readerMore(false)"><button onclick="outline()">段落大意与逻辑</button><button onclick="sentences()">佳句仿写</button><button onclick="stance()">作者立场</button><button onclick="notebook()">我的摘录</button><button onclick="reflect()">复述笔记</button></div>${examBar()}<div class="extraPrefs"><button onclick="readerMore(false);typography()">排版</button><button id=paraSwitch aria-pressed=false onclick="paragraphMode()">段落操作</button>${mode===1?`<button class="desktop ${db.parallel?'on':''}" onclick="formatChange('parallel',!db.parallel)">左右对照</button>`:''}<select class=rateSel aria-label=语速 onchange="setRate(+this.value)">${[.75,1,1.25,1.5].map(x=>`<option value=${x} ${x===rate?'selected':''}>${x}×</option>`).join('')}</select><button onclick="addNote()" onmousedown="event.preventDefault()">标注</button></div></div></div>
 ${a.p.map(([en,zh],i)=>`<section id=p${i} class=block><button class=paraDot onclick="openParaMenu(event,${i})" aria-label="第 ${i+1} 段操作">⋯</button>${mode!==2?`<p class=en lang=en>${studyMarkup(en)}</p>`:''}${mode!==0?`<p class=zh>${E(zh)}</p>`:''}</section>`).join('')}
-<section class="endBar"><div class="flex endActions"><button class=soft onclick="train()">纯英文计时${record.lastWpm?` · ${record.lastWpm} WPM`:''}</button><button class=soft onclick="reflect()">读后复述</button><button class=soft onclick="startPractice()">阅读小测</button></div><button class=primary onclick="finishArticle()">读完本文</button></section><footer>${a.daily?"中文译文由 Folio 整理，含机器翻译，非原作者或出版方官方译文。<br>":""}${location.protocol==="file:"?"ECDICT":link("./ECDICT-LICENSE.txt","ECDICT")}　·　${a.daily?link(a.url,'原文链接'):a.url?link(a.url,'公版原文'):'个人导入'}</footer></div>`
-applyTheme();syncAudioUI();if(focusMode)setFocus(true)
+<section class="endBar"><div class="flex endActions"><button class=soft onclick="train()">纯英文计时${record.lastWpm?` · ${record.lastWpm} WPM`:''}</button><button class=soft onclick="reflect()">读后复述</button><button class=soft onclick="startPractice()">阅读小测</button></div><button class=primary onclick="finishArticle()">读完本文</button></section><footer>${a.daily?"中文译文由 options 整理，含机器翻译，非原作者或出版方官方译文。<br>":""}${location.protocol==="file:"?"ECDICT":link("./ECDICT-LICENSE.txt","ECDICT")}　·　${a.daily?link(a.url,'原文链接'):a.url?link(a.url,'公版原文'):'个人导入'}</footer></div>`
+applyTheme();syncAudioUI();if(focusMode)setFocus(true);bindReading()
 }
 document.addEventListener('selectionchange',()=>{let s=getSelection();if(s.rangeCount&&s.anchorNode?.parentElement?.closest('.en'))selected=s.toString().trim()})
 addEventListener('scroll',()=>{
- if(!$('.reader')||!a?.p)return
+ if(fade||!$('.reader')||!a?.p)return
  let pos=0,changed=false
  for(let el of document.querySelectorAll('.block')){
   const r=el.getBoundingClientRect(),k=+el.id.slice(1)
@@ -186,14 +191,14 @@ function done(i){record.done=record.done.includes(i)?record.done.filter(x=>x!==i
 function gloss(i){
 let [w,z]=notes()[i],idx=db.words.findIndex(x=>x.w===w&&x.id===id)
 modal('词句释义',`<h3>${E(w)}</h3><p>${E(z)}</p><div class=flex><button class=soft onclick="speak(notes()[${i}][0])">朗读</button><button class=primary id=fav>${idx<0?'收藏到生词本':'取消收藏'}</button></div>`)
-$('#fav').onclick=()=>{if(idx<0)db.words.unshift({w,z,id,due:0,level:0});else db.words.splice(idx,1);save();dlg.close();notify(idx<0?'已收藏':'已移除')}
+$('#fav').onclick=()=>{if(idx<0)db.words.unshift({w,z,id,due:0,level:0,created:Date.now()});else db.words.splice(idx,1);save();dlg.close();bindReading();notify(idx<0?'已收藏':'已移除')}
 }
 function addNote(){
 modal('划词标注',`<input id=word placeholder="选中或输入原文词句" value="${E(selected)}"><textarea id=meaning placeholder="中文释义或笔记"></textarea><button id=make class=primary>标注并收藏</button><p id=error></p>`)
 $('#make').onclick=()=>{let w=$('#word').value.trim(),z=$('#meaning').value.trim();if(!w||!z||!a.p.some(p=>p[0].includes(w)))return $('#error').textContent='请填写文中原句和释义，注意大小写。'
-record.notes.unshift([w,z]);let item=db.words.find(x=>x.w===w&&x.id===id);if(item)item.z=z;else db.words.unshift({w,z,id,due:0,level:0});save();dlg.close();selected='';stopAudio();reader()}
+record.notes.unshift([w,z]);let item=db.words.find(x=>x.w===w&&x.id===id);if(item)item.z=z;else db.words.unshift({w,z,id,due:0,level:0,created:Date.now()});save();dlg.close();selected='';stopAudio();reader()}
 }
-function begin(){queue=db.words.filter(x=>x.due<=Date.now());if(!queue.length)queue=db.words.slice();quiz()}
+function begin(){queue=db.words.filter(x=>x.due<=Date.now()).sort((a,b)=>stageOf(a)-stageOf(b)||eventsOf(b).length-eventsOf(a).length);if(!queue.length)queue=db.words.slice();quiz()}
 function quiz(){
 stopAudio()
 if(!queue.length){go(2);notify('本轮复习完成');return}
@@ -201,7 +206,7 @@ let x=queue[0]
 main.innerHTML=`<button onclick="go(2)">← 生词本</button><div class=review>本轮剩余 ${queue.length} 项<h3>${E(x.w)}</h3><button onclick="speak(queue[0].w)">▷ 朗读</button><div class=flex><button class=primary onclick="this.parentElement.hidden=true;this.remove();$('#answer').hidden=false">显示释义</button></div><div hidden id=answer>${E(x.z)}<div class=flex><button class=soft onclick="grade(false)">再认 · 10 分钟</button><button class=primary onclick="grade(true)">记住 · ${days(x)} 天</button></div></div></div>`
 }
 function days(x){return [1,3,7,14,30,60][Math.min(5,x.level)]}
-function grade(ok){let x=queue.shift();x.due=Date.now()+(ok?days(x)*86400000:600000);x.level=ok?x.level+1:0;save();quiz()}
+function grade(ok){let x=queue.shift();x.due=Date.now()+(ok?days(x)*86400000:600000);x.level=ok?x.level+1:0;x.stage=ok?Math.min(2,Math.ceil(x.level/3)):0;save();quiz()}
 function upload(){
 stopAudio()
 modal('导入文章',`<input type=file accept=".txt,.md" id=file><input id=title placeholder="文章标题"><div class="flex uploadMeta"><input id=pub placeholder="刊物或来源（选填）"><input id=cat placeholder="分类（选填）"></div><textarea rows=5 id=english placeholder="英文正文（段落之间空一行）"></textarea><textarea rows=4 id=chinese placeholder="中文译文（选填，段落数与英文一致）"></textarea><textarea rows=2 id=terms placeholder="自定义注释（选填，每行：英文词句 | 释义）"></textarea><p id=error class=errText></p><div class="flex spread dlgFoot"><small id=paraStat></small><div class=flex><button class=soft onclick="dlg.close()">取消</button><button class=primary id=submit>保存并阅读</button></div></div>`)
@@ -218,7 +223,7 @@ if(!t||!en.length)return err('请输入标题和英文原文。')
 if(zh.length&&zh.length!==en.length)return err(`英文 ${en.length} 段，中文 ${zh.length} 段，请核对分段空行。`)
 db.mode=zh.length?1:0;let w=val('#terms').split('\n').filter(s=>s.trim()).map(s=>s.split('|').map(x=>x.trim()))
 if(w.some(([x,y])=>!x||!y||!en.some(s=>s.includes(x))))return err('请检查标注格式及英文是否出现在原文中。')
-db.imports.push({t,c:val('#cat')||'导入',m:val('#pub')||'个人导入',date:'',z:'',by:'',p:en.map((s,i)=>[s,zh[i]||'']),w})
+db.imports.push({uid:crypto.randomUUID(),t,c:val('#cat')||'导入',m:val('#pub')||'个人导入',date:'',z:'',by:'',p:en.map((s,i)=>[s,zh[i]||'']),w})
 if(!save()){db.imports.pop();return err('存储空间不足')}
 dlg.close();go(0);read(all().length-1)
 }}
@@ -228,6 +233,7 @@ const ratings=new WeakMap()
 let level='',focusMode=false
 const segmenter=typeof Intl.Segmenter==='function'?new Intl.Segmenter('en',{granularity:'sentence'}):null
 function difficulty(x){
+ if(x.meta)return x.meta.d
  if(ratings.has(x.p))return ratings.get(x.p)
  let total=0,long=0,n=0,complex=0
  for(let [en] of x.p){
@@ -257,7 +263,7 @@ function showRating(){
 function applyTheme(){
  document.documentElement.classList.toggle('night',!!db.night)
  for(let b of document.querySelectorAll('.theme')){
-  b.innerHTML=db.night?'☀ 日间':'☾ 夜间'
+  b.innerHTML=db.night?'日间':'夜间'
   b.setAttribute('aria-pressed',String(!!db.night))
  }
 }
@@ -272,6 +278,7 @@ function setFocus(on){
  if(anchor&&top<150)scrollBy(0,anchor.getBoundingClientRect().top-Math.max(top,110-anchor.offsetHeight))
 }
 document.addEventListener('keydown',e=>{
+ if(fade&&!dlg.open){if(e.key==='Escape')exitFade();return}
  if(e.key==='Escape'&&focusMode&&!dlg.open&&tip.hidden){setFocus(false);return}
  if(dlg.open||e.metaKey||e.ctrlKey||e.altKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName))return
  if($('.reader')&&a?.p){

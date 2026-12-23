@@ -46,9 +46,14 @@ def analyze(s,retry=True):
 seed=json.loads(subprocess.check_output(['node','-e',"eval(require('fs').readFileSync('data.js','utf8')+';console.log(JSON.stringify(seed))')"],text=True,encoding='utf8'))
 articles=json.loads(Path('daily.json').read_text(encoding='utf8'))['articles']
 out={}
+forms={}
 for key,a in list(enumerate(seed))+[(-1-i,a) for i,a in enumerate(articles)]:
- out[key]=[[analyze(s) for s in doc.sents if s.text.strip()] for doc in nlp.pipe([p[0] for p in a['p']])]
+ docs=list(nlp.pipe([p[0] for p in a["p"]]))
+ forms[key]=[{len(doc.text[:t.idx].encode("utf-16-le"))//2:t.lemma_.lower() for t in doc if t.is_alpha} for doc in docs]
+ out[key]=[[analyze(s) for s in doc.sents if s.text.strip()] for doc in docs]
  assert all(out[key]) and len(out[key])==len(a['p'])
 print('Analyzed',sum(len(p) for a in out.values() for p in a),'sentences')
 Path('syntax.json').write_text(json.dumps(out,ensure_ascii=False),encoding='utf8')
 
+
+Path("forms.json").write_text(json.dumps(forms),encoding="utf8")

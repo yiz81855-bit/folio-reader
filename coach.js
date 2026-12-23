@@ -87,8 +87,8 @@ function dueQuestions(){
  }
  return sets
 }
-function reviewDue(n){
- dlg.close();read(n);startPractice()
+async function reviewDue(n){
+ dlg.close();await read(n);startPractice()
  if(!attempt.done)return
  const group=(dueQuestions()[n]||[]).filter(k=>paper[k])
  if(group.length)newRound(true,group)

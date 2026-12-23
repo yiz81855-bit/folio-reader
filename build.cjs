@@ -1,4 +1,4 @@
-const fs=require('fs'), r=f=>fs.readFileSync(f,'utf8')
+const fs=require('fs'), r=f=>fs.readFileSync(f,'utf8').replace(/^\uFEFF/,'')
 const feed=JSON.parse(r('daily.json'))
 for(const a of feed.articles){
  const permitted=a.kind==='abstract'
@@ -22,7 +22,10 @@ for(const x of [...feed.articles,...require('vm').runInNewContext(r('data.js')+'
  if(b.key!==require('crypto').createHash('sha256').update(JSON.stringify(x.p.map(p=>p[0]))).digest('hex')){throw Error('Outdated brief '+x.url)}
  if(b.rows.length!==x.p.length||b.rows.some(v=>!/[一-龥]/.test(v)))throw Error('Incomplete brief '+x.url)
 }
-const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'\n'+r('library.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('reflect.js')+'\n'+r('covers.js')+'\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+'const briefs='+JSON.stringify(briefs).replaceAll('<','\\u003c')+';'+r('workshop.js')+'\n'+r('library.js')+'\n'+r('home.js'))+"\n"+r('reading.js'))
+fs.mkdirSync('dist/text',{recursive:true})
+require('./editions.cjs')(feed,syntax,briefs,process.argv.includes('--local'))
+for(const f of ['Newsreader-LICENSE.txt','newsreader.woff2'])fs.copyFileSync(f,'dist/'+f)
+const s=r('index.html').replace('</style>',r('reading.css')+'\n'+r('home.css')+'\n'+r('library.css')+'\n'+r('options.css')+'</style>').replace('/*DATA*/',()=>r('data.js')+'\nconst daily='+JSON.stringify(feed).replaceAll('<','\\u003c')+';\n').replace('/*APP*/',()=>"const syntax="+JSON.stringify(syntax).replaceAll('<','\\u003c')+";\n"+r('app.js').replace('/*STUDY*/',()=> 'const exam='+r('exam.json')+';\n'+r('study.js')).replace('/*HOME*/',()=>'const manualQuestions='+JSON.stringify(bank)+';\n'+r('reflect.js')+'\n'+r('covers.js')+'\n'+r('coach.js')+'\n'+r('practice.js')+'\n'+r('guides.js')+'\n'+'const briefs='+JSON.stringify(briefs).replaceAll('<','\\u003c')+';'+r('workshop.js')+'\n'+r('library.js')+'\n'+r('home.js')+'\n'+r('magazine.js')+'\n'+r('encounters.js')+'\n'+r('fade.js'))+"\n"+r('reading.js'))
 new Function(s.split('<script>')[1].split('</script>')[0])
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',s)
@@ -37,4 +40,4 @@ for(const [k,v] of Object.entries(words)){
 }
 for(const k in shards)fs.writeFileSync('dist/words-'+k+'.json',JSON.stringify(shards[k]))
 fs.copyFileSync('ECDICT-LICENSE.txt','dist/ECDICT-LICENSE.txt')
-if(process.argv.includes('--local'))fs.writeFileSync('../../outputs/Folio.html',s.replace('</head>', '</head>').replace('<main>', '<center style="padding:8px;background:#e8ede8"><a href="https://yiz81855-bit.github.io/folio-reader/" target=_blank rel=noopener>本机快照 · 打开每日更新版 ↗</a></center><main>').replace('</script></html>',()=>'</script><script type="application/json" id="localDict">'+dict.replaceAll('<','\\u003c')+'</script><!-- '+r('ECDICT-LICENSE.txt')+' --></html>'))
+if(process.argv.includes('--local'))fs.writeFileSync('../../outputs/options.html',s.replace('</head>', '</head>').replace('<main>', '<center style="padding:8px;background:#e8ede8"><a href="https://yiz81855-bit.github.io/folio-reader/" target=_blank rel=noopener>本机快照 · 打开每日更新版 ↗</a></center><main>').replace('</script></html>',()=>'</script><script type="application/json" id="localDict">'+dict.replaceAll('<','\\u003c')+'</script><!-- '+r('ECDICT-LICENSE.txt')+' --></html>'))

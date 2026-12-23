@@ -28,5 +28,5 @@ function reflect(){
 }
 function reflectionList(){
  const entries=Object.entries(db.reflections).sort((a,b)=>b[1].time-a[1].time)
- workshop('阅读笔记',`<div class="flex"><button class=soft onclick="notebook()">我的佳句 · ${db.clips.length}</button><button class=soft onclick="progressReport()">练习报告</button></div>${entries.map(([i,n])=>`<article><h3>${E(get(+i).t)}</h3>${['主旨','依据','疑问'].map((t,k)=>n[k]?`<p><b>${t}</b>　${E(n[k])}</p>`:'').join('')}<button class=primary onclick="dlg.close();read(${+i});reflect()">继续整理</button>　<button onclick="dlg.close();read(${+i})">重读原文</button></article>`).join('')||'<p>在文章里点「读后复述」，记下你理解的主旨、依据和疑问。</p>'}`)
+ workshop('阅读笔记',`<div class="flex"><button class=soft onclick="notebook()">我的佳句 · ${db.clips.length}</button><button class=soft onclick="progressReport()">练习报告</button></div>${entries.map(([i,n])=>`<article><h3>${E(get(+i).t)}</h3>${['主旨','依据','疑问'].map((t,k)=>n[k]?`<p><b>${t}</b>　${E(n[k])}</p>`:'').join('')}<button class=primary onclick="dlg.close();read(${+i},reflect)">继续整理</button>　<button onclick="dlg.close();read(${+i})">重读原文</button></article>`).join('')||'<p>在文章里点「读后复述」，记下你理解的主旨、依据和疑问。</p>'}`)
 }

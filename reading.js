@@ -74,9 +74,9 @@ async function lookup(range,para){
  $('#annotate').onclick=()=>{hideTip();selected=raw;addNote()}
  if($('#structure'))$('#structure').onclick=()=>{hideTip();analyzeBlock(i,j)}
  if($('#keep'))$('#keep').onclick=()=>{
-  if(idx<0)db.words.unshift({w:raw,z:meaning,id,due:0,level:0})
+  if(idx<0)db.words.unshift({w:raw,z:meaning,id,due:0,level:0,created:Date.now()})
   else db.words.splice(idx,1)
-  save();hideTip();notify(idx<0?'已加入生词本':'已移除')
+  save();hideTip();bindReading();notify(idx<0?'已加入生词本':'已移除')
  }
 }
 let selectionTimer

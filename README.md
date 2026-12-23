@@ -1,8 +1,16 @@
-# Folio · 外刊精读
+# options · 外刊精读
 
-运行 node build.cjs 后，打开 dist/index.html 即可使用。个人导入、笔记和复习数据只写入当前浏览器。文件版和网页版本地记录各自独立。
+原站点及浏览器存储键 folio-v1 保持不变。导入文章、学习记录和个人偏好保存在本机，可从设置导出或恢复 JSON，恢复会替换本机数据。生词重逢按文章与段落记录，停留约 1.8 秒或点击标记后记一次。旧收藏没有日期时保留未知状态。已掌握词默认不显示虚线。跨文章例句按需回查，中文对应到段。
 
-GitHub Pages 使用 GitHub Actions 发布。每天 UTC 22:17 抓取三份 RSS，保留最近一次成功的目录。可在 Actions → Folio Daily → Run workflow 手动刷新。每次最多翻译 3 篇，筛选不到新稿时只更新目录。若运行失败，网站继续提供上次发布的版本。
+## 构建与发布
+
+使用 Node 22+、Python 3.12 和 curl。按 .github/workflows/daily.yml 安装 spaCy 和英文模型后运行 python syntax.py，再运行 node build.cjs 和 python -m http.server 8193 --directory dist，打开 http://localhost:8193/ 。线上版按需取回正文、词形、拆句和导读，请通过 HTTP 访问。IndexedDB 缓存内容寻址的公开文章包，禁用缓存时回退到网络。测试环境安装 Playwright 与 Edge 后运行 node optionsqa.cjs。
+
+GitHub Actions 每天北京时间 06:17 触发，可能延迟，也支持手动运行和推送到 main。catalog.py 读取 sources.tsv，按来源独立更新标题与原文链接，不抓取这些文章的正文。catalog.json 的 ok 表示最近一次获取状态，失败时保留上次有效结果与日期。daily.py、brief_daily.py、syntax.py 负责原有授权筛选、翻译、中文导读、拆句和词形。自动导读存在误读风险。模型只在构建时运行，凭据不打包。
+
+editions.cjs 在构建期按北京时间选取七篇，近期选中过的文章降权，周日侧重长文和人文，周五轮换专题。issues.json 的 ids 必须保留旧顺序，新文章只可追加。每期保存原始选文及生成时间，个人偏好仅改变显示顺序。若没有合适新文，可能会复选以往文章。只有确认更新时才发布新期。失败时保留最近成功版本。文章编号按来源 URL 的 SHA-256 前 20 位生成，旧学习记录仍以原位置查找。请勿删除或重排 daily.json 的旧文章。
+
+Newsreader 字体来自 Fontsource，许可见 Newsreader-LICENSE.txt。编辑插画由 covers.js 绘制。目录链接不表示享有翻译或转载权限。
 
 [Global Voices](https://globalvoices.org/about/global-voices-attribution-policy/) 原创稿按 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 署名，来源和作者见文章顶部。排除识别出的合作转载、图片、独立引用等，自动规则不能代替人工审核。英译中采用 Argos en-zh 1.9 模型和 CTranslate2，依据词表标注。机译可能有误。ScienceDaily 和 NASA 只链接原站。其余期刊为静态选编。
 
@@ -22,7 +30,7 @@ exam.json 依据 ECDICT 的 cet6 和 ky 标签提取，保留部分无歧义的�
 
 journals.py 从 Crossref 获取出版方提交的摘要，只接受明确标为正式发表版（vor）、已生效的 CC BY 4.0 条目。保留作者、期刊、日期、DOI、许可，去除结构化小标题、重新分段并加中文机译。正文以原文为准。授权说明 https://creativecommons.org/licenses/by/4.0/ 。标题及部分术语可经人工调整。
 
-每日按北京时间去重，优先添加 Global Voices 和研究摘要，共至多两篇。无合格新稿时依次尝试 reserve.json 中尚未使用的预译条目和较早的期刊记录。备用稿由原始期刊条目按上述标准预筛，保留原发表日期。added 为站内入库日期。严禁重排或删除 daily.json 的 articles，旧记录依赖数组位置。新刊物须核实许可、加入 journals.py 的 ISSN 列表并核对 DOI 前缀白名单。
+
 
 ### 外刊正文优先（取代上文的摘要补位策略）
 

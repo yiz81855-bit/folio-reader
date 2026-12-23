@@ -123,5 +123,5 @@ function showProof(i){
 }
 function reviewShelf(){
  const rows=Object.entries(db.practice).filter(([i,p])=>get(+i)&&p.group).sort((x,y)=>(y[1].last||0)-(x[1].last||0))
- workshop('阅读练习记录',rows.map(([i,p])=>`<article><h3>${E(get(+i).t)}</h3><small>${p.done?'本轮答对 '+(p.group.length-p.missed.length)+' / '+p.group.length:'答题中'}　·　待重练 ${p.missed.length} 题</small><button class=primary onclick="dlg.close();read(${+i});startPractice()">${p.done?'查看解析':'继续答题'}</button>${p.done&&p.missed.length?`　<button class=soft onclick="dlg.close();read(${+i});startPractice();newRound(true)">重练错题</button>`:''}</article>`).join('')||'<p>打开精读文章，选择「阅读理解」开始。</p>')
+ workshop('阅读练习记录',rows.map(([i,p])=>`<article><h3>${E(get(+i).t)}</h3><small>${p.done?'本轮答对 '+(p.group.length-p.missed.length)+' / '+p.group.length:'答题中'}　·　待重练 ${p.missed.length} 题</small><button class=primary onclick="dlg.close();read(${+i},startPractice)">${p.done?'查看解析':'继续答题'}</button>${p.done&&p.missed.length?`　<button class=soft onclick="dlg.close();read(${+i},()=>{startPractice();newRound(true)})">重练错题</button>`:''}</article>`).join('')||'<p>打开精读文章，选择「阅读理解」开始。</p>')
 }

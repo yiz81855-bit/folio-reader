@@ -1,7 +1,3 @@
-function masthead(){
- const today=new Date()
- $('header .dateline').innerHTML=`<time>${today.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</time><span>${today.toLocaleDateString('zh-CN',{weekday:'long'})}　/　外刊精读</span>`
-}
 function libraryPage(){
  const [title,caption,placeholder]=[
   [],['外刊目录','Publications','搜索标题、刊物或主题'],
@@ -10,43 +6,22 @@ function libraryPage(){
  ][page]
  main.innerHTML=`<section class="issue journal"><div class=journalHead>
  <h1>${title}<i lang=en>${caption}</i></h1>
- <label class=journalSearch><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden=true><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="${placeholder}" type=search placeholder="${placeholder}" value="${E(query)}" oninput="query=this.value.trim().toLowerCase();window.list()"></label></div>
+ <label class=journalSearch><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden=true><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input aria-label="${placeholder}" type=search placeholder="${placeholder}" value="${E(query)}" oninput="query=this.value.trim().toLowerCase();catalogPage=0;window.list()"></label></div>
  <div id=list></div></section>`
  list()
 }
 function emptyLibrary(message){
- return `<div class=emptyLibrary><p>${query?'没有找到匹配的内容':message}</p>${query?'<button onclick="query=\'\';libraryPage()">清除搜索</button>':'<button onclick="go(0)">前往精读书架 →</button>'}</div>`
-}
-function pubIndex(match){
- const archives=['https://www.theatlantic.com/magazine/backissues/','https://archive.nationalgeographic.com/','https://www.economist.com/weeklyedition/archive']
- const sel=pubs.findIndex(([m])=>m===filter)
- const choices=[['','全部刊物'],...pubs]
- const articles=pubs.flatMap(([m,z,u,rows])=>rows.filter(r=>(!filter||m===filter)&&match(m+z+r.join(' '))).map(([tag,t,url,d=''])=>({m,tag,t,url,d})))
- const dateKey=d=>/^\d{4}/.test(d)?d.replace(/ · /g,'-'):''
- articles.sort((a,b)=>dateKey(b.d).localeCompare(dateKey(a.d)))
- const links=sel<0?'':link(pubs[sel][2],'刊物主页')+(daily.feeds[filter]?`<span>更新于 ${stamp(daily.feeds[filter].date)}</span>`:link(archives[sel],'往期归档'))
- return `<div class=pubSpread><aside class=pubRail>
- <div class=pubChoices>${choices.map(([m,z],i)=>`<button aria-pressed="${m===filter}" onclick="choosePub(${i-1})"><span>${E(m||z)}</span>${m?`<small>${E(z)}</small>`:''}</button>`).join('')}</div>
- <select aria-label="选择刊物" onchange="choosePub(+this.value)">${choices.map(([m,z],i)=>`<option value="${i-1}" ${filter===m?'selected':''}>${E(m?m+' · '+z:z)}</option>`).join('')}</select></aside>
- <div class=pubResults><div class=journalBar><h2>${E(filter||'近期文章')} <i>${articles.length}</i></h2><div class=journalActions>${links}</div></div>
- ${filter==='The Atlantic'?'<div class=journalActions>'+link('https://www.theatlantic.com/magazine/toc/2025/02/','2025 年 2 月刊')+link('https://www.theatlantic.com/magazine/toc/2025/01/','2025 年 1 月刊')+'</div>':''}
- ${articles.map(x=>`<a class=pubEntry href="${E(x.url)}" rel="noopener noreferrer" target=_blank><div><div class=journalMeta><cite>${E(x.m)}</cite><span>${E(x.tag)}</span><span>${E(x.d)}</span></div><h3 lang=en>${E(x.t)}</h3></div><span class=outArrow aria-label="打开原文">↗</span></a>`).join('')||emptyLibrary('本刊暂无文章')}</div></div>`
-}
-function choosePub(i){
- filter=pubs[i]?.[0]||''
- const rail=$('.pubChoices'),old=rail.scrollTop
- list();$('.pubChoices').scrollTop=old
- if($('.pubSpread').getBoundingClientRect().top<0)$('.pubSpread').scrollIntoView()
+ return `<div class=emptyLibrary><p>${query?'没有找到匹配的内容':message}</p>${query?'<button onclick="query=\'\';libraryPage()">清除搜索</button>':'<button onclick="go(0)">前往今日杂志 →</button>'}</div>`
 }
 function filterLine(options){
  return `<div class=filterLine>${options.map(([k,name,n])=>`<button aria-pressed="${filter===k}" onclick="filter='${k}';list()">${name}<i>${n}</i></button>`).join('')}</div>`
 }
 function wordLedger(match){
  const now=Date.now(),due=db.words.filter(x=>x.due<=now).length
- const words=db.words.map((x,i)=>({x,i})).filter(({x})=>(!filter||x.due<=now)&&match(x.w+' '+x.z+' '+get(x.id).t)).reverse()
+ const words=arrangeWords(db.words.map((x,i)=>({x,i})).filter(({x})=>(!filter||x.due<=now)&&match(x.w+' '+x.z+' '+get(x.id).t)).reverse())
  return `<div class=journalBar>${filterLine([['','全部词句',db.words.length],['due','待复习',due]])}
- <div class=journalActions><button onclick="notebook()">摘录句库</button>${db.words.length?`<button class=reviewGo onclick="begin()">${due?'开始复习':'自由复习'} →</button>`:''}</div></div>
- ${words.map(({x,i})=>`<article class=wordEntry><div><h3 lang=en>${E(x.w)}</h3><small>${x.due<=now?'待复习':'下次复习 · '+new Date(x.due).toLocaleDateString('zh-CN')}</small></div><div><p>${E(x.z)}</p><button class=wordSource onclick="read(${x.id})">${E(get(x.id).t)} ↗</button></div>
+ <div class=journalActions><select aria-label="词汇排序" onchange="wordOrder=this.value;list()">${[['','默认排序'],['count','重逢次数'],['recent','最近遇见'],['stage','掌握程度']].map(([v,t])=>`<option value="${v}" ${wordOrder===v?"selected":""}>${t}</option>`).join('')}</select><button onclick="notebook()">摘录句库</button>${db.words.length?`<button class=reviewGo onclick="begin()">${due?'开始复习':'自由复习'} →</button>`:''}</div></div>
+ ${words.map(({x,i})=>`<article class=wordEntry><div><h3 lang=en><button onclick="timeline(${i})">${E(x.w)}</button></h3><button class=visitLink onclick="timeline(${i})">${stagesZh[stageOf(x)]} · 重逢 ${eventsOf(x).length} 次</button><br><small>${x.due<=now?'待复习':'下次复习 · '+new Date(x.due).toLocaleDateString('zh-CN')}</small></div><div><p>${E(x.z)}</p><button class=wordSource onclick="read(${x.id})">${E(get(x.id).t)} ↗</button></div>
  <div class=journalActions><button onclick="speak(db.words[${i}].w)">朗读</button><button onclick="read(${x.id})">原文</button><button class=removeWord onclick="removeWord(${i})">移除</button></div></article>`).join('')||emptyLibrary(filter?'今天的词句已复习完':'读文章时，选中词句即可收藏到这里。')}`
 }
 function removeWord(i){

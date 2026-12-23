@@ -42,3 +42,16 @@
 
 !library.js
 !library.css
+
+!options.css
+!magazine.js
+!encounters.js
+!fade.js
+!editions.cjs
+!issues.json
+!sources.tsv
+!catalog.json
+!catalog.py
+!newsreader.woff2
+!Newsreader-LICENSE.txt
+!optionsqa.cjs

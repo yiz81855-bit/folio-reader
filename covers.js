@@ -1,4 +1,4 @@
-// Folio edition prints. Original vector artwork, 640 × 320.
+// options edition prints. Original vector artwork, 640 × 320.
 const printCache=new Map()
 function editionPrint(index){
  if(printCache.has(index))return printCache.get(index)
@@ -8,7 +8,7 @@ function editionPrint(index){
  [rose,red,plum],[rose,red,ink],[mint,teal,blue],[gold,teal,ink],[mint,teal,ink],
  [ivory,gold,teal],[red,plum,night],[blue,night,red],[mint,blue,ink],[rose,teal,ink],
  [gold,teal,ink],[red,gold,night],[mint,teal,plum],[blue,night,red]]
- const [sky,b,c]=palettes[index]
+ const [sky,b,c]=palettes[index]||[ivory,red,teal]
  const rep=(n,fn)=>Array.from({length:n},(_,j)=>fn(j)).join('')
  const path=(d,f,s='none',w=1)=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`
  const line=(d,s,w=2)=>path(d,'none',s,w)
@@ -54,6 +54,17 @@ function editionPrint(index){
  ()=>circle(325,146,111,gold)+place(188,172,-5,1.12,bust(plum))+group('translate(640 0) scale(-1 1)',place(187,167,-6,1.11,bust(teal)))+circle(322,115,49,ivory)+circle(307,105,4,ink)+circle(337,105,4,ink)+line('M299 124Q321 153 345 124',ink,4),
  ()=>stars+circle(318,158,127,rose)+place(280,156,0,1.22,bust(night))+rep(6,i=>line(`M${125+i*9} ${72+i*26}H${275-i*8}l42 38`,mint,3)+circle(125+i*9,72+i*26,6,gold))+star(389,118,2.3,ivory)+star(458,172,1.1,gold)
  ]
+ art[19]=()=>rect(0,0,640,320,'#d8cfb8')+
+  rep(10,i=>rect(i*72,0,2,320,'#c0b8a7'))+
+  path('M0 0H640V44L0 232Z','#284744')+
+  rep(5,i=>place(48+i*142,103-i*13,-10,1,
+   rect(-65,-60,135,280,'#ede6d3')+rect(-51,-46,106,118,'#abbcb5')+
+   place(0,0,0,.42,bust('#31534f'))+rep(8,j=>rect(-51,88+j*12,90-(j%3)*12,3,'#b4ab95'))))+
+  place(321,138,9,1.1,rect(-95,-114,203,300,'#172d2a')+rect(-103,-120,202,300,'#faf0d9')+
+   rect(-90,-108,176,181,'#b55037')+circle(0,-20,70,'#e7b061')+place(-2,-5,0,.72,bust('#162f30')+
+   path('M45 -61Q-35 -118 -37 -19Q-12 39 -41 103L-111 104Q-70 37 -89 -12Q-72 -127 45 -61','#193434'))+
+   rep(4,j=>rect(-88,90+j*12,156-j*14,4,'#b4ab95')))+
+  path('M0 278L640 192V320H0Z','#183631')+path('M0 275L640 189V195L0 281Z','#42675c')
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">${rect(0,0,640,320,sky)}${art[index]()}</svg>`
  const uri='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
  printCache.set(index,uri)
@@ -83,6 +94,8 @@ const printUrls=[
 function coverIndex(x){
  const idx=printUrls.indexOf(x.url)
  if(idx>=0&&idx<19)return idx
+ if(/hiring/i.test(x.t))return 19
+ if(/motherhood|marriage/i.test(x.t))return 6
  if(/walking|caribbean/i.test(x.t))return 14
  if(/wealth|laws?|paralegal/i.test(x.t))return 9
  if(/species/i.test(x.t))return 15
@@ -95,6 +108,6 @@ function coverIndex(x){
  return ({'人文文化':11,'心理行为':12,'经济商业':9,'科技创新':2,'自然环境':14,'医学健康':15,'社会议题':7})[x.subject||x.c]??Array.from(x.t).reduce((n,c)=>(n*31+c.charCodeAt(0))%19,0)
 }
 function cover(x,size){
- const i=coverIndex(x)
+ const i=coverIndex(x);if(i==null)return ""
  return `<span class="folioPrint print${i} ${size}" aria-hidden="true"><img alt="" src="${editionPrint(i)}" ${size==='mini'?'loading="lazy"':''}></span>`
 }

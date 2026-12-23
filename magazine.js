@@ -1,0 +1,137 @@
+let activeIssue=-1,openToken=0,catalogPage=0
+const loading=new Map(),issues=daily.issues
+const cnDate=(d=Date.now())=>new Date(+d+28800000).toISOString().slice(0,10)
+seed.forEach((x,i)=>{x.uid='classic-'+i;x.forms=daily.seedForms[i]})
+for(const x of db.imports)x.uid??=crypto.randomUUID()
+db.prefs??={topics:[],levels:[],pubs:[]}
+const issueNow=()=>issues.at(activeIssue)
+async function hydrate(n){
+ const x=get(n)
+ if(!x)return false
+ if(Array.isArray(x.p))return true
+ if(!loading.has(n))loading.set(n,articlePacket(x.file).then(pack=>{
+ if(!Array.isArray(pack.p)||pack.p.length!==x.p.length)throw Error()
+ Object.assign(x,{p:pack.p,forms:pack.forms})
+ syntax[n]=pack.syntax;briefs[x.url]=pack.brief
+ return true
+ }).catch(()=>{notify('文章加载失败，请检查网络后重试');return false}).finally(()=>loading.delete(n)))
+ return loading.get(n)
+}
+function masthead(){
+ const x=issueNow(),num=issues.indexOf(x)+1
+ $('header .dateline').innerHTML=`<time>${new Date(x.date+'T12:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})}</time><span>Vol. ${+x.date.slice(0,4)-Number(issues[0].date.slice(0,4))+1}　No. ${String(num).padStart(3,'0')}</span>`
+}
+function issuePicks(items){
+ const weight=x=>(db.prefs.topics.includes(x.subject)?4:0)+(db.prefs.levels.includes(String(x.d.rank))?2:0)
+ return issueNow().ids.map(uid=>items.find(x=>x.uid===uid)).filter(Boolean).sort((a,b)=>weight(b)-weight(a))
+}
+function magazine(picks){
+ const x=issueNow()
+ const story=(v,i)=>`<button class="pick ${i===0?'firstStory':i<3?'secondStory':'smallStory'}" onclick="read(${v.i})">
+ ${i<3?cover(v,'plate'):''}<div class=story>
+ <div class=kicker>${E(v.subject)}　·　<cite>${E(v.m)}</cite></div>
+ <h3 lang=en>${E(v.t)}</h3><div class=sub>${E(v.z)}</div>
+ <small>${ranks[v.d.rank]}　·　约 ${Math.max(1,Math.ceil(v.d.total/120))} 分钟</small></div></button>`
+ return `<h1 class=issue>${x.date} · ${E(x.label)}</h1><section class=spreadBook>
+ <div class=folioLine><em>${E(x.label)}</em><time>${x.date!==cnDate()?'存档 · ':''}${stamp(x.created)} 北京时间</time><button onclick="archive()">往期杂志 ↗</button></div>
+ <div class=coverStory>${story(picks[0],0)}<aside>${picks.slice(1,3).map((v,i)=>story(v,i+1)).join('')}</aside></div>
+ <div class=storyIndex>${picks.slice(3).map((v,i)=>story(v,i+3)).join('')}</div></section>`
+}
+function archive(){
+ modal('往期杂志',`<div class=filtersBox><input type=month id=month aria-label="月份"><input type=date id=day aria-label="日期"><input type=number min=1 id=number placeholder="期号"></div><div id=issues></div>`)
+ function show(){
+ $('#issues').innerHTML=issues.map((v,i)=>($('#month').value&&!v.date.startsWith($('#month').value)||$('#day').value&&v.date!==$('#day').value||$('#number').value&&i+1!==+$('#number').value)?'':`<button class=issueRow onclick="dlg.close();activeIssue=${i};draw();scrollTo(0,0)">No. ${i+1}　${v.date}　${E(v.label)}<br>${E(daily.articles.find(y=>y.uid===v.ids[0]).t)}</button>`).reverse().join('')||'没有符合条件的期刊'
+ }
+ dlg.oninput=()=>{if($("#issues"))show()};dlg.addEventListener('close',()=>dlg.oninput=null,{once:true});show()
+}
+function settings(){
+ const boxes=(k,values)=>values.map(([v,label])=>`<label><input type=checkbox name=${k} value="${E(v)}" ${db.prefs[k].includes(v)?'checked':''}> ${E(label)}</label>`).join('')
+ const areas=[...new Set(daily.articles.filter(x=>x.kind==='feature').map((x,i)=>x.meta?.subject||assess(x).subject))]
+ modal('设置',`<div class=preferences><h3>优先阅读</h3><div>${boxes('topics',areas.map(x=>[x,x]))}</div><h3>难度</h3><div>${boxes('levels',ranks.map((t,i)=>[String(i),t]))}</div>
+ <h3>词汇重逢</h3><div><label><input id=showMarks type=checkbox ${db.hideSeen?'':'checked'}> 显示重逢标记</label><label><input type=checkbox id=masterMarks ${db.showMaster?'checked':''}> 标记已掌握</label></div>
+ <h3>文章与学习数据</h3><div><button onclick="dlg.close();upload()">导入文章</button><button onclick="backup()">导出备份</button><button onclick="document.getElementById('restoreFile').click()">恢复备份</button><input hidden type=file id=restoreFile accept=".json"></div><p id=restoreStatus></p><button class=primary id=applySettings>保存设置</button></div>`)
+ $('#restoreFile').onchange=restoreBackup
+ $('#applySettings').onclick=()=>{
+ for(const k of ['topics','levels'])db.prefs[k]=Array.from(dlg.querySelectorAll('input[name='+k+']:checked'),c=>c.value)
+ db.hideSeen=!$('#showMarks').checked;db.showMaster=$('#masterMarks').checked
+ save();dlg.close()
+ if($('.reader'))bindReading();else if(page===0&&$('.spreadBook'))home()
+ }
+}
+function backup(){
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,db})],{type:'application/json'}))
+ link.download='options-'+cnDate()+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+}
+async function restoreBackup(e){
+ if(!e.target.files.length)return
+ try{
+ const pack=JSON.parse(await e.target.files[0].text(),(k,v)=>{if(['__proto__','constructor','prototype'].includes(k))throw Error();return v})
+ const x=pack.db
+ if(pack.version!==1||!Array.isArray(x.imports)||!x.imports.every(t=>Array.isArray(t.p)&&t.p.length&&t.p.every(y=>Array.isArray(y)&&typeof y[0]==='string')&&Array.isArray(t.w)&&t.w.every(y=>y[0]))||!x.read||!Array.isArray(x.words)||!x.words.every(w=>Number.isInteger(w.id)&&typeof w.w==='string'&&w.w)||!Object.keys(x.read).every(k=>Number.isInteger(+k)&&Array.isArray(x.read[k].done)))throw Error()
+ const validId=v=>Number.isInteger(v)&&v>=-daily.articles.length&&v<seed.length+x.imports.length
+ if(x.words.some(w=>!validId(w.id)||!Number.isFinite(w.due)||!Number.isInteger(w.level))||x.imports.some(y=>y.url||y.meta||y.file||y.daily)||x.clips?.some(c=>!validId(c.id)||!Number.isInteger(c.n))||Object.keys(x.read).some(k=>!validId(+k))||x.width&&!['compact','wide','fluid'].includes(x.width)||x.size&&!Number.isFinite(+x.size)||x.leading&&!Number.isFinite(+x.leading))throw Error()
+ if(x.prefs&&['levels','topics','pubs'].some(k=>!Array.isArray(x.prefs[k]))||x.words.some(w=>Object.values(w.visits||{}).some(v=>!validId(v.id)||!Number.isInteger(v.i)))||x.read&&Object.values(x.read).some(v=>!Array.isArray(v.notes)||v.notes.some(n=>!Array.isArray(n)||!n[0])))throw Error()
+ if(!confirm('将用所选备份替换本机学习数据。确定恢复？'))return
+ localStorage.setItem(key,JSON.stringify(x));location.reload()
+ }catch{$('#restoreStatus').textContent='备份格式无效或空间不足，未恢复。'}
+}
+const cat={area:'',rank:'',length:'',since:'',type:'',favorites:''}
+function pubIndex(match){
+ const rows=[],seen=new Set(),names=new Set(),areas=new Set()
+ function add(m,tag,t,url,d,type,i=null,stats=null){
+ names.add(m);areas.add(tag)
+ const key=t.toLowerCase().replace(/[^a-z0-9]/g,'')
+ if(seen.has(url)||seen.has(key)||d>cnDate()&&/^\d{4}-/.test(d))return
+ seen.add(url);seen.add(key)
+ if(filter&&m!==filter||cat.area&&tag!==cat.area||cat.type&&type!==cat.type||cat.favorites&&!db.prefs.pubs.includes(m)||cat.rank&&String(stats?.d.rank)!==cat.rank||cat.length&&stats?.band!==cat.length||cat.since&&(!/^\d{4}-/.test(d)||d<cnDate(Date.now()-Number(cat.since)*86400000))||!match([m,tag,t,d,i!=null?get(i).z:''].join(' ')))return
+ rows.push({m,tag,t,url,d,type,i,stats})
+ }
+ daily.articles.forEach((x,j)=>{let stats=x.meta||assess({...x,i:-1-j});add(x.m,x.kind==='abstract'?'研究论文':stats.subject,x.t,x.url,x.date,x.kind==='abstract'?'研究摘要':'全文精读',-1-j,stats)})
+ for(let [m,z,u,arr] of pubs)for(let [tag,t,url,d=''] of arr)add(m,tag,t,url,d.replace(' · ','-'),'原文链接')
+ for(const [m,v] of Object.entries(daily.catalog))for(let [tag,t,url,d] of v.rows||[])add(m,tag,t,url,d,'原文链接')
+ rows.sort((x,y)=>Number(x.tag==='研究期刊')-Number(y.tag==='研究期刊')||y.d.localeCompare(x.d)||Number(y.i!=null)-Number(x.i!=null))
+ const sel=(k,label,values)=>`<select aria-label="${label}" onchange="catalogPage=0;${k==='pub'?'filter':'cat.'+k}=this.value;list()"><option value="">${label}</option>${values.map(x=>{const [v,l]=Array.isArray(x)?x:[x,x];return `<option value="${E(v)}" ${(k==='pub'?filter:cat[k])===v?'selected':''}>${E(l)}</option>`}).join('')}</select>`
+ const fav=db.prefs.pubs.includes(filter)
+ const stampDate=daily.catalog[filter]?.date||daily.feeds[filter]?.date
+ const pub=pubs.find(x=>x[0]===filter)
+ const pages=Math.ceil(rows.length/20)
+ catalogPage=Math.max(0,Math.min(catalogPage,pages-1))
+ return `<div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
+ <div class=journalBar><h2>${E(filter||'近期文章')} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>更新于 '+stamp(stampDate)+'</small>':''}`:''}</div></div>
+ ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i})"`
+ return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.type} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章</p>'}
+ ${pages>1?`<div class=journalBar><button onclick="flipCat(-1)" ${!catalogPage?'disabled':''}>上一页</button>${catalogPage+1} / ${pages}<button onclick="flipCat(1)" ${catalogPage===pages-1?'disabled':''}>下一页</button></div>`:''}`
+}
+function togglePub(){let v=db.prefs.pubs;db.prefs.pubs=v.includes(filter)?v.filter(x=>x!==filter):v.concat(filter);save();list()}
+function flipCat(d){catalogPage+=d;list();$('.filtersBox').scrollIntoView()}
+
+// Only public article packets go here. Personal events use compact source references in the existing backup.
+let packetStore
+function storeReady(){
+ if(!packetStore)packetStore=new Promise(resolve=>{
+ const req=indexedDB.open('options-public-text',1)
+ req.onupgradeneeded=()=>req.result.createObjectStore('packets')
+ req.onsuccess=()=>resolve(req.result)
+ req.onerror=req.onblocked=()=>resolve(null)
+ })
+ return packetStore
+}
+async function articlePacket(file){
+ let conn
+ try{
+ conn=await storeReady()
+ if(conn){
+ const cached=await new Promise((ok,fail)=>{
+ const req=conn.transaction('packets').objectStore('packets').get(file)
+ req.onsuccess=()=>ok(req.result);req.onerror=fail
+ })
+ if(cached?.p&&cached?.syntax)return cached
+ }
+ }catch{}
+ const res=await fetch(file)
+ if(!res.ok)throw Error()
+ const body=await res.json()
+ try{conn?.transaction('packets','readwrite').objectStore('packets').put(body,file)}catch{}
+ return body
+}

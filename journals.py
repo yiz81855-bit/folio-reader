@@ -12,7 +12,7 @@ def today():
 def records(issn,offset=0):
  params=dict(filter='type:journal-article,has-abstract:true,license.url:https://creativecommons.org/licenses/by/4.0',sort='published',order='desc',rows=24,offset=offset,select='DOI,title,abstract,author,license,published,container-title,ISSN,update-to')
  url='https://api.crossref.org/journals/'+issn+'/works?'+urlencode(params)
- raw=subprocess.check_output(['curl','-fsSL','--max-time','24','-A','FolioReader/1.0 (https://github.com/yiz81855-bit/folio-reader)',url])
+ raw=subprocess.check_output(['curl','-fsSL','--max-time','24','-A','optionsReader/1.0 (https://github.com/yiz81855-bit/folio-reader)',url])
  return json.loads(raw)['message']['items']
 def clean(x):
  return ' '.join(html.unescape(x).replace('\u200b','').split())

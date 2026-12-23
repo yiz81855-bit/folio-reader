@@ -1,0 +1,108 @@
+@font-face{font-family:Newsreader;src:url(newsreader.woff2) format("woff2");font-weight:600;font-display:swap}
+body{--accent:#993f2d;--rule:#243830;--paper:#fbfaf6}
+.night body{--accent:#eda186;--rule:#abbab3;--paper:#161c20}
+body:has(.issue) .brand{font:600 clamp(68px,8vw,108px)/.98 Newsreader,Georgia,serif;letter-spacing:-.065em;color:var(--ink);padding:6px 12px 2px}
+body:has(.issue) header .theme{margin-right:72px;font-size:14px}
+body:has(.issue) header .primary{font-size:15px}
+body:has(.issue) nav button{font-size:16px}
+body:has(.reader) .brand{font-size:56px}
+body:has(.issue) nav{border-top:1.6px solid var(--rule)}
+button,input,select,textarea,dialog,.reader .tools button,.soft,.primary,.review,.folioPrint,.audioBar,.route,.reader .tools .seg{border-radius:1px;box-shadow:none}
+.spreadBook{margin-bottom:25px}
+.folioLine,.journalBar,.fadeNav,.filtersBox,.preferences>div{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.folioLine{padding:15px 0 18px;font-size:14px}
+.folioLine em{font:italic 19px Georgia,serif;color:var(--accent)}
+.folioLine time{color:var(--muted);font-size:13px}
+.folioLine button{margin-left:auto}
+.coverStory{display:grid;grid-template-columns:1.92fr 1fr;gap:30px}
+.coverStory aside{border-left:1px solid var(--line);padding-left:28px;display:grid;gap:22px}
+.spreadBook .pick{display:block;text-align:left;width:100%;padding:0;margin:0;border:0;background:none;min-width:0;align-self:start}
+.spreadBook .plate{width:100%;aspect-ratio:2.02;display:block}
+.spreadBook .story{padding:16px 0 0}
+.spreadBook .kicker{font:15px/1.45 var(--sans);color:var(--accent);letter-spacing:.035em}
+.spreadBook cite{font:italic 17px Georgia,serif;color:inherit;letter-spacing:0}
+.spreadBook .pick h3{font:600 clamp(21px,2.1vw,30px)/1.12 Newsreader,Georgia,serif;text-wrap:pretty;letter-spacing:-.02em;margin:10px 0}
+.spreadBook .firstStory h3{font-size:clamp(37px,3.75vw,57px);line-height:1.04;margin:14px 0 8px}
+.spreadBook .pick:hover h3,.filtersBox button:hover,.quoteRow:hover b,.timeline h2 button,.visitLink,.issueRow:hover{color:var(--accent)}
+.spreadBook .sub{font:17px/1.65 var(--sans);color:inherit;opacity:.86}
+.spreadBook .firstStory .sub{font:21px/1.65 'Songti SC',SimSun,serif}
+.spreadBook .pick small{font-size:14px;display:block;margin-top:10px}
+.spreadBook .secondStory+.secondStory{border-top:1px solid var(--line);padding-top:20px}
+.storyIndex{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);padding-top:25px;gap:24px;margin-top:28px}
+.storyIndex .pick:not(:first-child){padding-left:18px;border-left:1px solid var(--line)}
+.storyIndex .pick .story{padding-top:0}
+.storyIndex .pick h3{font-size:23px}
+.issueRow,.quoteRow,.pubEntry{display:block;width:100%;border-bottom:1px solid var(--line);padding:18px 0;text-align:left;line-height:1.7}
+.pubEntry{display:flex}
+.quoteRow small,.quoteRow b{display:block}
+.quoteRow p{font:20px/1.55 Georgia,serif}
+.timeline h2 button,.wordEntry .visitLink{font:14px var(--sans)}
+.wordEntry h3 button{font:inherit;text-align:left;padding:0}
+.filtersBox,.preferences>div{padding:15px 0;border-bottom:1px solid var(--line);margin:10px 0 20px}
+.filtersBox select,.filtersBox input,.journalActions select{min-width:0;max-width:100%;padding:8px 5px;color:inherit;font-size:15px}
+.filtersBox select{max-width:220px}
+.preferences input[type=checkbox]{display:inline;width:auto;margin:0;accent-color:var(--ink)}
+.preferences [hidden]{display:none}
+.preferences label{font-size:15px;padding:3px 0}
+.moreList{margin:22px auto;display:block;color:var(--accent)}
+.again{text-decoration:underline dashed #335f52 1.5px;text-underline-offset:.23em;cursor:pointer}
+.night .again{text-decoration-color:#99cbb8}
+.reader.training .tools>:not(.fadePanel,.readmeter){display:none}
+.reader.training .tools .fadePanel{width:100%;display:grid;gap:4px}
+.fadeNav{gap:6px}
+.fadeNav input{accent-color:var(--accent);height:24px;min-width:50px;flex:1;padding:0;border:0}
+.reader .fadeNav button{font-size:14px}
+.fadeNav strong,.fadeNav [aria-pressed=true]{color:var(--accent)}
+.reader.training:not(.translated) .zh{display:none}
+.reader.training.parallel .block:has(.en+.zh){display:block}
+.reader.training .en+.zh{border:0;padding:0;margin-top:10px}
+.reader.training .en .gap{color:transparent!important;background:none!important;text-decoration:none;border-bottom:1px solid var(--rule);cursor:pointer}
+.revealed{color:var(--accent);cursor:pointer}
+.reader.training #p0 .en:first-letter{color:inherit;font-size:inherit}
+@media(max-width:980px){
+ .storyIndex{grid-template-columns:1fr 1fr}
+ .storyIndex .pick:nth-child(odd){border:none;padding-left:0}
+ .coverStory{gap:17px;grid-template-columns:1.45fr 1fr}
+ .coverStory aside{padding-left:17px}
+}
+@media(max-width:700px){
+ body:has(.issue) .brand{font-size:53px;padding:4px 0}
+ body:has(.reader) .brand{font-size:44px}
+ body:has(.issue) header .theme{margin-right:12px}
+ body:has(.issue) nav button{font-size:14px;letter-spacing:0}
+ .folioLine{gap:6px;padding:11px 0;font-size:13px}
+ .folioLine em{font-size:16px}
+ .folioLine time{font-size:11px}
+ .coverStory,.coverStory aside{display:block;border:none;padding:0}
+ .coverStory aside .pick,.storyIndex .pick{padding-top:18px;margin-top:20px;border-top:1px solid var(--line)}
+ .spreadBook .firstStory h3{font-size:34px;line-height:1.08}
+ .spreadBook .firstStory .sub{font-size:18px}
+ .spreadBook .secondStory .plate{float:right;width:31%;aspect-ratio:1.14;margin:0 0 9px 14px}
+ .spreadBook .secondStory .story{padding:0}
+ .storyIndex{display:block;padding:0;border:0;margin:0}
+ .storyIndex .pick:nth-child(n){padding:17px 0 0;border:0;border-top:1px solid var(--line)}
+ .filtersBox{gap:7px}
+ .filtersBox select{max-width:48%;flex:auto}
+ .reader .fadeNav button{padding:4px;font-size:13px}
+ .fadeNav{gap:2px}
+ .fadeNav strong{font-size:13px}
+ .reader.training .tools{padding-top:3px}
+ .reader.training .fadeNav small{display:none}
+}
+@media(max-width:370px){.folioLine time{order:3;width:100%}.reader .fadeNav button{font-size:12px;padding:4px 3px}}
+
+
+.spreadBook .pick{grid-column:auto;grid-row:auto}
+.spreadBook .kicker{display:block}
+.spreadBook .firstStory .plate{aspect-ratio:1.85}
+@media(min-width:701px){
+ .spreadBook .secondStory .plate{aspect-ratio:2.65}
+ .spreadBook .secondStory h3{font-size:clamp(20px,1.9vw,27px)}
+ .coverStory aside{align-content:start}
+ .spreadBook .secondStory .sub{font-size:15px}
+ .spreadBook .secondStory .story{padding-top:10px}
+}
+.reader.training .block{scroll-margin-top:170px}
+.reader.training .tools>.fadePanel{display:grid}
+.preferences h3{margin:16px 0 0}
+.night .preferences select,.night .filtersBox select,.night .journalActions select{background:var(--paper);color:inherit}

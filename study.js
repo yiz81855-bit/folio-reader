@@ -441,6 +441,7 @@ function flags(w){const k=lemma(w);return Object.hasOwn(exam,k)?exam[k]:0}
 function labels(w){let bits=flags(w);return (bits&1?'<b class=c6>六级</b>':'')+(bits&2?'<b class=ky>考研</b>':'')}
 const cacheStats=new WeakMap()
 function vocab(x){
+ if(x.freq)return x.freq
  if(cacheStats.has(x.p))return cacheStats.get(x.p)
  let counts=new Map(),n=0
  for(let [en] of x.p){
