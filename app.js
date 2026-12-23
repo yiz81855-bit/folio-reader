@@ -57,11 +57,13 @@ function speak(s,next,meta){
 }
 rate=db.speed||1
 function scrollParaIfNeeded(i){
+ if(audioMode==='all')startWatch()
  const el=$('#p'+i);if(!el)return
  const r=el.getBoundingClientRect()
  if(r.top<86||r.bottom>innerHeight-84)el.scrollIntoView({behavior:'smooth',block:'center'})
 }
 function play(i=0){
+ startWatch()
  if(!a?.p?.length||i>=a.p.length)return stopAudio()
  scrollParaIfNeeded(i)
  speak(a.p[i][0],()=>play(i+1),{idx:i,mode:'all'})

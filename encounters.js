@@ -61,9 +61,9 @@ function decorate(el,spans){
  }
  }
 }
-let observer,visitTimers=new Map(),readingMap=[]
+let pendingWatch=false,observer,visitTimers=new Map(),readingMap=[]
 function cancelWatch(){
- observer?.disconnect()
+ pendingWatch=false;observer?.disconnect()
  for(const v of visitTimers.values())clearTimeout(v)
  visitTimers.clear()
 }
@@ -84,7 +84,9 @@ function rememberParagraph(i){
 function bindReading(){
  cancelWatch()
  if(!$('.reader'))return
+ const prior=db.words.filter(w=>!w.bases).length
  const patterns=db.words.map((w,idx)=>({parts:savedPattern(w),idx})).filter(x=>x.parts.length).sort((a,b)=>b.parts.length-a.parts.length)
+ if(prior!==db.words.filter(w=>!w.bases).length)save()
  readingMap=a.p.map(([s],i)=>{
  const el=$('#p'+i+' .en'),words=terms(s,a.forms?.[i]),hits=termMatches(s,words,patterns)
  if(el){
@@ -106,8 +108,16 @@ function bindReading(){
  },1800))
  }
  },{rootMargin:'-85px 0px -12% 0px'})
+ pendingWatch=true
+}
+function startWatch(){
+ if(!pendingWatch||!$(".reader")||dlg.open||fade)return
+ pendingWatch=false
  for(const x of readingMap)if(x.el&&x.hits.length)x.el.querySelectorAll("[data-again]").forEach(t=>observer.observe(t))
 }
+for(const event of ['wheel','touchmove'])window.addEventListener(event,startWatch,{passive:true})
+main.addEventListener('pointerdown',e=>{if(e.target.closest('.block'))startWatch()})
+document.addEventListener('keydown',e=>{if(['ArrowDown','PageDown',' ','End','ArrowUp','PageUp'].includes(e.key))startWatch()})
 function changeStage(idx,value){
  const w=db.words[idx];w.stage=+value
  w.level=[0,1,4][w.stage];w.due=w.stage?Date.now()+[0,1,30][w.stage]*86400000:0

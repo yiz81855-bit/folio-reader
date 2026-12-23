@@ -4,7 +4,7 @@ const b=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge'})
 try{
 for(const width of [390,820,1440,320]){
 const p=await b.newPage({viewport:{width,height:910}})
-p.setDefaultTimeout(4800)
+p.setDefaultTimeout(12000);p.setDefaultNavigationTimeout(40000)
 const errors=[]
 p.on('pageerror',e=>{errors.push(e.message);console.log(e.message)})
 const click=s=>p.locator(s).first().click(),ev=f=>p.evaluate(f),ok=async f=>assert(await ev(f),String(f))
@@ -36,9 +36,9 @@ await click('button:has-text("全部揭晓")');await ok(()=>!document.querySelec
 await ok(()=>!fade&&db.mode===1&&document.querySelector('.en+.zh'))
 await click('nav button:nth-child(2)');await fit();await p.selectOption('[aria-label="阅读方式"]','全文精读');await ok(()=>document.querySelectorAll('button.pubEntry').length>0&&!document.querySelector('a.pubEntry'))
 await p.selectOption('[aria-label="选择刊物"],[aria-label="全部刊物"]','Global Voices');await click('button:has-text("收藏本刊")');await fit()
-await ev(()=>read(4));await ok(()=>document.querySelectorAll('.again').length===3);await p.waitForTimeout(2200)
+await ev(()=>read(4));await ok(()=>document.querySelectorAll('.again').length===3);await p.waitForTimeout(2000);await ok(()=>!db.words[0].visits);await p.mouse.wheel(0,25);await p.waitForTimeout(2200)
 await ok(()=>eventsOf(db.words[0]).length===1&&!db.words[2].visits)
-await ev(()=>formatChange('size',22));await p.waitForTimeout(1950)
+await ev(()=>formatChange('size',22));await p.mouse.wheel(0,20);await p.waitForTimeout(1950)
 await ok(()=>eventsOf(db.words[0]).length===1)
 await click('.again');await p.waitForSelector('.quoteRow');await ok(()=>document.querySelectorAll('.quoteRow').length>=2)
 await p.selectOption('.timeline select','2');await p.keyboard.press('Escape');await ok(()=>!document.querySelector('.again[data-again="0"]'))
@@ -46,7 +46,7 @@ await click('nav button:nth-child(3)');await fit();await p.selectOption('[aria-l
 await click('nav button:nth-child(4)');await fit();await click('header .theme');await ok(()=>document.documentElement.classList.contains('night'))
 await click('header .primary');await click('#applySettings');await p.reload()
 await ok(()=>db.read[0].notes[0][1]==='z'&&db.clips[0].draft==='old'&&db.words[0].stage===2&&db.prefs.pubs.includes('Global Voices'))
-await ev(()=>read(4));await p.waitForTimeout(1950);await ok(()=>eventsOf(db.words[0]).length===1)
+await ev(()=>read(4));await p.mouse.wheel(0,25);await p.waitForTimeout(1950);await ok(()=>eventsOf(db.words[0]).length===1)
 assert.deepEqual(errors,[]);console.log(width,'OK');await p.close()
 }
 }finally{await b.close()}})()

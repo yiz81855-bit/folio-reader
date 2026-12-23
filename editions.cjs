@@ -14,6 +14,7 @@ function publish(feed,syntax,briefs,local){
    const uid=hash(x.url),n=-1-i
    if(editions.ids[i]&&editions.ids[i]!==uid)throw Error('Existing article order changed at '+i)
    editions.ids[i]=uid
+   if(!x.kind&&x.m==='Global Voices')x.kind='feature'
    x.uid=uid
    const [info,v]=make({...x,i:n})
    const {d,subject,logic,unique,quality,band}=info

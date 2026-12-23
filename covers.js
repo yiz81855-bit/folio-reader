@@ -104,8 +104,8 @@ function coverIndex(x){
  if(/education|school|teacher|student/i.test(x.t))return 3
  if(/food|crop|farm|seed/i.test(x.t))return 10
  if(/health|anxiety|mental|care/i.test(x.t))return 17
- if(/ai\b|digital/i.test(x.t))return 18
- return ({'人文文化':11,'心理行为':12,'经济商业':9,'科技创新':2,'自然环境':14,'医学健康':15,'社会议题':7})[x.subject||x.c]??Array.from(x.t).reduce((n,c)=>(n*31+c.charCodeAt(0))%19,0)
+ if(/\bai\b|digital/i.test(x.t))return 18
+ return ({'人文文化':11,'心理行为':12,'经济商业':9,'科技创新':2,'自然环境':14,'医学健康':15,'社会议题':7,'国际':2,'自然科学':15,'教育成长':3,'数据评论':0,'体育文化':7})[x.subject||x.meta?.subject||x.c]??null
 }
 function cover(x,size){
  const i=coverIndex(x);if(i==null)return ""

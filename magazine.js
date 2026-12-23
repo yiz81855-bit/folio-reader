@@ -90,7 +90,8 @@ function pubIndex(match){
  daily.articles.forEach((x,j)=>{let stats=x.meta||assess({...x,i:-1-j});add(x.m,x.kind==='abstract'?'研究论文':stats.subject,x.t,x.url,x.date,x.kind==='abstract'?'研究摘要':'全文精读',-1-j,stats)})
  for(let [m,z,u,arr] of pubs)for(let [tag,t,url,d=''] of arr)add(m,tag,t,url,d.replace(' · ','-'),'原文链接')
  for(const [m,v] of Object.entries(daily.catalog))for(let [tag,t,url,d] of v.rows||[])add(m,tag,t,url,d,'原文链接')
- rows.sort((x,y)=>Number(x.tag==='研究期刊')-Number(y.tag==='研究期刊')||y.d.localeCompare(x.d)||Number(y.i!=null)-Number(x.i!=null))
+ const dated=d=>/^\d{4}-\d{2}/.test(d)?d:''
+ rows.sort((x,y)=>Number(x.tag==='研究期刊')-Number(y.tag==='研究期刊')||dated(y.d).localeCompare(dated(x.d))||Number(y.i!=null)-Number(x.i!=null))
  const sel=(k,label,values)=>`<select aria-label="${label}" onchange="catalogPage=0;${k==='pub'?'filter':'cat.'+k}=this.value;list()"><option value="">${label}</option>${values.map(x=>{const [v,l]=Array.isArray(x)?x:[x,x];return `<option value="${E(v)}" ${(k==='pub'?filter:cat[k])===v?'selected':''}>${E(l)}</option>`}).join('')}</select>`
  const fav=db.prefs.pubs.includes(filter)
  const stampDate=daily.catalog[filter]?.date||daily.feeds[filter]?.date
@@ -98,7 +99,7 @@ function pubIndex(match){
  const pages=Math.ceil(rows.length/20)
  catalogPage=Math.max(0,Math.min(catalogPage,pages-1))
  return `<div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
- <div class=journalBar><h2>${E(filter||'近期文章')} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>更新于 '+stamp(stampDate)+'</small>':''}`:''}</div></div>
+ <div class=journalBar><h2>${E(filter||'近期文章')} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>'+(daily.catalog[filter]?.ok===false?'缓存于 ':'更新于 ')+stamp(stampDate)+'</small>':''}`:''}</div></div>
  ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i})"`
  return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.type} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章</p>'}
  ${pages>1?`<div class=journalBar><button onclick="flipCat(-1)" ${!catalogPage?'disabled':''}>上一页</button>${catalogPage+1} / ${pages}<button onclick="flipCat(1)" ${catalogPage===pages-1?'disabled':''}>下一页</button></div>`:''}`
