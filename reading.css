@@ -28,7 +28,7 @@ header>div{gap:clamp(12px,3vw,44px)}
 .rank.r3{color:#335b84;background:#e4edf5}
 .rank.r4,.rank.r5{background:#f8e8d9;color:#94492f}
 .ratingInfo{margin-right:auto}
-.focus header,.focus .reader>.flex:first-child,.focus .tools>:not(.focusBtn,.theme,.readmeter,.seg){display:none}
+.focus header,.focus .reader>.flex:first-child,.focus .tools>:not(.focusBtn,.theme,.readmeter,.seg,#play){display:none}
 .focus .tools{padding:8px 0;margin-top:16px}
 .focusBtn{margin-left:auto}
 .focus .block{padding-block:13px}

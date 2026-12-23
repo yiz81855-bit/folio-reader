@@ -160,3 +160,13 @@ body:has(.reader) .brand{font-size:44px}
 .seminar .exercise div{font:18px/1.7 Georgia,serif;margin:4px 0}
 .seminar .exercise h4{margin:14px 0 2px}
 .seminar .exercise small{display:block;font-size:15px}
+
+.reader .tools #play.on{color:var(--accent)}
+@media(max-width:420px){
+ .reader .tools>.moreBtn:after{display:none}
+ .reader .tools>button,.reader .tools .seg button{padding-inline:3px}
+ .reader .tools .seg button{min-width:22px}
+}
+@media(max-width:345px){
+ .reader .tools>button,.reader .tools .seg button{font-size:12px;padding-inline:2px}
+}
