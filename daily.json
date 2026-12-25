@@ -2563,8 +2563,14 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-24T02:42:13.088271+00:00",
+   "date": "2026-12-25T02:37:19.473761+00:00",
    "rows": [
+    [
+     "国际",
+     "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+     "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+     "2026-12-24"
+    ],
     [
      "国际",
      "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
@@ -2648,18 +2654,18 @@
      "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
      "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
      "2026-12-15"
-    ],
-    [
-     "国际",
-     "How Filipino internet users pushed back against the Discord platform ban",
-     "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
-     "2026-12-15"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-24T02:42:13.192200+00:00",
+   "date": "2026-12-25T02:37:19.619791+00:00",
    "rows": [
+    [
+     "科学",
+     "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+     "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+     "2026-12-24"
+    ],
     [
      "科学",
      "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
@@ -2671,6 +2677,18 @@
      "A bizarre contagious cancer is spreading from fish to fish",
      "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
      "2026-12-22"
+    ],
+    [
+     "科学",
+     "Scientists discover a surprisingly human trait in baboons",
+     "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "2026-12-24"
+    ],
+    [
+     "科学",
+     "UNESCO warns that a Mediterranean tsunami is inevitable",
+     "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+     "2026-12-24"
     ],
     [
      "科学",
@@ -2716,6 +2734,12 @@
     ],
     [
      "科学",
+     "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+     "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+     "2026-12-24"
+    ],
+    [
+     "科学",
      "This bacteria-powered computer gets more powerful as it grows",
      "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
      "2026-12-21"
@@ -2725,36 +2749,24 @@
      "Scientists discover a bizarre worm that deletes 61% of its own DNA",
      "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
      "2026-12-21"
-    ],
-    [
-     "科学",
-     "Scientists discover a better way to make materials glow in the dark",
-     "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-     "2026-12-20"
-    ],
-    [
-     "科学",
-     "Scientists discover a hidden weakness in “forever chemicals”",
-     "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-     "2026-12-20"
-    ],
-    [
-     "科学",
-     "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-     "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-     "2026-12-17"
-    ],
-    [
-     "科学",
-     "Honeybee semen contains a secret weapon against a deadly parasite",
-     "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
-     "2026-12-18"
     ]
    ]
   },
   "NASA": {
-   "date": "2026-12-24T02:42:13.496487+00:00",
+   "date": "2026-12-25T02:37:19.730534+00:00",
    "rows": [
+    [
+     "太空",
+     "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "2026-12-24"
+    ],
+    [
+     "太空",
+     "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+     "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+     "2026-12-24"
+    ],
     [
      "太空",
      "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
@@ -2802,29 +2814,23 @@
      "NASA’s Golden Age: Historic 2026, From Moon to Mars",
      "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
      "2026-12-22"
-    ],
-    [
-     "太空",
-     "Space Out in the Large Magellanic Cloud",
-     "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-     "2026-12-22"
-    ],
-    [
-     "太空",
-     "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-     "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-     "2026-12-22"
     ]
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-24T02:42:11.232091+00:00",
+   "date": "2026-12-25T02:37:18.152148+00:00",
    "rows": [
     [
      "科技",
-     "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "Sale of Meta smart glasses banned in Netherlands",
+     "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "2026-12-24"
+    ],
+    [
+     "科技",
+     "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
      "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "2026-12-23"
+     "2026-12-24"
     ],
     [
      "科技",
@@ -2894,14 +2900,8 @@
     ],
     [
      "科技",
-     "007 will return - James Bond game sequel revealed to be in the works",
-     "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-     "2026-12-18"
-    ],
-    [
-     "科技",
      "Tech Life",
-     "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+     "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
      "2026-12-22"
     ],
     [
@@ -2913,8 +2913,14 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-24T02:42:11.398452+00:00",
+   "date": "2026-12-25T02:37:18.234750+00:00",
    "rows": [
+    [
+     "健康",
+     "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+     "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+     "2026-12-24"
+    ],
     [
      "健康",
      "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
@@ -2968,18 +2974,30 @@
      "As famine looms, the people of the world's youngest nation are losing hope",
      "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
      "2026-12-22"
-    ],
-    [
-     "健康",
-     "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-     "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-     "2026-12-22"
     ]
    ]
   },
   "Scientific American": {
-   "date": "2026-12-24T02:42:11.515975+00:00",
+   "date": "2026-12-25T02:37:18.263950+00:00",
    "rows": [
+    [
+     "科学",
+     "Chimps give their friends special treatment",
+     "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/",
+     "2026-12-24"
+    ],
+    [
+     "科学",
+     "The 9 wildest animal discoveries of 2026",
+     "https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/",
+     "2026-12-24"
+    ],
+    [
+     "科学",
+     "In 2026 scientists came the closest yet to creating artificial lifes",
+     "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
+     "2026-12-24"
+    ],
     [
      "科学",
      "Anthropic turns cryptography on its head with more than 200 new results",
@@ -3051,30 +3069,18 @@
      "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
      "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
      "2026-12-22"
-    ],
-    [
-     "科学",
-     "The King Tides are back. That means Christmas flooding for California",
-     "https://www.scientificamerican.com/article/the-king-tides-are-back-that-means-christmas-flooding-for-california/",
-     "2026-12-22"
-    ],
-    [
-     "科学",
-     "Farey fractions create beautiful fractal images",
-     "https://www.scientificamerican.com/article/farey-fractions-create-beautiful-fractal-images/",
-     "2026-12-22"
-    ],
-    [
-     "科学",
-     "A ‘potent’ Christmas storm is coming for the Northeast and NYC",
-     "https://www.scientificamerican.com/article/a-potent-christmas-storm-is-coming-for-the-northeast-and-nyc/",
-     "2026-12-22"
     ]
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-24T02:42:11.711196+00:00",
+   "date": "2026-12-25T02:37:18.293479+00:00",
    "rows": [
+    [
+     "教育",
+     "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+     "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+     "2026-12-24"
+    ],
     [
      "教育",
      "How 2026 turned into an ‘omni-crisis’ for the University of Cambridge",
@@ -3110,12 +3116,6 @@
      "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
      "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
      "2026-12-21"
-    ],
-    [
-     "教育",
-     "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
-     "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
-     "2026-12-19"
     ],
     [
      "教育",
@@ -3168,13 +3168,19 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-24T02:42:11.822112+00:00",
+   "date": "2026-12-25T02:37:18.322085+00:00",
    "rows": [
     [
      "商业",
      "This Christmas, Americans are spending like Santa but feeling like Scrooge",
      "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
      "2026-12-23"
+    ],
+    [
+     "商业",
+     "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+     "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+     "2026-12-24"
     ],
     [
      "商业",
@@ -3217,12 +3223,6 @@
      "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
      "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
      "2026-12-21"
-    ],
-    [
-     "商业",
-     "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-     "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-     "2026-12-17"
     ],
     [
      "商业",
