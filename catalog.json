@@ -3451,5 +3451,96 @@
   "date": "2026-12-26T21:27:22.968799+00:00",
   "ok": true,
   "status": "OK"
+ },
+ "MIT News": {
+  "rows": [
+   [
+    "科技研究",
+    "Surfacing the hidden architecture of synapses",
+    "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+    "2026-12-24"
+   ],
+   [
+    "科技研究",
+    "MIT engineers turn plastic waste into food ingredients",
+    "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+    "2026-12-24"
+   ],
+   [
+    "科技研究",
+    "Wage inequality among members hinders unions",
+    "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224",
+    "2026-12-24"
+   ],
+   [
+    "科技研究",
+    "Physicists use light to “see” an atom, without actually illuminating it",
+    "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+    "2026-12-23"
+   ],
+   [
+    "科技研究",
+    "Study may explain how the adult brain can learn new information quickly",
+    "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+    "2026-12-23"
+   ],
+   [
+    "科技研究",
+    "The top 10 MIT discoveries of 2026",
+    "https://news.mit.edu/2026/mit-top-research-stories-1222",
+    "2026-12-22"
+   ],
+   [
+    "科技研究",
+    "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "2026-12-22"
+   ],
+   [
+    "科技研究",
+    "Study: Raising flood insurance subsidies for homeowners would save the government money",
+    "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
+    "2026-12-22"
+   ],
+   [
+    "科技研究",
+    "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+    "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+    "2026-12-21"
+   ],
+   [
+    "科技研究",
+    "Study opens a route toward more sustainable ammonia production",
+    "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+    "2026-12-21"
+   ],
+   [
+    "科技研究",
+    "Study finds the brain knows when its sensory perceptions may be off",
+    "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+    "2026-12-21"
+   ],
+   [
+    "科技研究",
+    "Quantum magnetic sensor enables navigation in GPS-denied environments",
+    "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+    "2026-12-18"
+   ],
+   [
+    "科技研究",
+    "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+    "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+    "2026-12-17"
+   ],
+   [
+    "科技研究",
+    "To adapt an AI model to a small device, keep its training notes concise",
+    "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "2026-12-17"
+   ]
+  ],
+  "date": "2026-12-26T21:35:24.522981+00:00",
+  "ok": true,
+  "status": "OK"
  }
 }

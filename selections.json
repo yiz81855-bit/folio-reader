@@ -1,0 +1,198 @@
+{
+  "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/": {
+    "key": "ddf7037dc9f9493ea928de5d57c64d2b6287b6d6e079d7c69bf3ebdcd454b215",
+    "start": 1,
+    "end": 9,
+    "evidence": 7,
+    "q": "Why might Ecuador’s labels go unnoticed?",
+    "choices": [
+      "They need not appear on the front.",
+      "They cover only imported foods.",
+      "They use unfamiliar numerical codes."
+    ],
+    "answer": 0,
+    "why": "标签可能放在包装背面，消费者不易看到。"
+  },
+  "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/": {
+    "key": "2e459adb695de8ac8729b3315b23e9c8ab32a9e5e771c7ff2b342fa2a07b3bb8",
+    "start": 1,
+    "end": 11,
+    "evidence": 1,
+    "q": "What connects the Caribbean stories reviewed here?",
+    "choices": [
+      "The revival of regional trade",
+      "The effects of politics and environmental pressures",
+      "The spread of a common education policy"
+    ],
+    "answer": 1,
+    "why": "开篇将地区新闻归为政治与环境两条主线。"
+  },
+  "https://ourworldindata.org/internet-history-just-begun": {
+    "key": "ec846f875a1af2635ca49fa7ef6b87d1ef63ebfd9a08f93fb0184914118496dd",
+    "start": 0,
+    "end": 9,
+    "evidence": 2,
+    "q": "Which development changed how information was shared in 1989?",
+    "choices": [
+      "The first commercial smartphone",
+      "Universal household Internet access",
+      "The creation of the World Wide Web"
+    ],
+    "answer": 2,
+    "why": "作者将万维网的诞生与更早的互联网历史区分开来。"
+  },
+  "https://ourworldindata.org/children-not-in-school": {
+    "key": "81aec91e044ef5edc36228f752bbc8f76a832be348389a6daa3e2c14f0bd16b7",
+    "start": 0,
+    "end": 15,
+    "evidence": 11,
+    "q": "How can poverty directly keep children out of school?",
+    "choices": [
+      "It can force them to work on family farms.",
+      "It makes all schools charge higher fees.",
+      "It encourages families to move to cities."
+    ],
+    "answer": 0,
+    "why": "贫困家庭可能需要孩子在小农场劳动，导致早退学或无法入学。"
+  },
+  "https://globalvoices.org/2026/09/01/when-the-lights-go-out-in-libyas-cyrenaica/": {
+    "key": "39548e63ea5976a47f7c984c3343ace208508967f5bdbb4ab9d9c40af91c3c5c",
+    "start": 1,
+    "end": 11,
+    "evidence": 6,
+    "q": "Why are power failures politically sensitive in Cyrenaica?",
+    "choices": [
+      "They occur only in the capital.",
+      "They recall a history of unequal treatment.",
+      "They have ended local oil production."
+    ],
+    "answer": 1,
+    "why": "供电问题让当地人想起长期的权力集中与地区不平等。"
+  },
+  "https://ourworldindata.org/which-countries-have-already-passed-peak-population-and-when-will-the-rest-do-so": {
+    "key": "40237c5869ff1144ef5733f561aee0905787da436afd86d919b7e69d92ea4a34",
+    "start": 0,
+    "end": 14,
+    "evidence": 14,
+    "q": "What helps some wealthy countries avoid population decline?",
+    "choices": [
+      "A sudden rise in birth rates",
+      "A shorter life expectancy",
+      "Immigration"
+    ],
+    "answer": 2,
+    "why": "部分高收入国家依靠人口流入维持或增加人口。"
+  },
+  "https://ourworldindata.org/income-inequality-before-and-after-taxes": {
+    "key": "fc209ae67b7327c6fa45e673de01a3449b7a2f307c8d612206c4b430e4783ad1",
+    "start": 0,
+    "end": 13,
+    "evidence": 6,
+    "q": "What does the difference between pre-tax and post-tax inequality indicate?",
+    "choices": [
+      "The extent of redistribution",
+      "The total number of taxpayers",
+      "The pace of economic growth"
+    ],
+    "answer": 0,
+    "why": "比较税收和福利转移前后的收入差距，可以观察再分配的程度。"
+  },
+  "https://ourworldindata.org/global-land-for-agriculture": {
+    "key": "d5b4bea5acda3188cca2a0394fb6a7da3d72fb2be32ca894199e681b23936078",
+    "start": 0,
+    "end": 16,
+    "evidence": 8,
+    "q": "What does the estimate of livestock land use include?",
+    "choices": [
+      "Only grazing land",
+      "Pasture and cropland used to grow feed",
+      "All land used to grow human food"
+    ],
+    "answer": 1,
+    "why": "统计畜牧业用地时还需计入生产饲料的耕地。"
+  },
+  "https://ourworldindata.org/lonely-not-alone": {
+    "key": "d9bd12dd9ca633dc7b5118d5f0242c3623469980c75486a4009e90426355c81b",
+    "start": 0,
+    "end": 12,
+    "evidence": 1,
+    "q": "What distinction is central to the argument?",
+    "choices": [
+      "Urban and rural housing",
+      "Household income and wealth",
+      "Living alone and feeling lonely"
+    ],
+    "answer": 2,
+    "why": "独居是一种居住状态，并不必然带来孤独感。"
+  },
+  "https://globalvoices.org/2026/08/02/nepals-community-forests-offer-climate-solutions-one-leaf-at-a-time/": {
+    "key": "1b79d76c00f4af55ccd0a5e7303d91f3f19a13287688592329ad70f781dc76b6",
+    "start": 1,
+    "end": 11,
+    "evidence": 6,
+    "q": "How do the women in Dangisharan make their leaf products?",
+    "choices": [
+      "With an electrically powered machine",
+      "By importing finished plates",
+      "By replacing leaves with plastic"
+    ],
+    "answer": 0,
+    "why": "文中介绍了当地妇女使用电动设备加工叶盘的实例。"
+  },
+  "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/": {
+    "key": "ee51367f161883c570ba235397c4999f862a60d29fe15b9533775fb21fbc8bf2",
+    "start": 0,
+    "end": 13,
+    "evidence": 4,
+    "q": "What does Juliana combine with language revival?",
+    "choices": [
+      "A campaign for urban housing",
+      "Cultural and environmental conservation",
+      "A change in the national currency"
+    ],
+    "answer": 1,
+    "why": "她把语言复兴、文化保存和环境保护联系起来。"
+  },
+  "https://ourworldindata.org/life-on-earth": {
+    "key": "675bfe868ee165e01fb197580fd7fa884ae3b9c424e57d9701ea834d352596e0",
+    "start": 0,
+    "end": 15,
+    "evidence": 5,
+    "q": "How does the study compare biomass across organisms?",
+    "choices": [
+      "By counting individual organisms",
+      "By counting known species",
+      "By measuring tonnes of carbon"
+    ],
+    "answer": 2,
+    "why": "作者采用碳的质量作为不同生命形式之间的共同量尺。"
+  },
+  "https://ourworldindata.org/collective-pessimism-and-our-inability-to-guess-the-happiness-of-others": {
+    "key": "32b794ee2dc8a4085bd760202cc5eecf0198369f846e3052413fefbf965e7969",
+    "start": 0,
+    "end": 8,
+    "evidence": 1,
+    "q": "Which bias does the author describe?",
+    "choices": [
+      "Underestimating other people’s happiness",
+      "Overestimating one’s own income",
+      "Ignoring differences in population size"
+    ],
+    "answer": 0,
+    "why": "作者指出人们往往低估周围人的平均幸福程度。"
+  },
+  "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai": {
+    "key": "08ff5dfd212aa2585c34528a660d9603d7539054f96b2a6186d0b19ee7819d33",
+    "start": 0,
+    "end": 10,
+    "evidence": 2,
+    "q": "Why does the author look beyond online debates?",
+    "choices": [
+      "They rarely mention AI.",
+      "They may not represent the wider public.",
+      "They use identical survey questions."
+    ],
+    "answer": 1,
+    "why": "网上的讨论未必代表美国公众的整体态度。"
+  }
+}

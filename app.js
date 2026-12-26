@@ -101,12 +101,12 @@ function setRate(v){
  }
 }
 function modal(title,body){dlg.innerHTML=`<div class="flex spread dlgHead"><h2>${title}</h2><button aria-label="关闭" onclick="dlg.close()">✕</button></div>${body}`;dlg.showModal()}
-async function read(n,after){
+async function read(n,after,short=false){
  const token=++openToken
  if(!await hydrate(n)||token!==openToken)return
  stopTraining();pauseClock();
-stopAudio();id=n;a=get(id);selected='';record=db.read[id]??={time:0,done:[],pos:0,notes:[]};record.time=Date.now();save();scrollTo(0,0);reader()
-if(record.pos)$('#p'+record.pos)?.scrollIntoView();after?.()
+stopAudio();id=n;a=get(id);selected='';record=db.read[id]??={time:0,done:[],pos:0,notes:[]};record.time=Date.now();save();scrollTo(0,0);reader(short)
+if(!short&&record.pos)$('#p'+record.pos)?.scrollIntoView();after?.()
 }
 function notes(){return [...record.notes,...a.w]}
 function marked(s){
@@ -164,7 +164,9 @@ function toggleParaZh(i){
 }
 document.addEventListener('pointerdown',e=>{if(!$('#paraMenu')?.contains(e.target)&&!e.target.closest?.('.paraDot'))hideParaMenu()})
 window.addEventListener('scroll',hideParaMenu,{passive:true})
-function reader(){if(fade){fade=null;stopAudio()}selected="";hideParaMenu()
+function reader(short=!!$('.reader.extract')){
+ if(short&&a.selection)return renderSelection()
+ if(fade){fade=null;stopAudio()}selected="";hideParaMenu()
 if(!a?.p)return
 let bilingual=a.p.every(p=>p[1]),mode=bilingual?db.mode:0
 main.innerHTML=`<div data-font="${E(db.typeface||'book')}" class="reader ${db.width||'wide'} ${db.parallel&&mode===1?'parallel':''}" style="--size:${db.size||21}px;--leading:${db.leading||1.82}"><div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 返回</button><small>${E(a.m)}　${E(a.date)}</small><button onclick="showRating()" class=ratingInfo>${badge(a)}</button></div><span class=issue aria-hidden=true></span><div class=articleIntro><div><h1 lang=en>${E(a.t)}</h1><div class=subtitle>${E(a.z)}</div></div>${cover(a,"front")}</div><div class=byline>${E(a.by)}${a.daily?`<span class=source><span>${link(a.url,a.kind==="abstract"?"论文原文":"原文")}</span><span>${a.kind==="abstract"||a.m==="Our World in Data"?link(a.license,"CC BY 4.0"):link("https://creativecommons.org/licenses/by/3.0/","CC BY 3.0")}</span>${a.kind==="abstract"?"<span>研究摘要</span>":""}</span>`:""}</div>
@@ -175,7 +177,7 @@ applyTheme();syncAudioUI();if(focusMode)setFocus(true);bindReading()
 }
 document.addEventListener('selectionchange',()=>{let s=getSelection();if(s.rangeCount&&s.anchorNode?.parentElement?.closest('.en'))selected=s.toString().trim()})
 addEventListener('scroll',()=>{
- if(fade||!$('.reader')||!a?.p)return
+ if(fade||!$('.reader:not(.extract)')||!a?.p)return
  let pos=0,changed=false
  for(let el of document.querySelectorAll('.block')){
   const r=el.getBoundingClientRect(),k=+el.id.slice(1)

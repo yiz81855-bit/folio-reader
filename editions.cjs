@@ -10,6 +10,7 @@ function publish(feed,syntax,briefs,local){
  const editions=fs.existsSync('issues.json')?JSON.parse(read('issues.json')):{ids:[],issues:[]}
  const now=new Date(),date=new Date(now.getTime()+28800000).toISOString().slice(0,10)
  const morph=JSON.parse(read('forms.json'))
+ const selections=JSON.parse(read('selections.json'))
  const items=feed.articles.map((x,i)=>{
    const uid=hash(x.url),n=-1-i
    if(editions.ids[i]&&editions.ids[i]!==uid)throw Error('Existing article order changed at '+i)
@@ -19,6 +20,17 @@ function publish(feed,syntax,briefs,local){
    const [info,v]=make({...x,i:n})
    const {d,subject,logic,unique,quality,band}=info
    const meta={d,subject,logic,unique,quality,band}
+   const pick=selections[x.url]
+   if(pick){
+     const {start,end,evidence,choices,answer}=pick
+     const body=x.p.slice(start,end)
+     const stats=make({...x,i:n,p:body})[0]
+     if(start<0||end>x.p.length||!body[evidence-1]||choices.length!==3||!choices[answer]||
+        stats.d.total<400||stats.d.total>450||
+        pick.key!==crypto.createHash('sha256').update(JSON.stringify(x.p.map(p=>p[0]))).digest('hex'))
+       throw Error('Review reading selection: '+x.url)
+     x.selection={...pick,stats:{d:stats.d,band:stats.band}}
+   }
    if(!local){
      const packet={p:x.p,syntax:syntax[n],forms:morph[n],brief:briefs[x.url]}
      const body=JSON.stringify(packet)
@@ -29,6 +41,7 @@ function publish(feed,syntax,briefs,local){
    }else x.forms=morph[n]
    return {...x,...meta}
  })
+ if(items.filter(x=>x.selection).length!==Object.keys(selections).length)throw Error('Missing selection source')
  if(editions.ids.length!==items.length||new Set(editions.ids).size!==items.length)throw Error('Archive changed')
  const issues=editions.issues
  const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')

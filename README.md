@@ -44,3 +44,9 @@ journals.py 从 Crossref 获取出版方提交的摘要，只接受明确标为�
 - 400–450 词视图仅选择有站内全文且实际英语词数在此区间的文章。难度沿用句长、长词占比的粗估，不能等同于英语一命题难度。
 - 新增 [Science News](https://www.sciencenews.org/feed)、[Carbon Brief](https://www.carbonbrief.org/feed/) 和 [The Public Domain Review](https://publicdomainreview.org/rss.xml) 官方订阅源。仅索引标题、链接、日期、分类，版权归原出版方，不转载正文、配图或 RSS 摘要。后者只取 essay 和 collection。首次测试 Science News 的 RSS 可用，文章页对测试客户端返回 403。目录是构建时快照，更新失败保留缓存。
 - 在安装工作流依赖和 Playwright 后，运行 `python syntax.py`、`node build.cjs`、`node archive-check.cjs`。在 dist 启动本地 HTTP 服务后，以 `CHROME_PATH=/path/to/chrome node optionsqa.cjs http://127.0.0.1:8193/` 测试四种视口及旧数据兼容性。
+
+### 每周十篇精读
+
+首页「400–450 词精读」现有 4 篇完整短文与 10 篇连续原文节选，均来自不同的站内文章。使用 [Global Voices](https://globalvoices.org/) 的 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 及 [Our World in Data](https://ourworldindata.org/faqs) 的 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 文字，保留作者、日期和原文链接。英文未改写，省略插图及注释，中文为站内译文。每篇一道自编题，答案与段落依据在作答后显示。按北京时间周一开始统计当周答过的不同文章，目标为十篇，不代表每周自动新增十篇。
+
+`selections.json` 按原文 URL 记录站内段落区间（从零开始，右端不含）、题目及证据位置（从一开始，相对节选）。构建会核验英文正文摘要值和词数，沿用站内英语单词计数及难度估算规则。阅读节选不会把全文标记为读完。新增 [MIT News Research](https://news.mit.edu/rss/research) 只收录原刊标题与链接，版权归原刊。

@@ -80,9 +80,16 @@ async function restoreBackup(e){
  }catch{$('#restoreStatus').textContent='备份格式无效或空间不足，未恢复。'}
 }
 const cat={collection:'',area:'',rank:'',length:'',since:'',type:'',favorites:''}
+function thisWeek(x){
+ const now=cnDate(),day=(new Date(now).getUTCDay()+6)%7
+ const date=db.shortReads?.[x.uid]?.date
+ return date>=cnDate(Date.parse(now)-day*86400000)&&date<=now
+}
 function pubIndex(match){
  const rows=[],seen=new Set(),names=new Set(),areas=new Set()
  function add(m,tag,t,url,d,type,i=null,stats=null){
+ const selection=cat.collection==='exam'&&i!=null?get(i).selection:null
+ if(selection)stats=selection.stats
  names.add(m);areas.add(tag)
  const key=t.toLowerCase().replace(/[^a-z0-9]/g,'')
  if(seen.has(url)||seen.has(key)||d>cnDate()&&/^\d{4}-/.test(d))return
@@ -90,7 +97,7 @@ function pubIndex(match){
  if(filter&&m!==filter||cat.area&&tag!==cat.area||cat.type&&type!==cat.type||cat.favorites&&!db.prefs.pubs.includes(m)||cat.rank&&String(stats?.d.rank)!==cat.rank||cat.length&&stats?.band!==cat.length||cat.since&&(!/^\d{4}-/.test(d)||d<cnDate(Date.now()-Number(cat.since)*86400000))||!match([m,tag,t,d,i!=null?get(i).z:''].join(' ')))return
  if(cat.collection==='exam'&&!(type==='全文精读'&&stats.d.total>=400&&stats.d.total<=450))return
  if(cat.collection==='sources'&&!newTitles.includes(m))return
- rows.push({m,tag,t,url,d,type,i,stats})
+ rows.push({m,tag,t,url,d,type,i,stats,selection})
  }
  daily.articles.forEach((x,j)=>{let stats=x.meta||assess({...x,i:-1-j});add(x.m,x.kind==='abstract'?'研究论文':stats.subject,x.t,x.url,x.date,x.kind==='abstract'?'研究摘要':'全文精读',-1-j,stats)})
  for(let [m,z,u,arr] of pubs)for(let [tag,t,url,d=''] of arr)add(m,tag,t,url,d.replace(' · ','-'),'原文链接')
@@ -105,11 +112,11 @@ function pubIndex(match){
  catalogPage=Math.max(0,Math.min(catalogPage,pages-1))
  const shortcut=(k,label)=>`<button aria-pressed="${cat.collection===k}" onclick="openEditionFilter('${k}')">${label}</button>`
  return `<div class=collections>${shortcut('','全部')}${shortcut('exam','400–450 词精读')}${shortcut('sources','新增外刊')}<button onclick="publicationMenu()">按刊选读 ↓</button></div>
- <div class=editionNote>${cat.collection==='exam'?'按全文实际词数筛选。难度由句长与长词占比估算，非真题评级。':'外链仅收录标题与出处，需联网，部分原刊可能限制访问。词数和难度仅适用于站内文章。'}</div>
- <div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
- <div class=journalBar><h2>${E(filter||'近期文章')} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>'+(daily.catalog[filter]?.ok===false?'缓存于 ':'更新于 ')+stamp(stampDate)+'</small>':''}`:''}</div></div>
- ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i})"`
- return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.type}${x.m==='Science News'?' · 可能限制访问':''} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章。请重置筛选，或清除搜索词后重试。</p>'}
+ <div class=editionNote>${cat.collection==='exam'?`<b>本周已答 ${daily.articles.filter(x=>x.selection&&thisWeek(x)).length} / 10 篇</b>　每周一按北京时间重新计数，重复答题只计一次。<br>完整短文与连续节选。只计英文单词，连字符词计一词。难度按句长和长词占比估算。`:'外链仅收录标题与出处，需联网，部分原刊可能限制访问。词数和难度仅适用于站内文章。'}</div>
+ <div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',cat.collection==='exam'?[['全文精读','站内精读']]:['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
+ <div class=journalBar><h2>${E(filter||(cat.collection==='exam'?'精读选篇':'近期文章'))} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>'+(daily.catalog[filter]?.ok===false?'缓存于 ':'更新于 ')+stamp(stampDate)+'</small>':''}`:''}</div></div>
+ ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i},null,${!!x.selection})"`
+ return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.selection?(x.selection.end-x.selection.start===get(x.i).p.length?'完整短文':'原文节选'):x.type}${x.selection&&thisWeek(get(x.i))?' · 本周已答':''}${x.m==='Science News'?' · 可能限制访问':''} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章。请重置筛选，或清除搜索词后重试。</p>'}
  ${pages>1?`<div class=journalBar><button onclick="flipCat(-1)" ${!catalogPage?'disabled':''}>上一页</button>${catalogPage+1} / ${pages}<button onclick="flipCat(1)" ${catalogPage===pages-1?'disabled':''}>下一页</button></div>`:''}`
 }
 function togglePub(){let v=db.prefs.pubs;db.prefs.pubs=v.includes(filter)?v.filter(x=>x!==filter):v.concat(filter);save();list()}
@@ -145,7 +152,7 @@ async function articlePacket(file){
  return body
 }
 
-const newTitles=['Science News','Carbon Brief','The Public Domain Review']
+const newTitles=['MIT News','Science News','Carbon Brief','The Public Domain Review']
 function openEditionFilter(collection,m=''){
  for(const key in cat)cat[key]=''
  if(page!==1)go(1)
@@ -179,4 +186,37 @@ function chapterMenu(){
   node.focus({preventScroll:true})
   node.scrollIntoView({block:'start'})
  }
+}
+
+// Keep paragraph IDs tied to the source for dictionary lookups and saved words.
+function renderSelection(){
+ fade=null
+ selected=''
+ hideParaMenu()
+ const {start,end,stats,q,choices}=a.selection
+ const license=a.m==='Global Voices'?'3.0':'4.0'
+ const full=end-start===a.p.length
+ main.innerHTML=`<article class="reader wide extract" data-font="${E(db.typeface||'book')}" style="--size:${db.size||21}px;--leading:${db.leading||1.82}">
+ <span class=issue aria-hidden=true></span>
+ <div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 精读选篇</button><small>${full?'完整短文':'连续节选'} · ${stats.d.total} 词 · ${ranks[stats.d.rank]}</small></div>
+ <div class=articleIntro><h1 lang=en>${E(a.t)}</h1></div>
+ <div class=byline>${E(a.by)} · ${E(a.m)} · ${E(a.date)}<br>${link(a.url,'原刊')}　${link('https://creativecommons.org/licenses/by/'+license+'/','CC BY '+license)}</div>
+ <div class=tools><button onclick="document.querySelector('.quickCheck').scrollIntoView()">自测 ↓</button>
+ <button onclick="document.querySelector('.extract').classList.toggle('showZH');this.setAttribute('aria-pressed',String(document.querySelector('.extract').classList.contains('showZH')))" aria-pressed=false>对照译文</button>
+ <button class=right onclick="read(${id})">站内全文 →</button></div>
+ ${a.p.slice(start,end).map(([en,zh],j)=>`<section class=block id=p${start+j}><p class=en lang=en>${studyMarkup(en)}</p><p class=zh>${E(zh)}</p></section>`).join('')}
+ <section class=quickCheck><small>自编练习 · 1 题</small><h3 lang=en>${E(q)}</h3>
+ ${choices.map((v,i)=>`<button class=choice lang=en onclick="checkSelectionAnswer(${i})">${'ABC'[i]}. ${E(v)}</button>`).join('')}
+ <div role=status id=shortResult></div></section>
+ <footer>保留英文原句，省略图表与注释。中文译文含机器翻译，非原刊译文。</footer></article>`
+ bindReading()
+ applyTheme()
+}
+function checkSelectionAnswer(i){
+ const {answer,why,start,evidence}=a.selection
+ db.shortReads??={}
+ db.shortReads[a.uid]={choice:i,date:cnDate()}
+ save()
+ document.querySelectorAll('.quickCheck .choice').forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)))
+ $('#shortResult').innerHTML=`<p>${answer===i?'回答正确':'正确答案为 '+'ABC'[answer]}。 ${E(why)}</p><button onclick="document.querySelector('#p${start+evidence-1}').scrollIntoView({block:'center'})">回看第 ${evidence} 段 ↑</button>`
 }
