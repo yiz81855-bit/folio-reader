@@ -86,7 +86,7 @@
     "2026-12-03"
    ]
   ],
-  "date": "2026-12-26T21:37:47.760681+00:00",
+  "date": "2026-12-26T21:46:33.243256+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -147,7 +147,7 @@
     "2026-12-26"
    ]
   ],
-  "date": "2026-12-26T21:37:48.289473+00:00",
+  "date": "2026-12-26T21:46:33.710943+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -208,7 +208,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:37:48.289778+00:00",
+  "date": "2026-12-26T21:46:33.711016+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -311,7 +311,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:48.289938+00:00",
+  "date": "2026-12-26T21:46:33.722650+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -327,6 +327,12 @@
     "国际社会",
     "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+    "2026-12-26"
+   ],
+   [
+    "国际社会",
+    "Hezbollah's top military commander targeted in air strike, Israel says",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
     "2026-12-26"
    ],
    [
@@ -394,15 +400,9 @@
     "US storm continues to disrupt holiday travel",
     "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
     "2026-12-26"
-   ],
-   [
-    "国际社会",
-    "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
-    "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:37:48.289963+00:00",
+  "date": "2026-12-26T21:46:33.722680+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -501,7 +501,7 @@
     "2026-12-24"
    ]
   ],
-  "date": "2026-12-26T21:37:48.290021+00:00",
+  "date": "2026-12-26T21:46:33.722734+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -592,7 +592,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:37:48.290042+00:00",
+  "date": "2026-12-26T21:46:33.722749+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -684,7 +684,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:37:48.290062+00:00",
+  "date": "2026-12-26T21:46:33.722765+00:00",
   "status": "OK"
  },
  "Nature": {
@@ -841,7 +841,7 @@
     "2026-12-21"
    ]
   ],
-  "date": "2026-12-26T21:37:49.031103+00:00",
+  "date": "2026-12-26T21:46:34.410563+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -908,7 +908,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:37:49.123878+00:00",
+  "date": "2026-12-26T21:46:34.849694+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -999,7 +999,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:37:49.124141+00:00",
+  "date": "2026-12-26T21:46:34.849735+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1036,7 +1036,7 @@
     "2026-12-14"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124171+00:00",
+  "date": "2026-12-26T21:46:34.849752+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1103,7 +1103,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124191+00:00",
+  "date": "2026-12-26T21:46:34.849769+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1194,7 +1194,7 @@
     "2026-11-11"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124211+00:00",
+  "date": "2026-12-26T21:46:34.849786+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1285,7 +1285,7 @@
     "2026-12-19"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124231+00:00",
+  "date": "2026-12-26T21:46:34.849804+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1376,7 +1376,7 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124255+00:00",
+  "date": "2026-12-26T21:46:34.849819+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1419,7 +1419,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124275+00:00",
+  "date": "2026-12-26T21:46:34.849835+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1514,7 +1514,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:49.124653+00:00",
+  "date": "2026-12-26T21:46:34.849869+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1609,7 +1609,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:37:49.260399+00:00",
+  "date": "2026-12-26T21:46:34.849899+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1646,7 +1646,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:37:49.260535+00:00",
+  "date": "2026-12-26T21:46:34.849915+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1713,7 +1713,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260860+00:00",
+  "date": "2026-12-26T21:46:34.849928+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1751,14 +1751,14 @@
    ],
    [
     "科技创新",
-    "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
-    "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+    "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "2026-12-26"
    ],
    [
     "科技创新",
-    "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+    "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
     "2026-12-26"
    ],
    [
@@ -1804,7 +1804,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260890+00:00",
+  "date": "2026-12-26T21:46:34.849942+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1896,7 +1896,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260912+00:00",
+  "date": "2026-12-26T21:46:34.849958+00:00",
   "status": "OK"
  },
  "The Verge": {
@@ -1962,7 +1962,7 @@
     "2026-12-24"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260934+00:00",
+  "date": "2026-12-26T21:46:34.849989+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2054,7 +2054,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260951+00:00",
+  "date": "2026-12-26T21:46:34.850003+00:00",
   "status": "OK"
  },
  "The New Yorker": {
@@ -2144,7 +2144,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260967+00:00",
+  "date": "2026-12-26T21:46:34.850020+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2235,7 +2235,7 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260984+00:00",
+  "date": "2026-12-26T21:46:34.850034+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2326,7 +2326,7 @@
     "2026-12-15"
    ]
   ],
-  "date": "2026-12-26T21:37:49.260998+00:00",
+  "date": "2026-12-26T21:46:34.850049+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2417,7 +2417,7 @@
     "2026-12-16"
    ]
   ],
-  "date": "2026-12-26T21:37:49.261013+00:00",
+  "date": "2026-12-26T21:46:34.850064+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2484,7 +2484,7 @@
     "2026-11-30"
    ]
   ],
-  "date": "2026-12-26T21:37:49.261027+00:00",
+  "date": "2026-12-26T21:46:34.850087+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2551,7 +2551,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:37:49.261041+00:00",
+  "date": "2026-12-26T21:46:34.850108+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2619,12 +2619,24 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:37:49.261054+00:00",
+  "date": "2026-12-26T21:46:34.850131+00:00",
   "status": "OK"
  },
  "Psychology Today": {
   "ok": true,
   "rows": [
+   [
+    "心理行为",
+    "The Wandering Exile: The Psychology of Prince Harry",
+    "https://www.psychologytoday.com/us/blog/psyches-awakening/202612/the-wandering-exile-the-psychology-of-prince-harry",
+    "2026-12-26"
+   ],
+   [
+    "心理行为",
+    "When Your Teen Won’t Come Down for Dinner",
+    "https://www.psychologytoday.com/us/blog/modern-teen-therapy/202612/when-your-teen-wont-come-down-for-dinner",
+    "2026-12-26"
+   ],
    [
     "心理行为",
     "11 Essential New Year's Resolutions for College Parents",
@@ -2696,21 +2708,9 @@
     "Why Visiting Your Parents Can Make You Feel 16 Again",
     "https://www.psychologytoday.com/us/blog/un-numb/202612/why-visiting-your-parents-can-make-you-feel-16-again",
     "2026-12-26"
-   ],
-   [
-    "心理行为",
-    "Team Labels Hide the Choices That Really Matter",
-    "https://www.psychologytoday.com/us/blog/ambigamy/202611/team-labels-hide-the-choices-that-really-matter",
-    "2026-12-26"
-   ],
-   [
-    "心理行为",
-    "Why Is There Racial Segregation?",
-    "https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/why-is-there-racial-segregation",
-    "2026-12-26"
    ]
   ],
-  "date": "2026-12-26T21:37:49.261068+00:00",
+  "date": "2026-12-26T21:46:34.850150+00:00",
   "status": "OK"
  },
  "Greater Good Magazine": {
@@ -2801,7 +2801,7 @@
     "2026-12-07"
    ]
   ],
-  "date": "2026-12-26T21:37:50.015844+00:00",
+  "date": "2026-12-26T21:46:35.548025+00:00",
   "status": "OK"
  },
  "Behavioral Scientist": {
@@ -2868,7 +2868,7 @@
     "2026-07-05"
    ]
   ],
-  "date": "2026-12-26T21:37:50.015896+00:00",
+  "date": "2026-12-26T21:46:35.548072+00:00",
   "status": "OK"
  },
  "Scientific American Mind": {
@@ -2946,7 +2946,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:37:50.015917+00:00",
+  "date": "2026-12-26T21:46:35.548086+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3029,7 +3029,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:37:50.015969+00:00",
+  "date": "2026-12-26T21:46:35.548113+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3097,7 +3097,7 @@
     "2026-12-18"
    ]
   ],
-  "date": "2026-12-26T21:37:50.015996+00:00",
+  "date": "2026-12-26T21:46:35.548126+00:00",
   "status": "OK"
  },
  "Guardian Education": {
@@ -3188,7 +3188,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:37:50.016022+00:00",
+  "date": "2026-12-26T21:46:35.548142+00:00",
   "status": "OK"
  },
  "Science News": {
@@ -3278,7 +3278,7 @@
     "2026-12-16"
    ]
   ],
-  "date": "2026-12-26T21:37:50.016053+00:00",
+  "date": "2026-12-26T21:46:35.548159+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3369,7 +3369,7 @@
     "2026-10-27"
    ]
   ],
-  "date": "2026-12-26T21:37:50.028218+00:00",
+  "date": "2026-12-26T21:46:35.792788+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3448,7 +3448,7 @@
     "2026-12-07"
    ]
   ],
-  "date": "2026-12-26T21:37:50.028251+00:00",
+  "date": "2026-12-26T21:46:35.792833+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3539,7 +3539,7 @@
     "2026-12-17"
    ]
   ],
-  "date": "2026-12-26T21:37:50.028269+00:00",
+  "date": "2026-12-26T21:46:35.792847+00:00",
   "ok": true,
   "status": "OK"
  }
