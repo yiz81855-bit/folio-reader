@@ -79,7 +79,7 @@ async function restoreBackup(e){
  localStorage.setItem(key,JSON.stringify(x));location.reload()
  }catch{$('#restoreStatus').textContent='备份格式无效或空间不足，未恢复。'}
 }
-const cat={collection:'',area:'',rank:'',length:'',since:'',type:'',favorites:''}
+const cat={track:'',collection:'',area:'',rank:'',length:'',since:'',type:'',favorites:''}
 function thisWeek(x){
  const now=cnDate(),day=(new Date(now).getUTCDay()+6)%7
  const date=db.shortReads?.[x.uid]?.date
@@ -89,6 +89,7 @@ function pubIndex(match){
  const rows=[],seen=new Set(),names=new Set(),areas=new Set()
  function add(m,tag,t,url,d,type,i=null,stats=null){
  const selection=cat.collection==='exam'&&i!=null?get(i).selection:null
+ if(cat.track&&selection?.track!==cat.track)return
  if(selection)stats=selection.stats
  names.add(m);areas.add(tag)
  const key=t.toLowerCase().replace(/[^a-z0-9]/g,'')
@@ -103,7 +104,7 @@ function pubIndex(match){
  for(let [m,z,u,arr] of pubs)for(let [tag,t,url,d=''] of arr)add(m,tag,t,url,d.replace(' · ','-'),'原文链接')
  for(const [m,v] of Object.entries(daily.catalog))for(let [tag,t,url,d] of v.rows||[])add(m,tag,t,url,d,'原文链接')
  const dated=d=>/^\d{4}-\d{2}/.test(d)?d:''
- rows.sort((x,y)=>Number(x.tag==='研究期刊')-Number(y.tag==='研究期刊')||dated(y.d).localeCompare(dated(x.d))||Number(y.i!=null)-Number(x.i!=null))
+ rows.sort((x,y)=>Number(y.selection?.track==='精读优先')-Number(x.selection?.track==='精读优先')||Number(x.tag==='研究期刊')-Number(y.tag==='研究期刊')||dated(y.d).localeCompare(dated(x.d))||Number(y.i!=null)-Number(x.i!=null))
  const sel=(k,label,values)=>`<select aria-label="${label}" onchange="catalogPage=0;${k==='pub'?'filter':'cat.'+k}=this.value;list()"><option value="">${label}</option>${values.map(x=>{const [v,l]=Array.isArray(x)?x:[x,x];return `<option value="${E(v)}" ${(k==='pub'?filter:cat[k])===v?'selected':''}>${E(l)}</option>`}).join('')}</select>`
  const fav=db.prefs.pubs.includes(filter)
  const stampDate=daily.catalog[filter]?.date||daily.feeds[filter]?.date
@@ -112,11 +113,11 @@ function pubIndex(match){
  catalogPage=Math.max(0,Math.min(catalogPage,pages-1))
  const shortcut=(k,label)=>`<button aria-pressed="${cat.collection===k}" onclick="openEditionFilter('${k}')">${label}</button>`
  return `<div class=collections>${shortcut('','全部')}${shortcut('exam','400–450 词精读')}${shortcut('sources','新增外刊')}<button onclick="publicationMenu()">按刊选读 ↓</button></div>
- <div class=editionNote>${cat.collection==='exam'?`<b>本周已答 ${daily.articles.filter(x=>x.selection&&thisWeek(x)).length} / 10 篇</b>　每周一按北京时间重新计数，重复答题只计一次。<br>完整短文与连续节选。只计英文单词，连字符词计一词。难度按句长和长词占比估算。`:'外链仅收录标题与出处，需联网，部分原刊可能限制访问。词数和难度仅适用于站内文章。'}</div>
- <div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',cat.collection==='exam'?[['全文精读','站内精读']]:['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
+ <div class=editionNote>${cat.collection==='exam'?`<b>本周已答 ${daily.articles.filter(x=>x.selection&&thisWeek(x)).length} / 10 篇</b>　每周一按北京时间重新计数，重复答题只计一次。<br>优先练习需要辨析论证与证据的文章。<button class=whyLevel onclick="showReference()">如何选篇？</button>`:'外链仅收录标题与出处，需联网，部分原刊可能限制访问。词数和难度仅适用于站内文章。'}</div>
+ <div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',cat.collection==='exam'?[['全文精读','站内精读']]:['全文精读','研究摘要','原文链接'])}${cat.collection==='exam'?sel('track','全部训练',['精读优先','泛读热身']):sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
  <div class=journalBar><h2>${E(filter||(cat.collection==='exam'?'精读选篇':'近期文章'))} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>'+(daily.catalog[filter]?.ok===false?'缓存于 ':'更新于 ')+stamp(stampDate)+'</small>':''}`:''}</div></div>
  ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i},null,${!!x.selection})"`
- return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.selection?(x.selection.end-x.selection.start===get(x.i).p.length?'完整短文':'原文节选'):x.type}${x.selection&&thisWeek(get(x.i))?' · 本周已答':''}${x.m==='Science News'?' · 可能限制访问':''} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章。请重置筛选，或清除搜索词后重试。</p>'}
+ return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.selection?(x.selection.end-x.selection.start===get(x.i).p.length?'完整短文':'原文节选'):x.type}${x.selection&&thisWeek(get(x.i))?' · 本周已答':''}${x.m==='Science News'?' · 可能限制访问':''} ${x.stats?' · '+(x.selection?.track||ranks[x.stats.d.rank])+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章。请重置筛选，或清除搜索词后重试。</p>'}
  ${pages>1?`<div class=journalBar><button onclick="flipCat(-1)" ${!catalogPage?'disabled':''}>上一页</button>${catalogPage+1} / ${pages}<button onclick="flipCat(1)" ${catalogPage===pages-1?'disabled':''}>下一页</button></div>`:''}`
 }
 function togglePub(){let v=db.prefs.pubs;db.prefs.pubs=v.includes(filter)?v.filter(x=>x!==filter):v.concat(filter);save();list()}
@@ -198,9 +199,11 @@ function renderSelection(){
  const full=end-start===a.p.length
  main.innerHTML=`<article class="reader wide extract" data-font="${E(db.typeface||'book')}" style="--size:${db.size||21}px;--leading:${db.leading||1.82}">
  <span class=issue aria-hidden=true></span>
- <div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 精读选篇</button><small>${full?'完整短文':'连续节选'} · ${stats.d.total} 词 · ${ranks[stats.d.rank]}</small></div>
+ <div class="flex spread"><button onclick="stopAudio();draw();scrollTo(0,0)">← 精读选篇</button><small>${full?'完整短文':'连续节选'} · ${stats.d.total} 词 · ${E(a.selection.track)}</small></div>
  <div class=articleIntro><h1 lang=en>${E(a.t)}</h1></div>
  <div class=byline>${E(a.by)} · ${E(a.m)} · ${E(a.date)}<br>${link(a.url,'原刊')}　${link('https://creativecommons.org/licenses/by/'+license+'/','CC BY '+license)}</div>
+ <details class=readingGuide><summary>阅读提示 · 句均 ${stats.d.mean} 词</summary><p>${E(a.selection.guide)}</p>
+ <small>30 词以上（含）长句 ${stats.d.complex} 句 · 7 字母及以上词占 ${stats.d.share}%</small> <button class=whyLevel onclick="showReference()">查看参照</button></details>
  <div class=tools><button onclick="document.querySelector('.quickCheck').scrollIntoView()">自测 ↓</button>
  <button onclick="document.querySelector('.extract').classList.toggle('showZH');this.setAttribute('aria-pressed',String(document.querySelector('.extract').classList.contains('showZH')))" aria-pressed=false>对照译文</button>
  <button class=right onclick="read(${id})">站内全文 →</button></div>
@@ -219,4 +222,15 @@ function checkSelectionAnswer(i){
  save()
  document.querySelectorAll('.quickCheck .choice').forEach((el,k)=>el.setAttribute('aria-pressed',String(k===i)))
  $('#shortResult').innerHTML=`<p>${answer===i?'回答正确':'正确答案为 '+'ABC'[answer]}。 ${E(why)}</p><button onclick="document.querySelector('#p${start+evidence-1}').scrollIntoView({block:'center'})">回看第 ${evidence} 段 ↑</button>`
+}
+function showReference(){
+ modal('如何选篇？',`<section class="levelReference">
+ <p><b>精读优先</b>　适合拆解长句、辨别立场或跨段推理。短句较多的文章，如果需要审视论据与结论的关系，也会入选。</p>
+ <p><b>泛读热身</b>　以事实定位、过程说明或数据整理为主。专有名词较多也可能拉高词长。</p>
+ <h3>英语一 Part A · 12 篇样本</h3>
+ <p>2023–2025 年公开转录正文，不含题干与选项。各指标取 12 篇的中位数。</p>
+ <dl><dt>篇幅</dt><dd>421 词</dd><dt>平均句长</dt><dd>22.6 词</dd><dt>至少 30 词的句子</dt><dd>4.5 句 / 篇</dd><dt>至少 7 个字母的词</dt><dd>28.8%</dd></dl>
+ <p>只计英文单词，连字符词计一词，数字不计。自动分句可能受标题、缩写影响。句长和词长只能提示阅读负担，不能直接衡量从句难度或生词量。</p>
+ <p>分组由编辑判断，未经考试标定。每篇一道自编题只用于检查理解。</p>
+ 公开转录 · ${[2023,2024,2025].map(y=>link('https://study.aseeker.bio/english/paper/'+y+'_english1/',String(y))).join('　')}</section>`)
 }

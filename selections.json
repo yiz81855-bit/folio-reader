@@ -11,7 +11,9 @@
       "They use unfamiliar numerical codes."
     ],
     "answer": 0,
-    "why": "标签可能放在包装背面，消费者不易看到。"
+    "why": "标签可能放在包装背面，消费者不易看到。",
+    "guide": "追踪让步从句。区分识别标签、购买意愿与实际行为三种证据。",
+    "track": "精读优先"
   },
   "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/": {
     "key": "2e459adb695de8ac8729b3315b23e9c8ab32a9e5e771c7ff2b342fa2a07b3bb8",
@@ -25,7 +27,9 @@
       "The spread of a common education policy"
     ],
     "answer": 1,
-    "why": "开篇将地区新闻归为政治与环境两条主线。"
+    "why": "开篇将地区新闻归为政治与环境两条主线。",
+    "guide": "辨认转折与让步，找出环境问题与政策选择之间的因果关系。",
+    "track": "精读优先"
   },
   "https://ourworldindata.org/internet-history-just-begun": {
     "key": "ec846f875a1af2635ca49fa7ef6b87d1ef63ebfd9a08f93fb0184914118496dd",
@@ -39,7 +43,9 @@
       "The creation of the World Wide Web"
     ],
     "answer": 2,
-    "why": "作者将万维网的诞生与更早的互联网历史区分开来。"
+    "why": "作者将万维网的诞生与更早的互联网历史区分开来。",
+    "guide": "按时间线梳理技术扩散。长句主要描述历史与统计数据。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/children-not-in-school": {
     "key": "81aec91e044ef5edc36228f752bbc8f76a832be348389a6daa3e2c14f0bd16b7",
@@ -53,7 +59,9 @@
       "It encourages families to move to cities."
     ],
     "answer": 0,
-    "why": "贫困家庭可能需要孩子在小农场劳动，导致早退学或无法入学。"
+    "why": "贫困家庭可能需要孩子在小农场劳动，导致早退学或无法入学。",
+    "guide": "沿着贫困和暴力两条线索找出失学原因，留意举例与概括。",
+    "track": "泛读热身"
   },
   "https://globalvoices.org/2026/09/01/when-the-lights-go-out-in-libyas-cyrenaica/": {
     "key": "39548e63ea5976a47f7c984c3343ace208508967f5bdbb4ab9d9c40af91c3c5c",
@@ -67,7 +75,9 @@
       "They have ended local oil production."
     ],
     "answer": 1,
-    "why": "供电问题让当地人想起长期的权力集中与地区不平等。"
+    "why": "供电问题让当地人想起长期的权力集中与地区不平等。",
+    "guide": "把停电事件与地区历史联系起来，区分技术原因和政治含义。",
+    "track": "精读优先"
   },
   "https://ourworldindata.org/which-countries-have-already-passed-peak-population-and-when-will-the-rest-do-so": {
     "key": "40237c5869ff1144ef5733f561aee0905787da436afd86d919b7e69d92ea4a34",
@@ -81,7 +91,9 @@
       "Immigration"
     ],
     "answer": 2,
-    "why": "部分高收入国家依靠人口流入维持或增加人口。"
+    "why": "部分高收入国家依靠人口流入维持或增加人口。",
+    "guide": "注意有关迁移的条件句，区分预测情景和已知事实。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/income-inequality-before-and-after-taxes": {
     "key": "fc209ae67b7327c6fa45e673de01a3449b7a2f307c8d612206c4b430e4783ad1",
@@ -95,7 +107,9 @@
       "The pace of economic growth"
     ],
     "answer": 0,
-    "why": "比较税收和福利转移前后的收入差距，可以观察再分配的程度。"
+    "why": "比较税收和福利转移前后的收入差距，可以观察再分配的程度。",
+    "guide": "先分清税前、税后两种口径，再读图表说明中的比较关系。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/global-land-for-agriculture": {
     "key": "d5b4bea5acda3188cca2a0394fb6a7da3d72fb2be32ca894199e681b23936078",
@@ -109,7 +123,9 @@
       "All land used to grow human food"
     ],
     "answer": 1,
-    "why": "统计畜牧业用地时还需计入生产饲料的耕地。"
+    "why": "统计畜牧业用地时还需计入生产饲料的耕地。",
+    "guide": "整理土地用途的分类与占比，留意总量和子集之间的区别。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/lonely-not-alone": {
     "key": "d9bd12dd9ca633dc7b5118d5f0242c3623469980c75486a4009e90426355c81b",
@@ -123,7 +139,9 @@
       "Living alone and feeling lonely"
     ],
     "answer": 2,
-    "why": "独居是一种居住状态，并不必然带来孤独感。"
+    "why": "独居是一种居住状态，并不必然带来孤独感。",
+    "guide": "区分独居与孤独，判断跨国比较能否支持流行观点。",
+    "track": "精读优先"
   },
   "https://globalvoices.org/2026/08/02/nepals-community-forests-offer-climate-solutions-one-leaf-at-a-time/": {
     "key": "1b79d76c00f4af55ccd0a5e7303d91f3f19a13287688592329ad70f781dc76b6",
@@ -137,7 +155,9 @@
       "By replacing leaves with plastic"
     ],
     "answer": 0,
-    "why": "文中介绍了当地妇女使用电动设备加工叶盘的实例。"
+    "why": "文中介绍了当地妇女使用电动设备加工叶盘的实例。",
+    "guide": "追踪叶盘生产流程。机构名称和地名较多，主要练习事实定位。",
+    "track": "泛读热身"
   },
   "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/": {
     "key": "ee51367f161883c570ba235397c4999f862a60d29fe15b9533775fb21fbc8bf2",
@@ -151,7 +171,9 @@
       "A change in the national currency"
     ],
     "answer": 1,
-    "why": "她把语言复兴、文化保存和环境保护联系起来。"
+    "why": "她把语言复兴、文化保存和环境保护联系起来。",
+    "guide": "访谈以人物经历为主，长词多来自专名。练习寻找项目目标。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/life-on-earth": {
     "key": "675bfe868ee165e01fb197580fd7fa884ae3b9c424e57d9701ea834d352596e0",
@@ -165,7 +187,9 @@
       "By measuring tonnes of carbon"
     ],
     "answer": 2,
-    "why": "作者采用碳的质量作为不同生命形式之间的共同量尺。"
+    "why": "作者采用碳的质量作为不同生命形式之间的共同量尺。",
+    "guide": "先辨别生物量的计量单位，再梳理各类生物的数量级。",
+    "track": "泛读热身"
   },
   "https://ourworldindata.org/collective-pessimism-and-our-inability-to-guess-the-happiness-of-others": {
     "key": "32b794ee2dc8a4085bd760202cc5eecf0198369f846e3052413fefbf965e7969",
@@ -179,7 +203,9 @@
       "Ignoring differences in population size"
     ],
     "answer": 0,
-    "why": "作者指出人们往往低估周围人的平均幸福程度。"
+    "why": "作者指出人们往往低估周围人的平均幸福程度。",
+    "guide": "拆解嵌套宾语从句，比较对熟人与对公众幸福感的判断。",
+    "track": "精读优先"
   },
   "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai": {
     "key": "08ff5dfd212aa2585c34528a660d9603d7539054f96b2a6186d0b19ee7819d33",
@@ -193,6 +219,88 @@
       "They use identical survey questions."
     ],
     "answer": 1,
-    "why": "网上的讨论未必代表美国公众的整体态度。"
+    "why": "网上的讨论未必代表美国公众的整体态度。",
+    "guide": "辨别调查问法和调查结果，找出作者对网络讨论的保留态度。",
+    "track": "泛读热身"
+  },
+  "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/": {
+    "start": 12,
+    "end": 21,
+    "key": "086895e4f3485c5f268f9fe98fbcdfa591e8ef4376972b7016246477fad2ab4b",
+    "evidence": 7,
+    "q": "Why might the Brazilian program appeal to reformers facing political uncertainty?",
+    "choices": [
+      "It transfers all judicial authority to local volunteers.",
+      "It may sustain protection beyond a change of government.",
+      "It limits training to a single response to flooding."
+    ],
+    "answer": 1,
+    "why": "报告强调改革有可能跨越政治变动，维持问责和社区保护。",
+    "guide": "拆开报告中的并列动词，判断地方培训怎样支撑长期制度改革。",
+    "track": "精读优先"
+  },
+  "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/": {
+    "start": 13,
+    "end": 22,
+    "key": "5e371d8d58d820bb775d5698a93f6c192b765d3f5d70d4a211a42442718e0215",
+    "evidence": 4,
+    "q": "Why does Catacora Vargas mention agricultural subsidies?",
+    "choices": [
+      "To question whether expanding output alone can end hunger",
+      "To show how subsidies eliminated food insecurity",
+      "To estimate the cost of community seed exchanges"
+    ],
+    "answer": 0,
+    "why": "巨额补贴与饥饿持续并存，作者借此质疑单靠增产的承诺。",
+    "guide": "区分受访者观点与事实陈述，检验补贴、增产和饥饿之间的推论。",
+    "track": "精读优先"
+  },
+  "https://globalvoices.org/2026/11/05/unmarried-chinese-women-are-rewriting-the-marriage-script/": {
+    "start": 2,
+    "end": 11,
+    "key": "c4aaf573b346462563fd9e7ceb11db7a4c33f6c349cf0bcc02cacecfd63e2715",
+    "evidence": 7,
+    "q": "What change does the author see in the vocabulary of unmarried women?",
+    "choices": [
+      "A return to judging women mainly by age",
+      "A decline in all forms of family pressure",
+      "A growing willingness to challenge the standards themselves"
+    ],
+    "answer": 2,
+    "why": "讨论从如何符合要求转向是否应该接受这些要求。",
+    "guide": "跟踪称谓变化，辨别语言变化与社会压力之间的转折。",
+    "track": "精读优先"
+  },
+  "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/": {
+    "start": 5,
+    "end": 11,
+    "key": "434f4a1e1c808cef3e66f0883e0638feb908d207e830ee0048e82bf2aebaa4e2",
+    "evidence": 6,
+    "q": "What tension does the author identify in China’s approach to parenthood?",
+    "choices": [
+      "Legal protection has made the cost of childcare irrelevant.",
+      "Birth policies have shifted faster than workplace incentives.",
+      "Employers have taken over all family expenses."
+    ],
+    "answer": 1,
+    "why": "鼓励生育的政策已改变，生育成本的分担机制却未同步改变。",
+    "guide": "识别因果链与让步关系，分析政策目标和用工动机之间的矛盾。",
+    "track": "精读优先"
+  },
+  "https://ourworldindata.org/food-ghg-emissions": {
+    "start": 4,
+    "end": 11,
+    "key": "ae0ec77fda603ef5ab4eb68f29729d9081523a881132d5b8712e96e8b548f3fb",
+    "evidence": 7,
+    "q": "Why does the author compare agriculture with energy production?",
+    "choices": [
+      "To show that cutting farm emissions has a less obvious path",
+      "To argue that transport accounts for most food emissions",
+      "To suggest that nuclear energy can replace fertilizer"
+    ],
+    "answer": 0,
+    "why": "能源领域已有可扩大的低碳替代方案，农业减排路径则较不明朗。",
+    "guide": "核对百分比的分母，再判断末段能源类比的作用。",
+    "track": "精读优先"
   }
 }
