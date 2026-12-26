@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict')
 ;(async()=>{
-const b=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge'})
+const b=await chromium.launch({...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{channel:process.env.BROWSER_CHANNEL||'msedge'})})
 try{
 for(const width of [390,820,1440,320]){
 const p=await b.newPage({viewport:{width,height:910}})
@@ -18,6 +18,18 @@ words:['children','make a decision','decision','run'].map(w=>({w,id:3,z:'测试'
 clips:[{s:'saved',draft:'old',n:0,id:0}],read:{0:{time:1234,done:[0],pos:0,notes:[['a','z']]}},mode:1})))
 await p.reload()
 await fit();await ok(()=>document.title.startsWith('options')&&document.querySelectorAll('.spreadBook .pick').length===7)
+await click('.editionNav button:last-child');await fit()
+await ok(()=>document.querySelectorAll('a.pubEntry').length>0&&!document.querySelector('button.pubEntry'))
+await click('.collections button:last-child')
+await click('[data-publication="Carbon Brief"]');await fit()
+await ok(()=>[...document.querySelectorAll('.pubEntry')].every(a=>new URL(a.href).hostname.endsWith('carbonbrief.org')))
+await click('.collections button:nth-child(2)');await fit()
+await ok(()=>!!document.querySelector('button.pubEntry')&&[...document.querySelectorAll('.pubEntry')].every(b=>/\b4([0-4]\d|50) 词/.test(b.innerText)))
+await click('button.pubEntry');await p.waitForSelector('.reader')
+await click('.jumpBtn');await click('[data-para="1"]')
+await ok(()=>document.activeElement.id==='p1'&&document.querySelector('#p1').getBoundingClientRect().top>=0)
+await click('.typeBtn');await p.waitForSelector('dialog[open] .pref');await p.keyboard.press('Escape')
+await click('.brand')
 await click('.folioLine button');await click('.issueRow')
 await click('.pick');await p.waitForSelector('.reader');await fit()
 await click('.moreBtn');await click('.worklinks button');await ok(()=>document.querySelectorAll('.ideas article').length===a.p.length)

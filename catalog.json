@@ -3214,5 +3214,248 @@
   ],
   "date": "2026-12-26T02:22:30.217848+00:00",
   "status": "OK"
+ },
+ "Science News": {
+  "rows": [
+   [
+    "科学探索",
+    "Pancreatic cancer research leapt forward in 2026",
+    "https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib",
+    "2026-12-24"
+   ],
+   [
+    "科学探索",
+    "We loved meeting these 6 species this year",
+    "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
+    "2026-12-23"
+   ],
+   [
+    "科学探索",
+    "This fish’s cells can be turned into tiny lasers",
+    "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light",
+    "2026-12-22"
+   ],
+   [
+    "科学探索",
+    "We’re talking less. Here’s why that matters",
+    "https://www.sciencenews.org/article/talking-less-words-disconnect-podcast",
+    "2026-12-22"
+   ],
+   [
+    "科学探索",
+    "Following health tips can take up to 22 hours daily. Who has that?",
+    "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
+    "2026-12-21"
+   ],
+   [
+    "科学探索",
+    "“Galileo” briefly brought science to Broadway",
+    "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
+    "2026-12-21"
+   ],
+   [
+    "科学探索",
+    "White-tailed deer could help Rudolph pull Santa’s sleigh",
+    "https://www.sciencenews.org/article/white-tailed-deer-rudolph-santa-uv",
+    "2026-12-18"
+   ],
+   [
+    "科学探索",
+    "We could really use Carl Sagan today",
+    "https://www.sciencenews.org/article/astronomer-carl-sagan-champion-science",
+    "2026-12-18"
+   ],
+   [
+    "科学探索",
+    "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
+    "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
+    "2026-12-18"
+   ],
+   [
+    "科学探索",
+    "Excitement and career anxiety were mixed at a major AI conference",
+    "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious",
+    "2026-12-17"
+   ],
+   [
+    "科学探索",
+    "For a galactic getaway, build a stellar engine",
+    "https://www.sciencenews.org/article/stellar-engine-galactic-getaway-space",
+    "2026-12-17"
+   ],
+   [
+    "科学探索",
+    "A new superconductor works near zero degrees Celsius",
+    "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+    "2026-12-16"
+   ],
+   [
+    "科学探索",
+    "A lucky soil sample yields a potent new antibiotic against TB",
+    "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+    "2026-12-16"
+   ],
+   [
+    "科学探索",
+    "An alien ocean’s glint could lead us to a habitable world",
+    "https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable",
+    "2026-12-16"
+   ]
+  ],
+  "date": "2026-12-26T21:22:40.836141+00:00",
+  "ok": true,
+  "status": "OK"
+ },
+ "The Public Domain Review": {
+  "rows": [
+   [
+    "人文历史",
+    "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
+    "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
+    "2026-12-09"
+   ],
+   [
+    "人文历史",
+    "Demanding the Impossible: Bruno Taut’s Alpine Architektur (1919)",
+    "https://publicdomainreview.org/collection/alpine-architecture",
+    "2026-12-09"
+   ],
+   [
+    "人文历史",
+    "Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917)",
+    "https://publicdomainreview.org/collection/talking-gloves",
+    "2026-12-08"
+   ],
+   [
+    "人文历史",
+    "Ólafur Brynjúlfsson’s Illustrations of the Icelandic Edda (1760)",
+    "https://publicdomainreview.org/collection/olafur-brynjulfsson-edda",
+    "2026-12-07"
+   ],
+   [
+    "人文历史",
+    "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+    "https://publicdomainreview.org/essay/bickering-buildings",
+    "2026-11-24"
+   ],
+   [
+    "人文历史",
+    "“What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917",
+    "https://publicdomainreview.org/collection/anti-metric-cartoon",
+    "2026-11-24"
+   ],
+   [
+    "人文历史",
+    "Julien Offray de La Mettrie’s Man a Machine (1749 edition)",
+    "https://publicdomainreview.org/collection/man-a-machine",
+    "2026-11-24"
+   ],
+   [
+    "人文历史",
+    "Miniatures from Christine de Pizan’s Epistle of Othea (ca. 1460)",
+    "https://publicdomainreview.org/collection/epistle-of-othea",
+    "2026-11-18"
+   ],
+   [
+    "人文历史",
+    "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
+    "https://publicdomainreview.org/essay/soldiers-of-misfortune",
+    "2026-11-11"
+   ],
+   [
+    "人文历史",
+    "The Triumph of Labour: Walter Crane’s Cartoons for the Cause (1896)",
+    "https://publicdomainreview.org/collection/walter-crane-cartoons-for-the-cause",
+    "2026-11-11"
+   ],
+   [
+    "人文历史",
+    "D. W. Griffith’s A Corner in Wheat (1909)",
+    "https://publicdomainreview.org/collection/a-corner-in-wheat",
+    "2026-11-10"
+   ]
+  ],
+  "date": "2026-12-26T21:22:43.051170+00:00",
+  "ok": true,
+  "status": "OK"
+ },
+ "Carbon Brief": {
+  "rows": [
+   [
+    "气候政策",
+    "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+    "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+    "2026-12-18"
+   ],
+   [
+    "气候政策",
+    "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+    "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+    "2026-12-18"
+   ],
+   [
+    "气候政策",
+    "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "2026-12-17"
+   ],
+   [
+    "气候政策",
+    "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+    "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+    "2026-12-16"
+   ],
+   [
+    "气候政策",
+    "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+    "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+    "2026-12-15"
+   ],
+   [
+    "气候政策",
+    "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+    "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+    "2026-12-14"
+   ],
+   [
+    "气候政策",
+    "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+    "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+    "2026-12-11"
+   ],
+   [
+    "气候政策",
+    "UN land report: Five key takeaways for climate, food, nature and people",
+    "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+    "2026-12-10"
+   ],
+   [
+    "气候政策",
+    "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+    "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+    "2026-12-09"
+   ],
+   [
+    "气候政策",
+    "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+    "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+    "2026-12-08"
+   ],
+   [
+    "气候政策",
+    "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+    "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+    "2026-12-07"
+   ],
+   [
+    "气候政策",
+    "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+    "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+    "2026-12-07"
+   ]
+  ],
+  "date": "2026-12-26T21:22:43.051903+00:00",
+  "ok": true,
+  "status": "OK"
  }
 }

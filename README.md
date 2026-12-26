@@ -37,3 +37,10 @@ journals.py 从 Crossref 获取出版方提交的摘要，只接受明确标为�
 每日优先从 Global Voices 和 Our World in Data 各选一篇，通过许可、原文完整性及长度检查后翻译。没有新稿时尝试往期报道，不用论文摘要补足数量。周日有一篇全文时可另加一篇授权摘要。并非每天都有可用新稿。正文库仅收录 kind=feature 的文章，原有记录保持顺序和编号。全文指英文文字正文，不含原网页图表、媒体、文献注释和导航。中文翻译非官方，原发日期见阅读页。
 
 来源规则见 https://ourworldindata.org/faqs 和 https://globalvoices.org/about/global-voices-attribution-policy/ 。自动检查无法代替人工审核。新增来源要核对权利、署名、文章链接、许可链接和翻译声明。
+
+### 2026-12-27 阅读版更新
+
+- 首页优先显示续读和到期生词。按刊选读列出收藏、新增及全部有内容的刊物。正文的目录可按段首定位，Aa 打开已有排版偏好。
+- 400–450 词视图仅选择有站内全文且实际英语词数在此区间的文章。难度沿用句长、长词占比的粗估，不能等同于英语一命题难度。
+- 新增 [Science News](https://www.sciencenews.org/feed)、[Carbon Brief](https://www.carbonbrief.org/feed/) 和 [The Public Domain Review](https://publicdomainreview.org/rss.xml) 官方订阅源。仅索引标题、链接、日期、分类，版权归原出版方，不转载正文、配图或 RSS 摘要。后者只取 essay 和 collection。首次测试 Science News 的 RSS 可用，文章页对测试客户端返回 403。目录是构建时快照，更新失败保留缓存。
+- 在安装工作流依赖和 Playwright 后，运行 `python syntax.py`、`node build.cjs`、`node archive-check.cjs`。在 dist 启动本地 HTTP 服务后，以 `CHROME_PATH=/path/to/chrome node optionsqa.cjs http://127.0.0.1:8193/` 测试四种视口及旧数据兼容性。

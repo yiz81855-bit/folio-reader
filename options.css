@@ -27,7 +27,6 @@ button,input,select,textarea,dialog,.reader .tools button,.soft,.primary,.review
 .spreadBook .sub{font:17px/1.65 var(--sans);color:inherit;opacity:.86}
 .spreadBook .firstStory .sub{font:21px/1.65 'Songti SC',SimSun,serif}
 .spreadBook .pick small{font-size:14px;display:block;margin-top:10px}
-.spreadBook .secondStory+.secondStory{border-top:1px solid var(--line);padding-top:20px}
 .storyIndex{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);padding-top:25px;gap:24px;margin-top:28px}
 .storyIndex .pick:not(:first-child){padding-left:18px;border-left:1px solid var(--line)}
 .storyIndex .pick .story{padding-top:0}
@@ -106,3 +105,92 @@ button,input,select,textarea,dialog,.reader .tools button,.soft,.primary,.review
 .reader.training .tools>.fadePanel{display:grid}
 .preferences h3{margin:16px 0 0}
 .night .preferences select,.night .filtersBox select,.night .journalActions select{background:var(--paper);color:inherit}
+
+/* Edition, publication picker and reading column */
+body:has(.issue) header>div{border-bottom:1px solid var(--line)}
+body:has(.issue) nav{border:none}
+body:has(.issue) nav button.on{box-shadow:inset 0 -2px var(--accent)}
+body:has(.issue) .brand{font-size:46px;letter-spacing:-.055em}
+body:has(.issue) .dateline{display:none}
+body:has(.issue) header .theme{margin-right:14px}
+@media(min-width:901px){
+ body:has(.issue) header>div{grid-template-columns:auto 1fr auto auto;padding-block:15px;gap:20px}
+ body:has(.issue) .brand{grid-column:1;grid-row:1;padding:6px 0 0}
+ body:has(.issue) nav{grid-column:2;grid-row:1;gap:clamp(18px,3vw,48px)}
+ body:has(.issue) header .theme{grid-column:3;margin:0}
+ body:has(.issue) header .primary{grid-column:4}
+}
+@media(min-width:701px) and (max-width:900px){
+ body:has(.issue) header .theme{margin-right:68px}
+}
+.spreadBook .folioLine{padding-block:20px}
+.coverStory{display:block}
+.spreadBook .firstStory{background:#70897712;display:grid;grid-template-columns:1fr 46%;align-items:center}
+.spreadBook .firstStory .story{grid-column:1;grid-row:1;padding:clamp(24px,3.2vw,50px)}
+.spreadBook .firstStory .plate{grid-column:2;align-self:stretch;aspect-ratio:auto;min-height:300px;position:relative}
+.spreadBook .firstStory .plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spreadBook .firstStory:not(:has(.plate)){display:block}
+.spreadBook .firstStory h3{font-size:clamp(32px,3.5vw,50px);line-height:1.09;text-wrap:balance}
+.spreadBook .firstStory .sub{font:17px/1.7 var(--sans);margin:14px 0}
+.folioPrint img{filter:saturate(.69)}
+.editionNav,.collections{display:flex;gap:clamp(12px,3vw,34px);border-bottom:1px solid var(--line);align-items:center;flex-wrap:wrap;padding-block:10px}
+.editionNav button,.collections button{font-size:15px;padding:9px 0;color:var(--ink)}
+.editionNav button:last-child,.collections button:last-child{margin-left:auto}
+.collections button[aria-pressed=true],.editionNav button:hover,.collections button:hover{color:var(--accent);box-shadow:inset 0 -2px}
+.companions{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding-top:28px}
+.companions .secondStory .plate{float:right;width:29%;aspect-ratio:1.15;margin:0 0 10px 18px}
+.companions .secondStory .story{padding:0}
+.companions .secondStory h3{font-size:clamp(22px,2vw,28px);line-height:1.18}
+.spreadBook .kicker{font-size:14px;letter-spacing:0}
+.spreadBook .sub{font-size:15px}
+.editionNote{font-size:14px;line-height:1.65;margin:15px 0;color:var(--muted)}
+.pubGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr));gap:6px}
+.pubGrid button,.chapterList button{padding:13px;text-align:left;background:#70897713;font:16px/1.45 var(--serif)}
+.pubGrid button:hover,.chapterList button:hover{background:#70897728}
+.chapterList button{display:flex;gap:12px;width:100%;margin:4px 0;overflow-wrap:anywhere}
+.chapterList b{flex:none;min-width:36px;color:var(--accent)}
+.reader.wide:not(.parallel){max-width:748px}
+.reader .articleIntro{display:block;margin-top:26px}
+.reader .articleIntro .front{display:none}
+.reader .articleIntro h1{font:600 clamp(33px,4vw,52px)/1.11 Newsreader,Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
+.reader .subtitle{font:18px/1.6 var(--sans);margin-top:12px}
+.reader .tools .typeBtn{font:600 18px Georgia,serif}
+.reader .tools{gap:6px}
+.reader .block{scroll-margin-top:90px}
+.reader:not(.parallel) .en+.zh{padding-inline-start:16px;border-left:2px solid var(--line);margin-top:13px;font-size:calc(var(--size)*.76);line-height:1.8}
+.reader:not(.training) .block:has(.en+.zh){padding-block:16px}
+@media(max-width:800px){
+ .companions{display:block;padding:0}
+ .companions .secondStory{margin-top:20px}
+ .companions .secondStory+.secondStory{border-top:1px solid var(--line);padding-top:20px}
+ .companions .secondStory .plate{max-width:125px}
+ .reader .tools{gap:2px}
+ .reader .tools>button{padding-inline:4px}
+}
+@media(max-width:700px){
+ body:has(.issue) header>div{padding-top:12px}
+ body:has(.issue) .brand{font-size:40px}
+ .spreadBook .folioLine{padding-block:14px}
+ .spreadBook .firstStory{display:flex;flex-direction:column-reverse;align-items:stretch}
+ .spreadBook .firstStory .plate{min-height:0;aspect-ratio:2.65}
+ .spreadBook .firstStory .story{padding:20px}
+ .spreadBook .firstStory h3{font-size:clamp(27px,8vw,36px);text-wrap:pretty;margin:10px 0}
+ .spreadBook .firstStory .sub{font-size:16px;margin:9px 0}
+ .editionNav,.collections{gap:5px 14px;justify-content:space-between}
+ .editionNav button,.collections button{font-size:13px;min-height:40px}
+ .editionNav button:last-child,.collections button:last-child{margin:0}
+ .reader .articleIntro h1{font-size:31px}
+ .reader .articleIntro{margin-top:16px}
+ .reader .subtitle{font-size:16px}
+ .reader .tools{justify-content:space-between;flex-wrap:wrap}
+ .reader .tools>button{min-height:36px}
+ .reader .tools .seg button{padding-inline:5px}
+ .reader .block{scroll-margin-top:112px}
+ .reader .tools .moreBtn{font-size:0}
+ .reader .tools .moreBtn:before{content:'精读';font-size:14px}
+}
+@media(max-width:374px){
+ .reader .tools .seg button,.reader .tools>button{padding-inline:3px}
+ .reader .tools .typeBtn{font-size:15px}
+ .spreadBook .firstStory .story{padding:15px}
+}

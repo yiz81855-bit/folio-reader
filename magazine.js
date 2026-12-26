@@ -31,10 +31,13 @@ function magazine(picks){
  ${i<3?cover(v,'plate'):''}<div class=story>
  <div class=kicker>${E(v.subject)}　·　<cite>${E(v.m)}</cite></div>
  <h3 lang=en>${E(v.t)}</h3><div class=sub>${E(v.z)}</div>
- <small>${ranks[v.d.rank]}　·　约 ${Math.max(1,Math.ceil(v.d.total/120))} 分钟</small></div></button>`
+ <small>${v.d.total} 词　·　${ranks[v.d.rank]}　·　约 ${Math.max(1,Math.ceil(v.d.total/120))} 分钟</small></div></button>`
  return `<h1 class=issue>${x.date} · ${E(x.label)}</h1><section class=spreadBook>
  <div class=folioLine><em>${E(x.label)}</em><time>${x.date!==cnDate()?'存档 · ':''}${stamp(x.created)} 北京时间</time><button onclick="archive()">往期杂志 ↗</button></div>
- <div class=coverStory>${story(picks[0],0)}<aside>${picks.slice(1,3).map((v,i)=>story(v,i+1)).join('')}</aside></div>
+ <div class=coverStory>${story(picks[0],0)}</div>
+ <div class=editionNav><button onclick="document.querySelector('.shelfHead').scrollIntoView()">文章目录 ↓</button>
+ <button onclick="openEditionFilter('exam')">400–450 词精读</button><button onclick="openEditionFilter('sources')">新增外刊 →</button></div>
+ <div class=companions>${picks.slice(1,3).map((v,i)=>story(v,i+1)).join('')}</div>
  <div class=storyIndex>${picks.slice(3).map((v,i)=>story(v,i+3)).join('')}</div></section>`
 }
 function archive(){
@@ -76,7 +79,7 @@ async function restoreBackup(e){
  localStorage.setItem(key,JSON.stringify(x));location.reload()
  }catch{$('#restoreStatus').textContent='备份格式无效或空间不足，未恢复。'}
 }
-const cat={area:'',rank:'',length:'',since:'',type:'',favorites:''}
+const cat={collection:'',area:'',rank:'',length:'',since:'',type:'',favorites:''}
 function pubIndex(match){
  const rows=[],seen=new Set(),names=new Set(),areas=new Set()
  function add(m,tag,t,url,d,type,i=null,stats=null){
@@ -85,6 +88,8 @@ function pubIndex(match){
  if(seen.has(url)||seen.has(key)||d>cnDate()&&/^\d{4}-/.test(d))return
  seen.add(url);seen.add(key)
  if(filter&&m!==filter||cat.area&&tag!==cat.area||cat.type&&type!==cat.type||cat.favorites&&!db.prefs.pubs.includes(m)||cat.rank&&String(stats?.d.rank)!==cat.rank||cat.length&&stats?.band!==cat.length||cat.since&&(!/^\d{4}-/.test(d)||d<cnDate(Date.now()-Number(cat.since)*86400000))||!match([m,tag,t,d,i!=null?get(i).z:''].join(' ')))return
+ if(cat.collection==='exam'&&!(type==='全文精读'&&stats.d.total>=400&&stats.d.total<=450))return
+ if(cat.collection==='sources'&&!newTitles.includes(m))return
  rows.push({m,tag,t,url,d,type,i,stats})
  }
  daily.articles.forEach((x,j)=>{let stats=x.meta||assess({...x,i:-1-j});add(x.m,x.kind==='abstract'?'研究论文':stats.subject,x.t,x.url,x.date,x.kind==='abstract'?'研究摘要':'全文精读',-1-j,stats)})
@@ -98,10 +103,13 @@ function pubIndex(match){
  const pub=pubs.find(x=>x[0]===filter)
  const pages=Math.ceil(rows.length/20)
  catalogPage=Math.max(0,Math.min(catalogPage,pages-1))
- return `<div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
+ const shortcut=(k,label)=>`<button aria-pressed="${cat.collection===k}" onclick="openEditionFilter('${k}')">${label}</button>`
+ return `<div class=collections>${shortcut('','全部')}${shortcut('exam','400–450 词精读')}${shortcut('sources','新增外刊')}<button onclick="publicationMenu()">按刊选读 ↓</button></div>
+ <div class=editionNote>${cat.collection==='exam'?'按全文实际词数筛选。难度由句长与长词占比估算，非真题评级。':'外链仅收录标题与出处，需联网，部分原刊可能限制访问。词数和难度仅适用于站内文章。'}</div>
+ <div class=filtersBox>${sel('pub','全部刊物',[...names].sort())}${sel('area','全部领域',[...areas].sort())}${sel('type','阅读方式',['全文精读','研究摘要','原文链接'])}${sel('rank','站内难度',ranks.map((x,i)=>[String(i),x]))}${sel('length','站内篇幅',lengthLabels.map((x,i)=>[String(i),x]))}${sel('since','发布时间',[['7','近一周'],['30','近一月'],['365','近一年']])}${sel('favorites','所有收藏状态',[['yes','收藏的刊物']])}<button onclick="filter=query='';for(let k in cat)cat[k]='';catalogPage=0;libraryPage()">重置</button></div>
  <div class=journalBar><h2>${E(filter||'近期文章')} <i>${rows.length}</i></h2><div class=journalActions>${filter?`<button onclick="togglePub()">${fav?'取消收藏':'收藏本刊'}</button>${pub?link(pub[2],'刊物主页'):''}${stampDate?'<small>'+(daily.catalog[filter]?.ok===false?'缓存于 ':'更新于 ')+stamp(stampDate)+'</small>':''}`:''}</div></div>
  ${rows.slice(catalogPage*20,catalogPage*20+20).map(x=>{const open=x.i==null?`a target=_blank rel="noopener noreferrer" href="${E(x.url)}"`:`button onclick="read(${x.i})"`
- return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.type} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章</p>'}
+ return `<${open} class=pubEntry><div><div class=journalMeta><cite>${E(x.m)}</cite> ${E(x.tag)}　${E(x.d)}　${x.type}${x.m==='Science News'?' · 可能限制访问':''} ${x.stats?' · '+ranks[x.stats.d.rank]+' · '+x.stats.d.total+' 词':''}</div><h3 lang=en>${E(x.t)}</h3></div><span>${x.i==null?'↗':'→'}</span></${x.i==null?'a':'button'}>`}).join('')||'<p>暂无匹配文章。请重置筛选，或清除搜索词后重试。</p>'}
  ${pages>1?`<div class=journalBar><button onclick="flipCat(-1)" ${!catalogPage?'disabled':''}>上一页</button>${catalogPage+1} / ${pages}<button onclick="flipCat(1)" ${catalogPage===pages-1?'disabled':''}>下一页</button></div>`:''}`
 }
 function togglePub(){let v=db.prefs.pubs;db.prefs.pubs=v.includes(filter)?v.filter(x=>x!==filter):v.concat(filter);save();list()}
@@ -135,4 +143,40 @@ async function articlePacket(file){
  const body=await res.json()
  try{conn?.transaction('packets','readwrite').objectStore('packets').put(body,file)}catch{}
  return body
+}
+
+const newTitles=['Science News','Carbon Brief','The Public Domain Review']
+function openEditionFilter(collection,m=''){
+ for(const key in cat)cat[key]=''
+ if(page!==1)go(1)
+ cat.collection=collection
+ filter=m
+ query=''
+ catalogPage=0
+ libraryPage()
+ scrollTo(0,0)
+}
+function publicationMenu(){
+ const names=[...new Set([...daily.articles.map(v=>v.m),...pubs.filter(p=>p[3].length).map(p=>p[0]),...Object.keys(daily.catalog).filter(m=>daily.catalog[m].rows?.length)])]
+ const group=(label,arr)=>arr.length?`<h3>${label}</h3><div class=pubGrid>${arr.map(m=>`<button data-publication="${E(m)}">${E(m)}</button>`).join('')}</div>`:''
+ modal('按刊选读',`<div class=pubPicker>${group('收藏',names.filter(m=>db.prefs.pubs.includes(m)))}${group('新增',newTitles.filter(m=>names.includes(m)))}${group('全部刊物',names.sort())}</div>`)
+ $('.pubPicker').onclick=e=>{
+  const item=e.target.closest('[data-publication]')
+  if(item){dlg.close();openEditionFilter('',item.dataset.publication)}
+ }
+}
+function chapterMenu(){
+ modal('段落目录',`<div class=chapterList>${a.p.map(([en,zh],i)=>{
+  const text=(db.mode===2&&zh?zh:en).trim()
+  return `<button data-para="${i}"><b>${record.done.includes(i)?'✓ ':''}${i+1}</b><span>${E(text.slice(0,84))}${text.length>84?'…':''}</span></button>`
+ }).join('')}</div>`)
+ $('.chapterList').onclick=e=>{
+  const item=e.target.closest('[data-para]')
+  if(!item)return
+  dlg.close()
+  const node=$('#p'+item.dataset.para)
+  node.tabIndex=-1
+  node.focus({preventScroll:true})
+  node.scrollIntoView({block:'start'})
+ }
 }

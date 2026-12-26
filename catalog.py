@@ -45,6 +45,7 @@ def check(line):
             p=urlsplit(u)
             if not t or p.scheme not in ('https','http') or not any((p.hostname or '')==d or (p.hostname or '').endswith('.'+d) for d in domains.split(',')):continue
             url=urlunsplit(('https',p.netloc,p.path,'',''))
+            if name=='The Public Domain Review' and not p.path.startswith(('/essay/','/collection/')):continue
             if len(p.path)<3 or url in seen:continue
             d=text('pubDate') or text('published') or text('date')
             try:d=parsedate_to_datetime(d).date().isoformat()

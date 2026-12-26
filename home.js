@@ -38,7 +38,7 @@ function home(){
  const latest=items.filter(x=>db.read[x.i]&&x.progress<1).sort((a,b)=>db.read[b.i].time-db.read[a.i].time)[0]
  const options=(arr,v)=>arr.map(([k,l])=>`<option value="${E(k)}" ${k===v?'selected':''}>${E(l)}</option>`).join('')
  const select=(label,key,arr,v)=>`<select aria-label="${label}" onchange="${key}=this.value;list()">${options(arr,v)}</select>`
- main.innerHTML=`${magazine(picks)}${readingDesk(items,latest,picks)}<div class="flex spread shelfHead"><h2>文章目录</h2>${batch?`<button class="soft" id="fresh" onclick="fresh=!fresh;sectionKey='reading';topic=spanKey=level=query='';home()"></button>`:""}</div>
+ main.innerHTML=`${readingDesk(items,latest,picks)}${magazine(picks)}<div class="flex spread shelfHead"><h2>文章目录</h2>${batch?`<button class="soft" id="fresh" onclick="fresh=!fresh;sectionKey='reading';topic=spanKey=level=query='';home()"></button>`:""}</div>
  <div class=sections id=sections></div><div class="browse"><input type=search placeholder="搜索标题、刊物或主题" value="${E(query)}" oninput="query=this.value.toLowerCase().trim();window.list()">
  ${select('按题材筛选','topic',[['','全部题材'],...[...new Set(items.filter(x=>sectionKey==="all"||(sectionKey==="reading"?x.kind==="feature":sectionKey==="abstract"?x.kind==="abstract":!x.kind)).map(x=>x.subject))].map(t=>[t,t])],topic)}
  ${select('按词数筛选','spanKey',[['','全部词数'],...lengthLabels.map((t,i)=>[String(i),t])],spanKey)}
