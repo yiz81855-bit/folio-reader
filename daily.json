@@ -2643,8 +2643,14 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-26T02:22:32.027446+00:00",
+   "date": "2026-12-26T21:27:25.002222+00:00",
    "rows": [
+    [
+     "国际",
+     "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+     "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
+     "2026-12-26"
+    ],
     [
      "国际",
      "Tirudui ped: A bamboo voice that carries a community in India",
@@ -2728,17 +2734,11 @@
      "Hong Kong press freedom index hits record low among public, journalist group finds",
      "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
      "2026-12-16"
-    ],
-    [
-     "国际",
-     "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-     "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-     "2026-12-16"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-26T02:22:32.187794+00:00",
+   "date": "2026-12-26T21:27:25.253427+00:00",
    "rows": [
     [
      "科学",
@@ -2784,6 +2784,18 @@
     ],
     [
      "科学",
+     "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+     "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+     "2026-12-26"
+    ],
+    [
+     "科学",
+     "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+     "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "2026-12-26"
+    ],
+    [
+     "科学",
      "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
      "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
      "2026-12-21"
@@ -2817,24 +2829,18 @@
      "Stanford scientists discover a surprising way to reverse memory loss through the gut",
      "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
      "2026-12-24"
-    ],
-    [
-     "科学",
-     "This bacteria-powered computer gets more powerful as it grows",
-     "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-     "2026-12-21"
-    ],
-    [
-     "科学",
-     "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
-     "2026-12-21"
     ]
    ]
   },
   "NASA": {
-   "date": "2026-12-26T02:22:32.268351+00:00",
+   "date": "2026-12-26T21:27:25.335071+00:00",
    "rows": [
+    [
+     "太空",
+     "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+     "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "2026-12-26"
+    ],
     [
      "太空",
      "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
@@ -2888,17 +2894,11 @@
      "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
      "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
      "2026-12-22"
-    ],
-    [
-     "太空",
-     "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-     "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-     "2026-12-22"
     ]
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-26T02:22:30.608481+00:00",
+   "date": "2026-12-26T21:27:23.665674+00:00",
    "rows": [
     [
      "科技",
@@ -2993,8 +2993,14 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-26T02:22:30.819737+00:00",
+   "date": "2026-12-26T21:27:23.834872+00:00",
    "rows": [
+    [
+     "健康",
+     "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+     "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+     "2026-12-26"
+    ],
     [
      "健康",
      "Cases of flu, COVID and RSV are rising. What you need to know",
@@ -3048,18 +3054,24 @@
      "DEA has to reschedule psychedelics after an FDA decision",
      "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
      "2026-12-22"
-    ],
-    [
-     "健康",
-     "CDC releases a measles-response plan, but it's short on specifics",
-     "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-     "2026-12-22"
     ]
    ]
   },
   "Scientific American": {
-   "date": "2026-12-26T02:22:30.859009+00:00",
+   "date": "2026-12-26T21:27:23.870017+00:00",
    "rows": [
+    [
+     "科学",
+     "Inside the troubled mind behind modern anthropology",
+     "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+     "2026-12-26"
+    ],
+    [
+     "科学",
+     "This geothermal power plant generated electricity a mile underwater",
+     "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+     "2026-12-26"
+    ],
     [
      "科学",
      "Behold! The top 10 space images of 2026",
@@ -3137,23 +3149,11 @@
      "Scientists have chased a better tuberculosis vaccine for decades. Two new shots offer promise",
      "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/",
      "2026-12-23"
-    ],
-    [
-     "科学",
-     "10 brain discoveries that blew our minds in 2026",
-     "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026/",
-     "2026-12-23"
-    ],
-    [
-     "科学",
-     "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
-     "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
-     "2026-12-23"
     ]
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-26T02:22:30.907363+00:00",
+   "date": "2026-12-26T21:27:23.914741+00:00",
    "rows": [
     [
      "教育",
@@ -3248,13 +3248,19 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-26T02:22:30.964852+00:00",
+   "date": "2026-12-26T21:27:23.960655+00:00",
    "rows": [
     [
      "商业",
-     "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-     "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-     "2026-12-23"
+     "From AI crash to El Niño: five threats to the global economy in 2027",
+     "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+     "2026-12-26"
+    ],
+    [
+     "商业",
+     "Western public opinion towards AI defined by distrust, survey finds",
+     "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+     "2026-12-26"
     ],
     [
      "商业",
@@ -3300,9 +3306,15 @@
     ],
     [
      "商业",
-     "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-     "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-     "2026-12-21"
+     "If AI is so good, why is no one using it? | Eduardo Porter",
+     "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+     "2026-12-26"
+    ],
+    [
+     "商业",
+     "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+     "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+     "2026-12-23"
     ],
     [
      "商业",
@@ -3312,33 +3324,21 @@
     ],
     [
      "商业",
-     "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-     "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-     "2026-12-22"
+     "Could an exit tax end Italy’s position as a haven for the super-rich?",
+     "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+     "2026-12-25"
     ],
     [
      "商业",
-     "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-     "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-     "2026-12-19"
+     "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+     "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+     "2026-12-25"
     ],
     [
      "商业",
      "EU and UK agree to suspend tariffs on each other’s EV exports",
      "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
      "2026-12-21"
-    ],
-    [
-     "商业",
-     "Eurostar hit by cyber-attack that may have stolen customer travel details",
-     "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-     "2026-12-21"
-    ],
-    [
-     "商业",
-     "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-     "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
-     "2026-12-18"
     ]
    ]
   }
