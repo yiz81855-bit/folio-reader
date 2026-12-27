@@ -86,7 +86,7 @@
     "2026-12-03"
    ]
   ],
-  "date": "2026-12-26T21:46:33.243256+00:00",
+  "date": "2026-12-27T01:34:01.002235+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -147,12 +147,18 @@
     "2026-12-26"
    ]
   ],
-  "date": "2026-12-26T21:46:33.710943+00:00",
+  "date": "2026-12-27T01:34:01.591979+00:00",
   "ok": true,
   "status": "OK"
  },
  "Bloomberg": {
   "rows": [
+   [
+    "经济商业",
+    "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+    "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+    "2026-12-26"
+   ],
    [
     "经济商业",
     "Christmas Saturday Special",
@@ -194,21 +200,9 @@
     "China Plans Controls for Solar, Battery Output Capacity in 2027",
     "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
     "2026-12-26"
-   ],
-   [
-    "经济商业",
-    "Compounding and the Long Game: Masters in Business with Charley Ellis",
-    "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-    "2026-12-25"
-   ],
-   [
-    "经济商业",
-    "Charley Ellis on the Power of Compounding",
-    "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-    "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:46:33.711016+00:00",
+  "date": "2026-12-27T01:34:01.592685+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -311,12 +305,24 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:33.722650+00:00",
+  "date": "2026-12-27T01:34:01.596548+00:00",
   "ok": true,
   "status": "OK"
  },
  "BBC News": {
   "rows": [
+   [
+    "国际社会",
+    "Hezbollah's top military commander targeted in air strike, Israel says",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+    "2026-12-27"
+   ],
+   [
+    "国际社会",
+    "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "2026-12-27"
+   ],
    [
     "国际社会",
     "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -331,32 +337,26 @@
    ],
    [
     "国际社会",
-    "Hezbollah's top military commander targeted in air strike, Israel says",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-    "2026-12-26"
-   ],
-   [
-    "国际社会",
     "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
     "2026-12-26"
    ],
    [
     "国际社会",
-    "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "Beirut suspends all flights as protests block roads again after Christmas pause",
     "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-    "2026-12-26"
-   ],
-   [
-    "国际社会",
-    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
     "2026-12-26"
    ],
    [
     "国际社会",
     "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
     "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+    "2026-12-26"
+   ],
+   [
+    "国际社会",
+    "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
     "2026-12-26"
    ],
    [
@@ -394,15 +394,9 @@
     "Al Jazeera network banned from operating in Pakistan",
     "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
     "2026-12-26"
-   ],
-   [
-    "国际社会",
-    "US storm continues to disrupt holiday travel",
-    "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-    "2026-12-26"
    ]
   ],
-  "date": "2026-12-26T21:46:33.722680+00:00",
+  "date": "2026-12-27T01:34:01.596578+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -501,7 +495,7 @@
     "2026-12-24"
    ]
   ],
-  "date": "2026-12-26T21:46:33.722734+00:00",
+  "date": "2026-12-27T01:34:01.597180+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -592,7 +586,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:46:33.722749+00:00",
+  "date": "2026-12-27T01:34:01.597214+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -607,9 +601,9 @@
    ],
    [
     "国际社会",
-    "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+    "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-    "2026-12-26"
+    "2026-12-27"
    ],
    [
     "国际社会",
@@ -684,7 +678,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:46:33.722765+00:00",
+  "date": "2026-12-27T01:34:01.597224+00:00",
   "status": "OK"
  },
  "Nature": {
@@ -841,7 +835,7 @@
     "2026-12-21"
    ]
   ],
-  "date": "2026-12-26T21:46:34.410563+00:00",
+  "date": "2026-12-27T01:34:02.077083+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -908,7 +902,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849694+00:00",
+  "date": "2026-12-27T01:34:02.462712+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -999,7 +993,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:46:34.849735+00:00",
+  "date": "2026-12-27T01:34:02.543617+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1036,7 +1030,7 @@
     "2026-12-14"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849752+00:00",
+  "date": "2026-12-27T01:34:02.543651+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1103,7 +1097,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849769+00:00",
+  "date": "2026-12-27T01:34:02.547481+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1194,7 +1188,7 @@
     "2026-11-11"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849786+00:00",
+  "date": "2026-12-27T01:34:02.547502+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1285,7 +1279,7 @@
     "2026-12-19"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849804+00:00",
+  "date": "2026-12-27T01:34:02.547527+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1376,7 +1370,7 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849819+00:00",
+  "date": "2026-12-27T01:34:02.547593+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1419,7 +1413,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849835+00:00",
+  "date": "2026-12-27T01:34:02.547643+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1514,7 +1508,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849869+00:00",
+  "date": "2026-12-27T01:34:02.547671+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1609,7 +1603,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:46:34.849899+00:00",
+  "date": "2026-12-27T01:34:02.547693+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1646,7 +1640,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:46:34.849915+00:00",
+  "date": "2026-12-27T01:34:02.547710+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1713,7 +1707,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849928+00:00",
+  "date": "2026-12-27T01:34:02.547722+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1751,26 +1745,26 @@
    ],
    [
     "科技创新",
-    "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-    "2026-12-26"
-   ],
-   [
-    "科技创新",
     "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
     "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
     "2026-12-26"
    ],
    [
     "科技创新",
-    "You’ll Need to Update Your Phone More Often Now",
-    "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
     "2026-12-26"
    ],
    [
     "科技创新",
     "AT&T vs. T-Mobile: Unlimited Plans Compared",
     "https://www.wired.com/story/att-vs-tmobile/",
+    "2026-12-26"
+   ],
+   [
+    "科技创新",
+    "You’ll Need to Update Your Phone More Often Now",
+    "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
     "2026-12-26"
    ],
    [
@@ -1804,7 +1798,7 @@
     "2026-12-25"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849942+00:00",
+  "date": "2026-12-27T01:34:02.547733+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -1896,7 +1890,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849958+00:00",
+  "date": "2026-12-27T01:34:02.547743+00:00",
   "status": "OK"
  },
  "The Verge": {
@@ -1962,7 +1956,7 @@
     "2026-12-24"
    ]
   ],
-  "date": "2026-12-26T21:46:34.849989+00:00",
+  "date": "2026-12-27T01:34:02.547754+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2054,7 +2048,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850003+00:00",
+  "date": "2026-12-27T01:34:02.547766+00:00",
   "status": "OK"
  },
  "The New Yorker": {
@@ -2144,7 +2138,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850020+00:00",
+  "date": "2026-12-27T01:34:02.547798+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2235,7 +2229,7 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850034+00:00",
+  "date": "2026-12-27T01:34:02.547809+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2273,14 +2267,14 @@
    ],
    [
     "人文文化",
-    "Afterimages",
-    "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+    "Still attached",
+    "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
     "2026-12-21"
    ],
    [
     "人文文化",
-    "Still attached",
-    "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+    "Afterimages",
+    "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
     "2026-12-21"
    ],
    [
@@ -2303,14 +2297,14 @@
    ],
    [
     "人文文化",
-    "How to become dirtbag rich",
-    "https://psyche.co/guides/how-to-become-dirtbag-rich",
+    "Why catharsis isn’t the answer to anger",
+    "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
     "2026-12-16"
    ],
    [
     "人文文化",
-    "Why catharsis isn’t the answer to anger",
-    "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+    "How to become dirtbag rich",
+    "https://psyche.co/guides/how-to-become-dirtbag-rich",
     "2026-12-16"
    ],
    [
@@ -2326,7 +2320,7 @@
     "2026-12-15"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850049+00:00",
+  "date": "2026-12-27T01:34:02.547817+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2417,7 +2411,7 @@
     "2026-12-16"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850064+00:00",
+  "date": "2026-12-27T01:34:02.547829+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2484,7 +2478,7 @@
     "2026-11-30"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850087+00:00",
+  "date": "2026-12-27T01:34:02.547842+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2551,7 +2545,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850108+00:00",
+  "date": "2026-12-27T01:34:02.547854+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2619,12 +2613,30 @@
     "2026-12-11"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850131+00:00",
+  "date": "2026-12-27T01:34:02.547866+00:00",
   "status": "OK"
  },
  "Psychology Today": {
   "ok": true,
   "rows": [
+   [
+    "心理行为",
+    "Does Anyone Know What They Can and Can Not Control?",
+    "https://www.psychologytoday.com/us/blog/beyond-mental-health/202612/does-anyone-know-what-they-can-and-can-not-control",
+    "2026-12-26"
+   ],
+   [
+    "心理行为",
+    "How Estranged Families Find Their Way Back",
+    "https://www.psychologytoday.com/us/blog/liking-the-child-you-love/202612/when-estranged-families-find-their-way-back",
+    "2026-12-26"
+   ],
+   [
+    "心理行为",
+    "Before You Start Another New Year's Resolution, Stop",
+    "https://www.psychologytoday.com/us/blog/leading-in-the-real-world/202612/before-you-start-another-new-years-resolution-stop",
+    "2026-12-26"
+   ],
    [
     "心理行为",
     "The Wandering Exile: The Psychology of Prince Harry",
@@ -2690,27 +2702,9 @@
     "The Potential of Low-Dose GLP-1 Drugs to Treat Addiction",
     "https://www.psychologytoday.com/us/blog/the-leading-edge/202612/the-potential-of-low-dose-glp-1-drugs-to-treat-addiction",
     "2026-12-26"
-   ],
-   [
-    "心理行为",
-    "A Guide to Deciphering Crime Scene Staging",
-    "https://www.psychologytoday.com/us/blog/shadow-boxing/202612/a-guide-to-deciphering-crime-scene-staging",
-    "2026-12-26"
-   ],
-   [
-    "心理行为",
-    "The Enemy Within: Carl Jung's Heroic Path to Self-Acceptance",
-    "https://www.psychologytoday.com/us/blog/why-we-need-heroes/202612/the-enemy-within-carl-jungs-heroic-path-to-self-acceptance",
-    "2026-12-26"
-   ],
-   [
-    "心理行为",
-    "Why Visiting Your Parents Can Make You Feel 16 Again",
-    "https://www.psychologytoday.com/us/blog/un-numb/202612/why-visiting-your-parents-can-make-you-feel-16-again",
-    "2026-12-26"
    ]
   ],
-  "date": "2026-12-26T21:46:34.850150+00:00",
+  "date": "2026-12-27T01:34:02.547875+00:00",
   "status": "OK"
  },
  "Greater Good Magazine": {
@@ -2801,11 +2795,11 @@
     "2026-12-07"
    ]
   ],
-  "date": "2026-12-26T21:46:35.548025+00:00",
+  "date": "2026-12-27T01:34:02.874416+00:00",
   "status": "OK"
  },
  "Behavioral Scientist": {
-  "ok": true,
+  "ok": false,
   "rows": [
    [
     "心理行为",
@@ -2869,7 +2863,7 @@
    ]
   ],
   "date": "2026-12-26T21:46:35.548072+00:00",
-  "status": "OK"
+  "status": "connection or invalid feed"
  },
  "Scientific American Mind": {
   "rows": [
@@ -2946,7 +2940,7 @@
     ""
    ]
   ],
-  "date": "2026-12-26T21:46:35.548086+00:00",
+  "date": "2026-12-27T01:34:02.874453+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -2988,14 +2982,14 @@
    ],
    [
     "教育成长",
-    "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
-    "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
+    "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
+    "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
     "2026-12-24"
    ],
    [
     "教育成长",
-    "Teacher Coaching Is Only as Strong as the System Behind It (Opinion)",
-    "https://www.edweek.org/leadership/opinion-teacher-coaching-is-only-as-strong-as-the-system-behind-it/2026/12",
+    "We Have Much to Learn About What Makes Coaching Effective (Opinion)",
+    "https://www.edweek.org/leadership/opinion-we-have-much-to-learn-about-what-makes-coaching-effective/2026/12",
     "2026-12-24"
    ],
    [
@@ -3029,7 +3023,7 @@
     "2026-12-23"
    ]
   ],
-  "date": "2026-12-26T21:46:35.548113+00:00",
+  "date": "2026-12-27T01:34:02.874479+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3097,7 +3091,7 @@
     "2026-12-18"
    ]
   ],
-  "date": "2026-12-26T21:46:35.548126+00:00",
+  "date": "2026-12-27T01:34:02.874490+00:00",
   "status": "OK"
  },
  "Guardian Education": {
@@ -3188,7 +3182,7 @@
     "2026-12-22"
    ]
   ],
-  "date": "2026-12-26T21:46:35.548142+00:00",
+  "date": "2026-12-27T01:34:02.874500+00:00",
   "status": "OK"
  },
  "Science News": {
@@ -3278,7 +3272,7 @@
     "2026-12-16"
    ]
   ],
-  "date": "2026-12-26T21:46:35.548159+00:00",
+  "date": "2026-12-27T01:34:02.874510+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3369,7 +3363,7 @@
     "2026-10-27"
    ]
   ],
-  "date": "2026-12-26T21:46:35.792788+00:00",
+  "date": "2026-12-27T01:34:02.874523+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3448,7 +3442,7 @@
     "2026-12-07"
    ]
   ],
-  "date": "2026-12-26T21:46:35.792833+00:00",
+  "date": "2026-12-27T01:34:02.874534+00:00",
   "ok": true,
   "status": "OK"
  },
@@ -3539,7 +3533,7 @@
     "2026-12-17"
    ]
   ],
-  "date": "2026-12-26T21:46:35.792847+00:00",
+  "date": "2026-12-27T01:34:02.874546+00:00",
   "ok": true,
   "status": "OK"
  }
