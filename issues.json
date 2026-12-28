@@ -38,7 +38,8 @@
   "70166ae57b6ace3d8692",
   "2edfc9357ff152c78f64",
   "1656a6c23c4e48211e60",
-  "f78d113ff92252093eb4"
+  "f78d113ff92252093eb4",
+  "20d8bed073b6653368c3"
  ],
  "issues": [
   {
@@ -110,6 +111,20 @@
     "6e7311bc7b2c275a4ee9"
    ],
    "label": "Sunday Edition"
+  },
+  {
+   "date": "2026-12-28",
+   "created": "2026-12-28T02:14:35.898Z",
+   "ids": [
+    "20d8bed073b6653368c3",
+    "77fa5a685ef0897feac0",
+    "f8a535a642b4946cee66",
+    "60ea46c15d55908753f5",
+    "753d5b12365cce483d89",
+    "f35ae5f5a5812ac3dee7",
+    "490d63fb47530eabcb97"
+   ],
+   "label": "Daily Edition"
   }
  ]
 }
