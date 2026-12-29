@@ -2719,12 +2719,82 @@
     ]
    ],
    "added": "2026-12-28"
+  },
+  {
+   "t": "Built for all?: Artificial intelligence and the LGBTQ+ community",
+   "url": "https://globalvoices.org/2025/11/18/built-for-all-artificial-intelligence-and-the-lgbtq-community/",
+   "by": "Written by Aaron Spitler",
+   "date": "2025-11-18",
+   "m": "Global Voices",
+   "c": "国际",
+   "kind": "feature",
+   "license": "https://creativecommons.org/licenses/by/3.0/",
+   "w": [],
+   "daily": true,
+   "z": "人工智能与LGBTQQ社区",
+   "p": [
+    [
+     "Much of the information available to models about the LGBTQ+ community is influenced by stereotypes",
+     "模特们掌握的关于LGBTQQ社区的大部分信息都受到定型观念的影响."
+    ],
+    [
+     "With each passing year, artificial intelligence (AI) appears to be increasingly embedded within our daily lives. Around the world, people are becoming more familiar with the ins and outs of this innovation. They are also beginning to see its potential advantages. Recently, a global survey conducted by market research firm Ipsos revealed that 55 percent of respondents felt AI-powered solutions offer more benefits than drawbacks. Results like these make it clear that, despite the anxiety surrounding this technology, the public remains intrigued by what it can do. Companies have taken note of this sentiment, selling their products by emphasizing their efficiency and usability. Given how private investment in AI has soared over the past decade, the evidence suggests that consumers have bought into this pitch.",
+     "每年,人工智能似乎越来越多地嵌入我们的日常生活中。在世界各地,人们越来越熟悉这种创新的出处。他们也开始看到其潜在优势。最近,市场研究公司Ipsos进行的一项全球调查显示,55%的受访者认为AI强力解决方案的好处大于缺点。这些结果表明,尽管人们对这种技术感到焦虑,但公众仍然对它能做些什么感兴趣。公司注意到这种情绪,通过强调其效率和可用性来销售其产品.鉴于过去10年对AI的私人投资猛增,有证据表明消费者已经买入了这个投篮."
+    ],
+    [
+     "However, not everyone is convinced. Case in point: members of the lesbian, gay, bisexual, transgender, and queer+ (LGBTQ+) community have paid more attention to the downsides associated with AI. Many problems can be traced back to the data used to train models, which is often rife with stereotypes and misconceptions about LGBTQ+ people. Yet AI’s “offline” impacts can be equally alarming. The technology’s incorporation into systems specifically designed to identify and surveil community members, for instance, is also top of mind. From development to deployment, these issues illustrate how AI-enhanced tools are frequently more harmful than helpful to the LGBTQ+ community. Without proper guardrails on this technology’s use in place, many may find that it is considerably more hazardous than it is worth.",
+     "然而,并不是每个人都相信这一点。例如:女同性恋、男同性恋、双性恋、变性人和同性恋+(LGBT+)社区的成员更加关注与大赦国际有关的不利因素。许多问题可以追溯到用来训练模型的数据,这种数据往往充满了对LGBTQQ的人的成见和误解.然而,大赦国际的 \" 离线 \" 影响同样令人震惊。例如,将这一技术纳入专门用来确定和监视社区成员的系统也是头等大事。从发展到部署,这些问题都说明了AI增强的工具如何常常比对LGBT-Q社区有帮助更有害.许多人可能发现,在使用这种技术时没有适当的护栏,因此危险要大得多。"
+    ],
+    [
+     "Digitizing established stereotypes",
+     "将既定的定型观念数字化"
+    ],
+    [
+     "To understand how AI can adversely affect LGBTQ+ individuals, it is important to start with the data that is fed to models. “Wired” highlighted that, when prompted to depict members of this community, popular image generation tools produced reductive outputs. As an example, Midjourney routinely presented lesbian women as stern figures with numerous tattoos. Data scraped from the internet may be to blame for these oversimplified (and offensive) representations of queer life. Much of the information available to models about the LGBTQ+ community is influenced by stereotypes. As a result, solutions like Midjourney are exceedingly likely to reproduce these biases in their images. Although workarounds, such as improved data labeling, can boost model accuracy, they may be insufficient because of the sheer amount of derogatory content found online.",
+     "要了解AI如何对LGBTQQ个人产生不利影响,重要的是从提供给模型的数据入手.“Wired”强调,当人们被迫描绘这个社区的成员时,流行的图像生成工具产生了减少效应的产出。例如,Midjourney经常将女同性恋者作为有众多纹身的严肃人物。从互联网上删除的数据可能要归咎于这些过于简单化(和冒犯性)的同性恋生活表述。模特们掌握的关于LGBT-Q社区的大部分信息都受了定型观念的影响.因此,像Midjourney这样的解决方案极有可能在图像中再现这些偏见.虽然改进数据标签等变通办法可以提高模型的准确性,但由于在网上发现大量贬损性内容,这些变通办法可能是不够的。"
+    ],
+    [
+     "Flawed portrayals of the LGBTQ+ community by AI models are not an isolated problem. In fact, many of the AI tools dominating the market generate outputs that are skewed against this group. In a report assessing the guiding assumptions which define large language models (LLMs), the United Nations Educational, Scientific and Cultural Organization (UNESCO) identified how widely used tools like Meta’s Llama 2 and OpenAI’s GPT-2 are markedly shaped by heteronormative attitudes. According to their research, these LLMs created negative content about gay people more than half of the time in their simulations. UNESCO’s findings not only underscore the pervasive homophobia in training data consumed by prominent generative AI solutions; they also show major developers’ inability to effectively address this far-reaching issue.",
+     "AI模型对LGBT-Q社群的平淡描写并不是一个孤立的问题.事实上,许多支配市场的人工智能工具产生的产出都与这一群体相对应。联合国教育、科学及文化组织(教科文组织)在一份评估界定大语言模型的指导假设的报告中指出,Meta的Llama 2和OpenAI的GPT-2等广泛使用的工具如何被异质态度所显著地塑造。根据他们的研究结果,这些LLMs在模拟中创造了超过一半时间对同性恋者的负面内容.教科文组织的研究结果不仅强调了在培训数据中普遍存在的同性恋恐惧症,而这种恐惧症是著名基因AI解决方案所消耗的;它们也表明主要开发者无法有效解决这一影响深远的问题。"
+    ],
+    [
+     "Enhancing public surveillance",
+     "加强公众监督"
+    ],
+    [
+     "The damage AI may inflict upon LGBTQ+ individuals is not limited to the digital space. AI-powered systems that allegedly detect the gender of those in public spaces have garnered real attention. Forbidden Colours, a Belgian non-profit that defends LGBTQ+ rights, outlined the troubling implications of AI tools for “automatic gender recognition” (AGR). AGR solutions analyze audio-visual content, like security camera footage, to draw conclusions about a person’s gender, citing elements like their facial features and vocal patterns. These “cutting-edge” systems are inherently problematic. As the organization states, it is impossible to detect how a person understands their gender by exclusively studying how they look or speak. In this regard, building solutions that classify individuals using these arbitrary characteristics is misguided at best and dangerous at worst.",
+     "AI可能对LGBTQQ个人造成的损害并不限于数字空间.由人工智能驱动的系统据称能检测公共场所内人员的性别,这引起了真正的关注。捍卫LGBT-Q的权利的比利时非盈利组织“紫色”概述了AI工具对“自动性别承认”的令人不安的影响。AGR解决方案分析视听内容, 如安全摄像头镜头, 以得出一个人性别的结论,这些“尖端”系统本身就有问题。正如该组织指出的,不可能通过专门研究一个人的外表或语言来发现一个人是如何理解其性别的。在这方面,采用这些任意特征对个人进行分类的建造解决办法最多是被误导的,最坏是危险的。"
+    ],
+    [
+     "Despite these glaring deficiencies, AGR systems have their vocal proponents. In particular, governments that are expressly antagonistic to the LGBTQ+ community have adopted these tools, with many rationalizing their decisions in the name of public safety. For example, “Politico Europe” reported how Hungarian Prime Minister Viktor Orbán sanctioned the use of AI-enabled biometric monitoring at local Pride events. The far-right politician claimed that such measures would shield children from the “LGBTQ+ agenda.” In reality, the move enables the government and its allies in law enforcement to surveil artists, activists, and average citizens at these gatherings. Although this policy is being reviewed by institutions within the European Union, its implementation serves as a stark reminder of how AI can be used to intimidate LGBTQ+ leaders who are mobilizing for change.",
+     "尽管存在这些明显的缺陷,AGR系统还是有其声优支持者.特别是,明确反对LGBT-Q社区的政府采用了这些工具,许多政府以公共安全的名义使其决定合理化。例如,“Politico Europe”报道了匈牙利总理维克多·奥尔班如何批准在当地的“骄傲”活动中使用人工智能生物鉴别监测。极右翼的政治家声称,这些措施将让儿童免受“LGBTQQ ” 议程的影响。 事实上,这一举动使政府及其执法盟友能够在这些集会上监视艺术家、活动家和普通公民。虽然欧洲联盟内各机构正在审查这项政策,但该政策的执行明确提醒人们如何利用大赦国际来恐吓动员变革的男女同性恋、双性恋和变性者领袖。"
+    ],
+    [
+     "Changing the equation",
+     "更改等式"
+    ],
+    [
+     "For members of the LGBTQ+ community, the trade-offs related to AI are steep. While this innovative technology might be a net positive for the larger population, it presents specific challenges that may disproportionately impact queer users. Common tools, such as image and text generators, have been found to recirculate damaging tropes about LGBTQ+ life that are difficult to completely eliminate. Outside the digital realm, AI’s deployment in offline spaces also poses significant risks. Its incorporation into surveillance systems, oftentimes with the explicit goal of labeling the genders of those caught in the dragnet, stands as an affront to individual privacy. Taken together, these examples demonstrate how many of the AI solutions which have reshaped our day-to-day experiences were not designed with all people in mind.",
+     "对于LGBTQ社区成员来说,AI相关的取舍是陡峭的.虽然这一创新技术对广大民众来说可能是净积极因素,但它提出了具体挑战,可能对同性恋使用者产生不成比例的影响。常见的工具,如图像和文本生成器被找到,可以再回传关于LGBTQQ生命的有破坏力的trop,这些生命是难以完全消除的.在数字领域之外,AI在离线空间的部署也构成重大风险.将它纳入监控系统,其明确目标是给被拖网抓住者的性别贴上标签,这是对个人隐私的侮辱。总之,这些例子表明,改变我们日常经验的人工智能解决方案中有多少没有考虑到所有人。"
+    ],
+    [
+     "Leaders across sectors must take action to reverse this trend. It starts with forging partnerships between developers and stakeholders in the LGBTQ+ community. Constructive collaboration can help ensure that the training data used by AI models more accurately reflects the lived realities of queer folk. It should also include robust safeguards to prevent the misuse of AI for surveillance against the community. Systems equipped with gender detection capabilities must be strictly prohibited, as they undermine an individual’s right to privacy. Critically, input from LGBTQ+ individuals should be solicited at all stages of the tool development lifecycle. This cooperation would not only mitigate the myriad harms presented by AI, but also increase the likelihood that members of this community will begin to see the technology as a value add.",
+     "各部门领导人必须采取行动来扭转这一趋势。它首先在LGBT-Q社区开发者与利益攸关方之间建立伙伴关系。建设性合作有助于确保AI模型使用的培训数据更准确地反映同性恋者的生活现实。缔约国还应包括强有力的保障措施,防止滥用大赦国际对社区进行监视。必须严格禁止具有性别检测能力的系统,因为这些系统损害个人的隐私权。关键是,在工具开发生命周期的所有阶段都应征求LGBT-Q个人的意见。这种合作不仅会减轻大赦国际提出的各种伤害,而且还会增加这个社区的成员开始将技术视为一种增值的可能性。"
+    ]
+   ],
+   "added": "2026-12-29"
   }
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-28T02:11:24.197381+00:00",
+   "date": "2026-12-29T04:14:28.352766+00:00",
    "rows": [
+    [
+     "国际",
+     "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+     "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+     "2026-12-28"
+    ],
     [
      "国际",
      "AI race and a new alternative for democracy: A Serbian story",
@@ -2808,17 +2878,11 @@
      "The critical work of maintaining our justice systems",
      "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
      "2026-12-17"
-    ],
-    [
-     "国际",
-     "At the crossroads of climate and politics: The Caribbean in 2026",
-     "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
-     "2026-12-17"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-28T02:11:24.396423+00:00",
+   "date": "2026-12-29T04:14:28.557606+00:00",
    "rows": [
     [
      "科学",
@@ -2840,9 +2904,21 @@
     ],
     [
      "科学",
+     "Strange distortions in cosmic light could unmask dark matter",
+     "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+     "2026-12-28"
+    ],
+    [
+     "科学",
      "Scientists discover a surprisingly human trait in baboons",
      "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
      "2026-12-24"
+    ],
+    [
+     "科学",
+     "A common eye health supplement could supercharge cancer treatments",
+     "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+     "2026-12-28"
     ],
     [
      "科学",
@@ -2870,6 +2946,12 @@
     ],
     [
      "科学",
+     "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+     "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+     "2026-12-28"
+    ],
+    [
+     "科学",
      "Human skin inspires an ingenious new coating that fights fire and repels water",
      "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
      "2026-12-27"
@@ -2891,30 +2973,42 @@
      "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
      "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
      "2026-12-21"
-    ],
-    [
-     "科学",
-     "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-     "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-     "2026-12-21"
-    ],
-    [
-     "科学",
-     "James Webb’s mysterious Little Red Dots may not be what we thought",
-     "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
-     "2026-12-21"
-    ],
-    [
-     "科学",
-     "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
-     "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-     "2026-12-20"
     ]
    ]
   },
   "NASA": {
-   "date": "2026-12-28T02:11:24.660081+00:00",
+   "date": "2026-12-29T04:14:28.595621+00:00",
    "rows": [
+    [
+     "太空",
+     "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+     "2026-12-28"
+    ],
+    [
+     "太空",
+     "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+     "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "2026-12-28"
+    ],
+    [
+     "太空",
+     "Webb Telescope Brings Hidden Stars to Light",
+     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "2026-12-28"
+    ],
+    [
+     "太空",
+     "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "2026-12-28"
+    ],
+    [
+     "太空",
+     "Counting Down to 2027: Four",
+     "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "2026-12-28"
+    ],
     [
      "太空",
      "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -2944,42 +3038,24 @@
      "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
      "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
      "2026-12-24"
-    ],
-    [
-     "太空",
-     "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-     "2026-12-23"
-    ],
-    [
-     "太空",
-     "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-     "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-     "2026-12-23"
-    ],
-    [
-     "太空",
-     "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-     "2026-12-23"
-    ],
-    [
-     "太空",
-     "Christmas in Low Earth Orbit",
-     "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-     "2026-12-23"
-    ],
-    [
-     "太空",
-     "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-     "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-     "2026-12-23"
     ]
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-28T02:11:22.484777+00:00",
+   "date": "2026-12-29T04:14:26.831224+00:00",
    "rows": [
+    [
+     "科技",
+     "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+     "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+     "2026-12-29"
+    ],
+    [
+     "科技",
+     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "2026-12-28"
+    ],
     [
      "科技",
      "Indian courts have more than 50 million pending cases - can AI help?",
@@ -3048,18 +3124,6 @@
     ],
     [
      "科技",
-     "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "2026-12-21"
-    ],
-    [
-     "科技",
-     "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-     "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-     "2026-12-21"
-    ],
-    [
-     "科技",
      "Tech Life",
      "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
      "2026-12-22"
@@ -3073,8 +3137,32 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-28T02:11:22.667125+00:00",
+   "date": "2026-12-29T04:14:26.945675+00:00",
    "rows": [
+    [
+     "健康",
+     "New blood test can detect changes associated with Alzheimer's disease",
+     "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+     "2026-12-28"
+    ],
+    [
+     "健康",
+     "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+     "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+     "2026-12-28"
+    ],
+    [
+     "健康",
+     "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+     "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+     "2026-12-28"
+    ],
+    [
+     "健康",
+     "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+     "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+     "2026-12-28"
+    ],
     [
      "健康",
      "The number of confirmed Ebola cases in Congo tops 14,000, government says",
@@ -3110,36 +3198,48 @@
      "Cases of flu, COVID and RSV are rising. What you need to know",
      "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
      "2026-12-25"
-    ],
-    [
-     "健康",
-     "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-     "2026-12-24"
-    ],
-    [
-     "健康",
-     "As ACA enrollment winds down, a family faces $30,000 for health coverage — or more",
-     "https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured",
-     "2026-12-23"
-    ],
-    [
-     "健康",
-     "Psychedelics are nearing FDA approval, but strict limits could remain",
-     "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-     "2026-12-23"
-    ],
-    [
-     "健康",
-     "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-     "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-     "2026-12-23"
     ]
    ]
   },
   "Scientific American": {
-   "date": "2026-12-28T02:11:22.716803+00:00",
+   "date": "2026-12-29T04:14:26.983231+00:00",
    "rows": [
+    [
+     "科学",
+     "Was 2026 the year we finally found dark matter?",
+     "https://www.scientificamerican.com/article/was-2026-the-year-we-finally-found-dark-matter/",
+     "2026-12-28"
+    ],
+    [
+     "科学",
+     "Plankton have feelings, evidence suggests",
+     "https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/",
+     "2026-12-28"
+    ],
+    [
+     "科学",
+     "The weird and wonderful books Scientific American loved reading in 2026",
+     "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026/",
+     "2026-12-28"
+    ],
+    [
+     "科学",
+     "How Ukraine turned a cargo drone into a battlefield rescue aircraft",
+     "https://www.scientificamerican.com/article/how_ukraine_turned_a_cargo_drone_into_a_battlefield_rescue_aircraft/",
+     "2026-12-28"
+    ],
+    [
+     "科学",
+     "This was GLP-1s’ mega year—these five moments defined it",
+     "https://www.scientificamerican.com/article/this-was-glp-1s-mega-year-these-five-moments-defined-it/",
+     "2026-12-28"
+    ],
+    [
+     "科学",
+     "The great Scientific American long reads of 2026",
+     "https://www.scientificamerican.com/article/the-great-scientific-american-long-reads-of-2026/",
+     "2026-12-28"
+    ],
     [
      "科学",
      "How Anthropic’s Project Glasswing used AI to uncover security flaws",
@@ -3193,48 +3293,24 @@
      "The 9 wildest animal discoveries of 2026",
      "https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/",
      "2026-12-24"
-    ],
-    [
-     "科学",
-     "In 2026 scientists came the closest yet to creating artificial lifes",
-     "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/",
-     "2026-12-24"
-    ],
-    [
-     "科学",
-     "Anthropic turns cryptography on its head with more than 200 new results",
-     "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
-     "2026-12-23"
-    ],
-    [
-     "科学",
-     "The year AI came for math",
-     "https://www.scientificamerican.com/article/ai-comes-for-math/",
-     "2026-12-23"
-    ],
-    [
-     "科学",
-     "Why scientists are pushing back against Anthropic’s Claude AI restrictions",
-     "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/",
-     "2026-12-23"
-    ],
-    [
-     "科学",
-     "Nearly 70 years ago we shelved a powerful antibiotic. Its time may have finally come",
-     "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/",
-     "2026-12-23"
-    ],
-    [
-     "科学",
-     "Grace Meng explains how a Democratic Congress plans to renew faith in American science",
-     "https://www.scientificamerican.com/article/grace-meng-explains-how-a-democratic-congress-plans-to-renew-faith-in-american-science/",
-     "2026-12-23"
     ]
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-28T02:11:22.758132+00:00",
+   "date": "2026-12-29T04:14:27.111319+00:00",
    "rows": [
+    [
+     "教育",
+     "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+     "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+     "2026-12-28"
+    ],
+    [
+     "教育",
+     "The relationship that made me: Mr Seddon, my English teacher, who refused to give up on me",
+     "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-relationship-that-made-me-mr-seddon-my-english-teacher-who-refused-to-give-up-on-me",
+     "2026-12-28"
+    ],
     [
      "教育",
      "How AI ‘bad bots’ are threatening public access to UK cultural archives",
@@ -3264,18 +3340,6 @@
      "Tuesday briefing: How author Katherine Rundell is getting children reading again",
      "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
      "2026-12-22"
-    ],
-    [
-     "教育",
-     "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
-     "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-     "2026-12-21"
-    ],
-    [
-     "教育",
-     "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-     "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-     "2026-12-21"
     ],
     [
      "教育",
@@ -3328,7 +3392,7 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-28T02:11:22.819841+00:00",
+   "date": "2026-12-29T04:14:27.142473+00:00",
    "rows": [
     [
      "商业",
@@ -3386,7 +3450,7 @@
     ],
     [
      "商业",
-     "If AI is so good, why is no one using it? | Eduardo Porter",
+     "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
      "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
      "2026-12-26"
     ],

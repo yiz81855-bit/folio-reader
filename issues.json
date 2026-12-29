@@ -39,7 +39,8 @@
   "2edfc9357ff152c78f64",
   "1656a6c23c4e48211e60",
   "f78d113ff92252093eb4",
-  "20d8bed073b6653368c3"
+  "20d8bed073b6653368c3",
+  "0a3b319cbc9ada5ba797"
  ],
  "issues": [
   {
@@ -123,6 +124,20 @@
     "753d5b12365cce483d89",
     "f35ae5f5a5812ac3dee7",
     "490d63fb47530eabcb97"
+   ],
+   "label": "Daily Edition"
+  },
+  {
+   "date": "2026-12-29",
+   "created": "2026-12-29T04:19:29.119Z",
+   "ids": [
+    "0a3b319cbc9ada5ba797",
+    "2edfc9357ff152c78f64",
+    "aa2ce97a0f7b6b1c8cea",
+    "fe4c9b7bd18d05a6f8b7",
+    "0f22826d97a2c8b4d654",
+    "20d2765e7ed97fe324de",
+    "1656a6c23c4e48211e60"
    ],
    "label": "Daily Edition"
   }
