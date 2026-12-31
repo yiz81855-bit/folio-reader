@@ -2943,8 +2943,20 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-30T02:45:02.691298+00:00",
+   "date": "2026-12-31T02:47:43.955785+00:00",
    "rows": [
+    [
+     "国际",
+     "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+     "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+     "2026-12-30"
+    ],
+    [
+     "国际",
+     "Piecing Taiwan into the world, one puzzle at a time",
+     "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+     "2026-12-30"
+    ],
     [
      "国际",
      "How romance author Kit Rocha turned a fandom into a force for change",
@@ -3022,24 +3034,30 @@
      "A community project trains women to become grassroots paralegals in Brazil",
      "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
      "2026-12-19"
-    ],
-    [
-     "国际",
-     "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
-     "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
-     "2026-12-19"
-    ],
-    [
-     "国际",
-     "Resisting data centers: A shared narrative among community organizers",
-     "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
-     "2026-12-18"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-30T02:45:02.824604+00:00",
+   "date": "2026-12-31T02:47:44.268503+00:00",
    "rows": [
+    [
+     "科学",
+     "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "Life on Mars could be hiding just millimeters beneath the surface",
+     "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+     "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+     "2026-12-30"
+    ],
     [
      "科学",
      "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
@@ -3111,30 +3129,48 @@
      "Stanford scientists discover a surprising seafood that may reverse signs of aging",
      "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
      "2026-12-22"
-    ],
-    [
-     "科学",
-     "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-     "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-     "2026-12-28"
-    ],
-    [
-     "科学",
-     "Human skin inspires an ingenious new coating that fights fire and repels water",
-     "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-     "2026-12-27"
-    ],
-    [
-     "科学",
-     "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-     "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-     "2026-12-26"
     ]
    ]
   },
   "NASA": {
-   "date": "2026-12-30T02:45:02.877361+00:00",
+   "date": "2026-12-31T02:47:44.544459+00:00",
    "rows": [
+    [
+     "太空",
+     "2026 NASA Engineering & Safety Center Honor Awards",
+     "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+     "2026-12-30"
+    ],
+    [
+     "太空",
+     "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+     "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+     "2026-12-30"
+    ],
+    [
+     "太空",
+     "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+     "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+     "2026-12-30"
+    ],
+    [
+     "太空",
+     "Snowy Chicago",
+     "https://www.nasa.gov/image-article/snowy-chicago/",
+     "2026-12-30"
+    ],
+    [
+     "太空",
+     "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+     "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+     "2026-12-30"
+    ],
+    [
+     "太空",
+     "Counting Down to 2027: Two",
+     "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+     "2026-12-30"
+    ],
     [
      "太空",
      "NASA Awards Program Analysis, Support Services Contract",
@@ -3158,48 +3194,30 @@
      "Counting Down to 2027: Three",
      "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
      "2026-12-29"
-    ],
-    [
-     "太空",
-     "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-     "2026-12-28"
-    ],
-    [
-     "太空",
-     "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-     "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-     "2026-12-28"
-    ],
-    [
-     "太空",
-     "Webb Telescope Brings Hidden Stars to Light",
-     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-     "2026-12-28"
-    ],
-    [
-     "太空",
-     "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-     "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-     "2026-12-28"
-    ],
-    [
-     "太空",
-     "Counting Down to 2027: Four",
-     "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-     "2026-12-28"
-    ],
-    [
-     "太空",
-     "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-     "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-     "2026-12-27"
     ]
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-30T02:44:10.334288+00:00",
+   "date": "2026-12-31T02:46:50.342734+00:00",
    "rows": [
+    [
+     "科技",
+     "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "2026-12-31"
+    ],
+    [
+     "科技",
+     "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "2026-12-30"
+    ],
+    [
+     "科技",
+     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "2026-12-30"
+    ],
     [
      "科技",
      "Google says cutting-edge AI code stolen in Christmas hack",
@@ -3262,24 +3280,6 @@
     ],
     [
      "科技",
-     "Why TV prices are beating inflation",
-     "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-     "2026-12-23"
-    ],
-    [
-     "科技",
-     "Major Xbox outage resolved after gamers were unable to log in and play games",
-     "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-     "2026-12-22"
-    ],
-    [
-     "科技",
-     "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-     "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-     "2026-12-22"
-    ],
-    [
-     "科技",
      "Tech Life",
      "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
      "2026-12-29"
@@ -3293,8 +3293,20 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-30T02:44:10.624569+00:00",
+   "date": "2026-12-31T02:46:50.562254+00:00",
    "rows": [
+    [
+     "健康",
+     "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+     "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+     "2026-12-30"
+    ],
+    [
+     "健康",
+     "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+     "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+     "2026-12-30"
+    ],
     [
      "健康",
      "Report says New Jersey organ transplant organization's practices put patients at risk",
@@ -3342,24 +3354,42 @@
      "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
      "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
      "2026-12-28"
-    ],
-    [
-     "健康",
-     "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "2026-12-27"
-    ],
-    [
-     "健康",
-     "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-     "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-     "2026-12-27"
     ]
    ]
   },
   "Scientific American": {
-   "date": "2026-12-30T02:44:10.651623+00:00",
+   "date": "2026-12-31T02:46:50.606713+00:00",
    "rows": [
+    [
+     "科学",
+     "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
+     "https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "What happened to AI that made it so good at math this year?",
+     "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "Flatworms can regenerate their entire brains—and researchers are learning how",
+     "https://www.scientificamerican.com/article/flatworms-can-regenerate-their-entire-brains-and-researchers-are-learning-how/",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "What the biggest science stories of 2026 were, and what they mean for 2027",
+     "https://www.scientificamerican.com/podcast/episode/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027/",
+     "2026-12-30"
+    ],
+    [
+     "科学",
+     "How the super El Niño will define 2027",
+     "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027/",
+     "2026-12-30"
+    ],
     [
      "科学",
      "This algorithm can detect underground nuclear testing",
@@ -3419,42 +3449,18 @@
      "This was GLP-1s’ mega year—these five moments defined it",
      "https://www.scientificamerican.com/article/this-was-glp-1s-mega-year-these-five-moments-defined-it/",
      "2026-12-28"
-    ],
-    [
-     "科学",
-     "The great Scientific American long reads of 2026",
-     "https://www.scientificamerican.com/article/the-great-scientific-american-long-reads-of-2026/",
-     "2026-12-28"
-    ],
-    [
-     "科学",
-     "How Anthropic’s Project Glasswing used AI to uncover security flaws",
-     "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
-     "2026-12-27"
-    ],
-    [
-     "科学",
-     "Inside the troubled mind behind modern anthropology",
-     "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
-     "2026-12-26"
-    ],
-    [
-     "科学",
-     "This geothermal power plant generated electricity a mile underwater",
-     "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
-     "2026-12-26"
-    ],
-    [
-     "科学",
-     "Math Puzzle: New Year’s calculation",
-     "https://www.scientificamerican.com/article/math-puzzle-new-years/",
-     "2026-12-26"
     ]
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-30T02:44:10.678503+00:00",
+   "date": "2026-12-31T02:46:50.795356+00:00",
    "rows": [
+    [
+     "教育",
+     "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+     "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+     "2026-12-30"
+    ],
     [
      "教育",
      "Special educational needs overhaul in England is postcode lottery, minister says",
@@ -3489,12 +3495,6 @@
      "教育",
      "Cambridge academics to file formal complaints over alleged governance and oversight failures",
      "https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
-     "2026-12-23"
-    ],
-    [
-     "教育",
-     "Cambridge University chancellor and vice-chancellor face calls to resign",
-     "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
      "2026-12-23"
     ],
     [
@@ -3548,13 +3548,37 @@
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-30T02:44:10.767215+00:00",
+   "date": "2026-12-31T02:46:50.902039+00:00",
    "rows": [
     [
      "商业",
-     "From AI crash to El Niño: five threats to the global economy in 2027",
-     "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-     "2026-12-26"
+     "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+     "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+     "2026-12-30"
+    ],
+    [
+     "商业",
+     "Fed officials see further rate hikes amid US inflation concern, minutes show",
+     "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+     "2026-12-30"
+    ],
+    [
+     "商业",
+     "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+     "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+     "2026-12-29"
+    ],
+    [
+     "商业",
+     "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+     "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+     "2026-12-29"
+    ],
+    [
+     "商业",
+     "Cyber-attackers steal code linked to Google’s Gemini AI models",
+     "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+     "2026-12-29"
     ],
     [
      "商业",
@@ -3582,27 +3606,9 @@
     ],
     [
      "商业",
-     "Oil price falls after Trump says no immediate plans for strikes on Iran",
-     "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-     "2026-12-23"
-    ],
-    [
-     "商业",
-     "Gold poised for worst year since 2013 and first annual fall in four years",
-     "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-     "2026-12-22"
-    ],
-    [
-     "商业",
-     "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-     "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-     "2026-12-20"
-    ],
-    [
-     "商业",
-     "US Senate passes export-control bill amid Nvidia concerns",
-     "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "2026-12-21"
+     "Forget the corporate ladder: gen Zers are building careers through content creation",
+     "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+     "2026-12-30"
     ],
     [
      "商业",
@@ -3618,9 +3624,9 @@
     ],
     [
      "商业",
-     "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
-     "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
-     "2026-12-23"
+     "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+     "2026-12-28"
     ],
     [
      "商业",
@@ -3633,12 +3639,6 @@
      "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
      "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
      "2026-12-25"
-    ],
-    [
-     "商业",
-     "EU and UK agree to suspend tariffs on each other’s EV exports",
-     "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-     "2026-12-21"
     ]
    ]
   }
