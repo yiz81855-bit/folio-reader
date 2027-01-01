@@ -2943,8 +2943,20 @@
  ],
  "feeds": {
   "Global Voices": {
-   "date": "2026-12-31T02:47:43.955785+00:00",
+   "date": "2027-01-01T02:45:55.067513+00:00",
    "rows": [
+    [
+     "国际",
+     "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+     "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+     "2026-12-31"
+    ],
+    [
+     "国际",
+     "An uneasy calm inside the Cuban city of Matanzas after US attack",
+     "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+     "2026-12-31"
+    ],
     [
      "国际",
      "A community fighting over lithium mining in Portugal is using social media to gain new allies",
@@ -3022,23 +3034,11 @@
      "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
      "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
      "2026-12-21"
-    ],
-    [
-     "国际",
-     "Ecuador led Latin America on food labels; now it's time for the next step",
-     "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
-     "2026-12-20"
-    ],
-    [
-     "国际",
-     "A community project trains women to become grassroots paralegals in Brazil",
-     "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
-     "2026-12-19"
     ]
    ]
   },
   "ScienceDaily": {
-   "date": "2026-12-31T02:47:44.268503+00:00",
+   "date": "2027-01-01T02:45:55.312092+00:00",
    "rows": [
     [
      "科学",
@@ -3078,6 +3078,12 @@
     ],
     [
      "科学",
+     "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+     "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+     "2026-12-31"
+    ],
+    [
+     "科学",
      "A bizarre contagious cancer is spreading from fish to fish",
      "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
      "2026-12-22"
@@ -3093,6 +3099,12 @@
      "Scientists discover a surprisingly human trait in baboons",
      "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
      "2026-12-24"
+    ],
+    [
+     "科学",
+     "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+     "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+     "2026-12-31"
     ],
     [
      "科学",
@@ -3114,27 +3126,39 @@
     ],
     [
      "科学",
-     "UNESCO warns that a Mediterranean tsunami is inevitable",
-     "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-     "2026-12-24"
-    ],
-    [
-     "科学",
-     "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-     "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-     "2026-12-21"
-    ],
-    [
-     "科学",
-     "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-     "2026-12-22"
+     "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+     "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+     "2026-12-30"
     ]
    ]
   },
   "NASA": {
-   "date": "2026-12-31T02:47:44.544459+00:00",
+   "date": "2027-01-01T02:45:55.398909+00:00",
    "rows": [
+    [
+     "太空",
+     "What’s Up: January 2027 Skywatching Tips from NASA",
+     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+     "2026-12-31"
+    ],
+    [
+     "太空",
+     "Artemis III SLS Short Stack Rolls Out",
+     "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+     "2026-12-31"
+    ],
+    [
+     "太空",
+     "APOD: 2026 December 31 – A Year of Launches",
+     "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+     "2026-12-31"
+    ],
+    [
+     "太空",
+     "Counting Down to 2027: One",
+     "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+     "2026-12-31"
+    ],
     [
      "太空",
      "2026 NASA Engineering & Safety Center Honor Awards",
@@ -3170,39 +3194,21 @@
      "Counting Down to 2027: Two",
      "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
      "2026-12-30"
-    ],
-    [
-     "太空",
-     "NASA Awards Program Analysis, Support Services Contract",
-     "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-     "2026-12-29"
-    ],
-    [
-     "太空",
-     "Dramatic, Colorful Scene in Orion A",
-     "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-     "2026-12-29"
-    ],
-    [
-     "太空",
-     "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-     "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-     "2026-12-29"
-    ],
-    [
-     "太空",
-     "Counting Down to 2027: Three",
-     "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-     "2026-12-29"
     ]
    ]
   },
   "BBC Technology": {
-   "date": "2026-12-31T02:46:50.342734+00:00",
+   "date": "2027-01-01T02:45:53.393983+00:00",
    "rows": [
     [
      "科技",
-     "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "Trump signs legislation to ban Chinese cars from US market",
+     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "2026-12-31"
+    ],
+    [
+     "科技",
+     "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
      "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
      "2026-12-31"
     ],
@@ -3274,14 +3280,8 @@
     ],
     [
      "科技",
-     "Why new US chip controls will be all but impossible to enforce",
-     "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-     "2026-12-23"
-    ],
-    [
-     "科技",
      "Tech Life",
-     "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+     "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
      "2026-12-29"
     ],
     [
@@ -3293,8 +3293,14 @@
    ]
   },
   "NPR Health": {
-   "date": "2026-12-31T02:46:50.562254+00:00",
+   "date": "2027-01-01T02:45:53.454443+00:00",
    "rows": [
+    [
+     "健康",
+     "With few federal or state rules on kratom, counties make their own",
+     "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+     "2026-12-30"
+    ],
     [
      "健康",
      "Smoke shops seem to be popping up everywhere, as cities try to fight back",
@@ -3348,18 +3354,24 @@
      "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
      "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
      "2026-12-28"
-    ],
-    [
-     "健康",
-     "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-     "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-     "2026-12-28"
     ]
    ]
   },
   "Scientific American": {
-   "date": "2026-12-31T02:46:50.606713+00:00",
+   "date": "2027-01-01T02:45:53.541555+00:00",
    "rows": [
+    [
+     "科学",
+     "Brain waves could be the key to understanding consciousness",
+     "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+     "2026-12-31"
+    ],
+    [
+     "科学",
+     "See how U.S. glaciers are shrinking",
+     "https://www.scientificamerican.com/article/see-how-u-s-glaciers-are-shrinking/",
+     "2026-12-31"
+    ],
     [
      "科学",
      "Massive New Year’s storm brings highest possible flood risk to Los Angeles",
@@ -3437,24 +3449,18 @@
      "How Ukraine turned a cargo drone into a battlefield rescue aircraft",
      "https://www.scientificamerican.com/article/how_ukraine_turned_a_cargo_drone_into_a_battlefield_rescue_aircraft/",
      "2026-12-28"
-    ],
-    [
-     "科学",
-     "The weird and wonderful books Scientific American loved reading in 2026",
-     "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026/",
-     "2026-12-28"
-    ],
-    [
-     "科学",
-     "This was GLP-1s’ mega year—these five moments defined it",
-     "https://www.scientificamerican.com/article/this-was-glp-1s-mega-year-these-five-moments-defined-it/",
-     "2026-12-28"
     ]
    ]
   },
   "Guardian Education": {
-   "date": "2026-12-31T02:46:50.795356+00:00",
+   "date": "2027-01-01T02:45:53.569499+00:00",
    "rows": [
+    [
+     "教育",
+     "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
+     "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+     "2026-12-31"
+    ],
     [
      "教育",
      "Oxford museum to revamp exhibits to end racist portrayal of cultures",
@@ -3493,12 +3499,6 @@
     ],
     [
      "教育",
-     "Cambridge academics to file formal complaints over alleged governance and oversight failures",
-     "https://www.theguardian.com/education/2026/dec/23/cambridge-academics-to-file-formal-complaints-over-alleged-governance-and-oversight-failures",
-     "2026-12-23"
-    ],
-    [
-     "教育",
      "The Guardian University Guide 2027 – the rankings",
      "https://www.theguardian.com/education/ng-interactive/2026/sep/12/the-guardian-university-guide-2027-the-rankings",
      "2026-09-12"
@@ -3529,6 +3529,12 @@
     ],
     [
      "教育",
+     "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
+     "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+     "2026-12-31"
+    ],
+    [
+     "教育",
      "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
      "https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
      "2026-12-23"
@@ -3538,18 +3544,36 @@
      "The Guardian view on universities: ministers must stop ignoring them | Editorial",
      "https://www.theguardian.com/education/commentisfree/2026/dec/22/the-guardian-view-on-universities-ministers-must-stop-ignoring-them",
      "2026-12-22"
-    ],
-    [
-     "教育",
-     "Ignore the brickbats: gen Z is the most maligned generation – yet it offers the most hope for all our futures | Polly Toynbee",
-     "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
-     "2026-12-15"
     ]
    ]
   },
   "Guardian Business": {
-   "date": "2026-12-31T02:46:50.902039+00:00",
+   "date": "2027-01-01T02:45:53.604979+00:00",
    "rows": [
+    [
+     "商业",
+     "US housing market is in a slump – and next year might not be much better",
+     "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+     "2026-12-31"
+    ],
+    [
+     "商业",
+     "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "2026-12-31"
+    ],
+    [
+     "商业",
+     "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+     "2026-12-31"
+    ],
+    [
+     "商业",
+     "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+     "2026-12-31"
+    ],
     [
      "商业",
      "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
@@ -3582,27 +3606,9 @@
     ],
     [
      "商业",
-     "Western public opinion towards AI defined by distrust, survey finds",
-     "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "2026-12-26"
-    ],
-    [
-     "商业",
-     "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-     "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
-     "2026-12-24"
-    ],
-    [
-     "商业",
-     "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-     "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-     "2026-12-23"
-    ],
-    [
-     "商业",
-     "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-     "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-     "2026-12-23"
+     "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+     "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+     "2026-12-31"
     ],
     [
      "商业",
@@ -3618,27 +3624,21 @@
     ],
     [
      "商业",
-     "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-     "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-     "2026-12-23"
+     "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+     "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+     "2026-12-31"
+    ],
+    [
+     "商业",
+     "Greek cabinet ministers barred from testifying in Predator spyware trial",
+     "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+     "2026-12-31"
     ],
     [
      "商业",
      "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
      "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
      "2026-12-28"
-    ],
-    [
-     "商业",
-     "Could an exit tax end Italy’s position as a haven for the super-rich?",
-     "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-     "2026-12-25"
-    ],
-    [
-     "商业",
-     "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-     "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
-     "2026-12-25"
     ]
    ]
   }
